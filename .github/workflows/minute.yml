@@ -1,0 +1,40 @@
+# Minutový bot (pokus) – Ethereum na DEMO účtu Alpaca. Každý běh obchoduje ~55 minut, GitHub ho pouští každou hodinu.
+# Zastavení: Actions -> Minutový bot -> ⋯ -> Disable workflow.
+name: Minutový bot
+
+on:
+  schedule:
+    - cron: "2 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: minute-bot
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover tests
+      - name: Obchodování (~55 minut)
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          PYTHONUNBUFFERED: "1"
+        run: python minute_bot.py --minutes 55
+      - name: Uložit deník
+        if: always()
+        run: |
+          git config user.name "minute-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add results STATUS.md || true
+          git commit -m "Minutový bot $(date -u '+%F %H:%M')" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
