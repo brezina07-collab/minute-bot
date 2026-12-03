@@ -9,7 +9,7 @@ Pravidla:
   VELIKOST: pevně 10 000 $ na obchod (zbytek účtu patří hlavnímu botovi)
   POJISTKA: když minutový bot ztratí víc než 1 000 $ za den, do půlnoci UTC už nenakupuje.
 
-GitHub ho spouští každou hodinu a jeden běh obchoduje ~55 minut, takže jede pořád dokola.
+Jeden běh na GitHubu trvá ~6 hodin (6× 54 minut) a pak se sám spustí znovu, takže jede pořád dokola.
 """
 import argparse
 import csv
@@ -145,7 +145,7 @@ def write_status(s, last_price, last_action):
              f"| Výsledek dnes | {s['day_pl']:+,.2f} $ |", "",
              "## Posledních 15 záznamů", "| Čas (UTC) | Akce | Cena | Zisk | Důvod |", "|---|---|---|---|---|"]
     lines += [f"| {r['cas_utc'][5:16]} | {r['akce']} | {float(r['cena']):,.2f} | {r['zisk_usd']} | {r['duvod']} |" for r in rows[-15:][::-1]]
-    lines += ["", "Zastavení: Actions → Minutový bot → ⋯ → Disable workflow."]
+    lines += ["", "Zastavení: Actions → Minutový bot → ⋯ → Disable workflow + Cancel workflow u běžícího běhu."]
     open(STATUS, "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
 

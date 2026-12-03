@@ -10,4 +10,4 @@
 
 **Stav:** [STATUS.md](STATUS.md) se obnovuje každou hodinu. Obchody živě uvidíš v Alpace (Paper účet → Orders).
 
-**Zastavení:** Actions → Minutový bot → ⋯ → Disable workflow.
+**Zastavení:** Actions → Minutový bot → ⋯ → Disable workflow, a u běžícího běhu Cancel workflow.
