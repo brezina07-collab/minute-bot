@@ -31,6 +31,7 @@ jobs:
           ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
           PYTHONUNBUFFERED: "1"
         run: |
+          echo "KOLO_START=$(date +%s)" >> "$GITHUB_ENV"
           git config user.name "minute-bot"
           git config user.email "actions@users.noreply.github.com"
           for i in 1 2 3 4 5 6; do
@@ -43,4 +44,7 @@ jobs:
       - name: Spustit další kolo
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run minute.yml --ref main -R ${{ github.repository }}
+        run: |
+          # pojistka proti cyklení: když kolo skončilo za méně než 30 minut, něco je špatně -> nespouštět znovu
+          if [ $(( $(date +%s) - KOLO_START )) -lt 1800 ]; then echo "Kolo skončilo moc rychle, další nespouštím."; exit 1; fi
+          gh workflow run minute.yml --ref main -R ${{ github.repository }}

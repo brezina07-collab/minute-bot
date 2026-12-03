@@ -153,6 +153,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--minutes", type=int, default=55)
     a = ap.parse_args()
+    os.makedirs("results", exist_ok=True)
     b, s = Broker(), load_state()
     end = time.time() + a.minutes * 60
     last_price, last_action = 0.0, "start"
