@@ -1,0 +1,1334 @@
+[
+ {
+  "mena": "BTC",
+  "specialista": "EMA křížení (dnešní minutový bot)",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "fast": 20,
+   "slow": 60,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 1247,
+   "zisk_pct": -99.9,
+   "ziskovych_pct": 20.0,
+   "prumer_na_obchod_pct": -0.542
+  },
+  "test": {
+   "obchodu": 1007,
+   "zisk_pct": -99.6,
+   "ziskovych_pct": 19.0,
+   "prumer_na_obchod_pct": -0.544
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "EMA křížení (dnešní minutový bot)",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "fast": 20,
+   "slow": 60,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 1247,
+   "zisk_pct": -95.3,
+   "ziskovych_pct": 34.0,
+   "prumer_na_obchod_pct": -0.243
+  },
+  "test": {
+   "obchodu": 1007,
+   "zisk_pct": -91.7,
+   "ziskovych_pct": 32.0,
+   "prumer_na_obchod_pct": -0.244
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "EMA křížení (dnešní minutový bot)",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "fast": 20,
+   "slow": 60,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 1247,
+   "zisk_pct": -65.7,
+   "ziskovych_pct": 43.0,
+   "prumer_na_obchod_pct": -0.083
+  },
+  "test": {
+   "obchodu": 1007,
+   "zisk_pct": -58.3,
+   "ziskovych_pct": 44.0,
+   "prumer_na_obchod_pct": -0.084
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Nákup po prudkém pádu",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "drop": 0.03,
+   "window": 15,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 26,
+   "zisk_pct": -12.0,
+   "ziskovych_pct": 42.0,
+   "prumer_na_obchod_pct": -0.482
+  },
+  "test": {
+   "obchodu": 6,
+   "zisk_pct": 3.2,
+   "ziskovych_pct": 83.0,
+   "prumer_na_obchod_pct": 0.538
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Nákup po prudkém pádu",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "drop": 0.03,
+   "window": 60,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 57,
+   "zisk_pct": -4.3,
+   "ziskovych_pct": 49.0,
+   "prumer_na_obchod_pct": -0.065
+  },
+  "test": {
+   "obchodu": 27,
+   "zisk_pct": 6.3,
+   "ziskovych_pct": 52.0,
+   "prumer_na_obchod_pct": 0.238
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Nákup po prudkém pádu",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "drop": 0.03,
+   "window": 60,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 85,
+   "zisk_pct": 7.4,
+   "ziskovych_pct": 51.0,
+   "prumer_na_obchod_pct": 0.09
+  },
+  "test": {
+   "obchodu": 43,
+   "zisk_pct": 5.4,
+   "ziskovych_pct": 53.0,
+   "prumer_na_obchod_pct": 0.128
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Nákup po pádu jen v rostoucím trhu",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "drop": 0.02,
+   "window": 15,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 8,
+   "zisk_pct": -4.8,
+   "ziskovych_pct": 38.0,
+   "prumer_na_obchod_pct": -0.601
+  },
+  "test": {
+   "obchodu": 1,
+   "zisk_pct": -1.5,
+   "ziskovych_pct": 0.0,
+   "prumer_na_obchod_pct": -1.534
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Nákup po pádu jen v rostoucím trhu",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "drop": 0.02,
+   "window": 15,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 8,
+   "zisk_pct": -2.4,
+   "ziskovych_pct": 38.0,
+   "prumer_na_obchod_pct": -0.302
+  },
+  "test": {
+   "obchodu": 1,
+   "zisk_pct": -1.2,
+   "ziskovych_pct": 0.0,
+   "prumer_na_obchod_pct": -1.237
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Nákup po pádu jen v rostoucím trhu",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "drop": 0.02,
+   "window": 15,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 8,
+   "zisk_pct": -1.2,
+   "ziskovych_pct": 38.0,
+   "prumer_na_obchod_pct": -0.142
+  },
+  "test": {
+   "obchodu": 1,
+   "zisk_pct": -1.1,
+   "ziskovych_pct": 0.0,
+   "prumer_na_obchod_pct": -1.079
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Průraz nahoru s objemem",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 711,
+   "zisk_pct": -98.0,
+   "ziskovych_pct": 20.0,
+   "prumer_na_obchod_pct": -0.545
+  },
+  "test": {
+   "obchodu": 587,
+   "zisk_pct": -96.5,
+   "ziskovych_pct": 21.0,
+   "prumer_na_obchod_pct": -0.567
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Průraz nahoru s objemem",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 711,
+   "zisk_pct": -83.1,
+   "ziskovych_pct": 33.0,
+   "prumer_na_obchod_pct": -0.245
+  },
+  "test": {
+   "obchodu": 587,
+   "zisk_pct": -79.7,
+   "ziskovych_pct": 32.0,
+   "prumer_na_obchod_pct": -0.267
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Průraz nahoru s objemem",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 2,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 911,
+   "zisk_pct": -36.3,
+   "ziskovych_pct": 43.0,
+   "prumer_na_obchod_pct": -0.046
+  },
+  "test": {
+   "obchodu": 726,
+   "zisk_pct": -53.9,
+   "ziskovych_pct": 40.0,
+   "prumer_na_obchod_pct": -0.103
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Průraz jen v americké seanci",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 254,
+   "zisk_pct": -74.6,
+   "ziskovych_pct": 22.0,
+   "prumer_na_obchod_pct": -0.532
+  },
+  "test": {
+   "obchodu": 190,
+   "zisk_pct": -66.3,
+   "ziskovych_pct": 23.0,
+   "prumer_na_obchod_pct": -0.566
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Průraz jen v americké seanci",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 254,
+   "zisk_pct": -45.5,
+   "ziskovych_pct": 33.0,
+   "prumer_na_obchod_pct": -0.232
+  },
+  "test": {
+   "obchodu": 190,
+   "zisk_pct": -40.4,
+   "ziskovych_pct": 35.0,
+   "prumer_na_obchod_pct": -0.267
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Průraz jen v americké seanci",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 2,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 326,
+   "zisk_pct": -17.0,
+   "ziskovych_pct": 43.0,
+   "prumer_na_obchod_pct": -0.051
+  },
+  "test": {
+   "obchodu": 241,
+   "zisk_pct": -20.4,
+   "ziskovych_pct": 42.0,
+   "prumer_na_obchod_pct": -0.089
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Návrat k průměru (Bollinger + RSI)",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "n": 20,
+   "k": 3.0,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 378,
+   "zisk_pct": -85.6,
+   "ziskovych_pct": 23.0,
+   "prumer_na_obchod_pct": -0.508
+  },
+  "test": {
+   "obchodu": 404,
+   "zisk_pct": -90.0,
+   "ziskovych_pct": 20.0,
+   "prumer_na_obchod_pct": -0.564
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Návrat k průměru (Bollinger + RSI)",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "n": 20,
+   "k": 3.0,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 378,
+   "zisk_pct": -55.2,
+   "ziskovych_pct": 38.0,
+   "prumer_na_obchod_pct": -0.208
+  },
+  "test": {
+   "obchodu": 404,
+   "zisk_pct": -66.2,
+   "ziskovych_pct": 31.0,
+   "prumer_na_obchod_pct": -0.265
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Návrat k průměru (Bollinger + RSI)",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "n": 20,
+   "k": 3.0,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 378,
+   "zisk_pct": -18.0,
+   "ziskovych_pct": 50.0,
+   "prumer_na_obchod_pct": -0.048
+  },
+  "test": {
+   "obchodu": 404,
+   "zisk_pct": -35.5,
+   "ziskovych_pct": 44.0,
+   "prumer_na_obchod_pct": -0.105
+  }
+ },
+ {
+  "mena": "BTC",
+  "specialista": "Koupit a držet",
+  "poplatek": "—",
+  "nastaveni": {},
+  "trenink": {
+   "zisk_pct": -6.4
+  },
+  "test": {
+   "zisk_pct": -11.5
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "EMA křížení (dnešní minutový bot)",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "fast": 20,
+   "slow": 60,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 1295,
+   "zisk_pct": -99.9,
+   "ziskovych_pct": 29.0,
+   "prumer_na_obchod_pct": -0.567
+  },
+  "test": {
+   "obchodu": 1052,
+   "zisk_pct": -99.8,
+   "ziskovych_pct": 23.0,
+   "prumer_na_obchod_pct": -0.572
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "EMA křížení (dnešní minutový bot)",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "fast": 20,
+   "slow": 60,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 1295,
+   "zisk_pct": -97.2,
+   "ziskovych_pct": 38.0,
+   "prumer_na_obchod_pct": -0.268
+  },
+  "test": {
+   "obchodu": 1052,
+   "zisk_pct": -94.6,
+   "ziskovych_pct": 35.0,
+   "prumer_na_obchod_pct": -0.272
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "EMA křížení (dnešní minutový bot)",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "fast": 20,
+   "slow": 60,
+   "tp": 0.008,
+   "sl": 0.005,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 1797,
+   "zisk_pct": -75.2,
+   "ziskovych_pct": 39.0,
+   "prumer_na_obchod_pct": -0.076
+  },
+  "test": {
+   "obchodu": 1332,
+   "zisk_pct": -76.3,
+   "ziskovych_pct": 38.0,
+   "prumer_na_obchod_pct": -0.107
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Nákup po prudkém pádu",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "drop": 0.03,
+   "window": 15,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 81,
+   "zisk_pct": -34.5,
+   "ziskovych_pct": 38.0,
+   "prumer_na_obchod_pct": -0.504
+  },
+  "test": {
+   "obchodu": 19,
+   "zisk_pct": 4.5,
+   "ziskovych_pct": 53.0,
+   "prumer_na_obchod_pct": 0.243
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Nákup po prudkém pádu",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "drop": 0.03,
+   "window": 15,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 81,
+   "zisk_pct": -16.4,
+   "ziskovych_pct": 43.0,
+   "prumer_na_obchod_pct": -0.204
+  },
+  "test": {
+   "obchodu": 19,
+   "zisk_pct": 10.6,
+   "ziskovych_pct": 74.0,
+   "prumer_na_obchod_pct": 0.544
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Nákup po prudkém pádu",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "drop": 0.03,
+   "window": 15,
+   "tp": 0.008,
+   "sl": 0.005,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 161,
+   "zisk_pct": -2.7,
+   "ziskovych_pct": 43.0,
+   "prumer_na_obchod_pct": -0.015
+  },
+  "test": {
+   "obchodu": 42,
+   "zisk_pct": 7.9,
+   "ziskovych_pct": 60.0,
+   "prumer_na_obchod_pct": 0.184
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Nákup po pádu jen v rostoucím trhu",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "drop": 0.02,
+   "window": 15,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 29,
+   "zisk_pct": -15.3,
+   "ziskovych_pct": 38.0,
+   "prumer_na_obchod_pct": -0.563
+  },
+  "test": {
+   "obchodu": 5,
+   "zisk_pct": -5.1,
+   "ziskovych_pct": 20.0,
+   "prumer_na_obchod_pct": -1.037
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Nákup po pádu jen v rostoucím trhu",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "drop": 0.02,
+   "window": 15,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 29,
+   "zisk_pct": -7.6,
+   "ziskovych_pct": 38.0,
+   "prumer_na_obchod_pct": -0.264
+  },
+  "test": {
+   "obchodu": 5,
+   "zisk_pct": -3.7,
+   "ziskovych_pct": 20.0,
+   "prumer_na_obchod_pct": -0.739
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Nákup po pádu jen v rostoucím trhu",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "drop": 0.02,
+   "window": 15,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 29,
+   "zisk_pct": -3.2,
+   "ziskovych_pct": 38.0,
+   "prumer_na_obchod_pct": -0.104
+  },
+  "test": {
+   "obchodu": 5,
+   "zisk_pct": -2.9,
+   "ziskovych_pct": 20.0,
+   "prumer_na_obchod_pct": -0.58
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Průraz nahoru s objemem",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 822,
+   "zisk_pct": -98.5,
+   "ziskovych_pct": 31.0,
+   "prumer_na_obchod_pct": -0.504
+  },
+  "test": {
+   "obchodu": 672,
+   "zisk_pct": -97.9,
+   "ziskovych_pct": 22.0,
+   "prumer_na_obchod_pct": -0.569
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Průraz nahoru s objemem",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 822,
+   "zisk_pct": -82.6,
+   "ziskovych_pct": 37.0,
+   "prumer_na_obchod_pct": -0.204
+  },
+  "test": {
+   "obchodu": 672,
+   "zisk_pct": -84.4,
+   "ziskovych_pct": 33.0,
+   "prumer_na_obchod_pct": -0.27
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Průraz nahoru s objemem",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 822,
+   "zisk_pct": -35.3,
+   "ziskovych_pct": 43.0,
+   "prumer_na_obchod_pct": -0.044
+  },
+  "test": {
+   "obchodu": 672,
+   "zisk_pct": -54.4,
+   "ziskovych_pct": 39.0,
+   "prumer_na_obchod_pct": -0.11
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Průraz jen v americké seanci",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 275,
+   "zisk_pct": -74.7,
+   "ziskovych_pct": 33.0,
+   "prumer_na_obchod_pct": -0.486
+  },
+  "test": {
+   "obchodu": 214,
+   "zisk_pct": -65.6,
+   "ziskovych_pct": 26.0,
+   "prumer_na_obchod_pct": -0.491
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Průraz jen v americké seanci",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 275,
+   "zisk_pct": -42.1,
+   "ziskovych_pct": 39.0,
+   "prumer_na_obchod_pct": -0.187
+  },
+  "test": {
+   "obchodu": 214,
+   "zisk_pct": -34.6,
+   "ziskovych_pct": 37.0,
+   "prumer_na_obchod_pct": -0.191
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Průraz jen v americké seanci",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 275,
+   "zisk_pct": -10.0,
+   "ziskovych_pct": 44.0,
+   "prumer_na_obchod_pct": -0.027
+  },
+  "test": {
+   "obchodu": 214,
+   "zisk_pct": -7.9,
+   "ziskovych_pct": 44.0,
+   "prumer_na_obchod_pct": -0.031
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Návrat k průměru (Bollinger + RSI)",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "n": 20,
+   "k": 3.0,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 451,
+   "zisk_pct": -91.1,
+   "ziskovych_pct": 35.0,
+   "prumer_na_obchod_pct": -0.529
+  },
+  "test": {
+   "obchodu": 476,
+   "zisk_pct": -92.9,
+   "ziskovych_pct": 27.0,
+   "prumer_na_obchod_pct": -0.549
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Návrat k průměru (Bollinger + RSI)",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "n": 20,
+   "k": 3.0,
+   "tp": 0.008,
+   "sl": 0.005,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 500,
+   "zisk_pct": -63.7,
+   "ziskovych_pct": 41.0,
+   "prumer_na_obchod_pct": -0.201
+  },
+  "test": {
+   "obchodu": 542,
+   "zisk_pct": -75.7,
+   "ziskovych_pct": 36.0,
+   "prumer_na_obchod_pct": -0.259
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Návrat k průměru (Bollinger + RSI)",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "n": 20,
+   "k": 3.0,
+   "tp": 0.008,
+   "sl": 0.005,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 500,
+   "zisk_pct": -19.3,
+   "ziskovych_pct": 42.0,
+   "prumer_na_obchod_pct": -0.041
+  },
+  "test": {
+   "obchodu": 542,
+   "zisk_pct": -42.0,
+   "ziskovych_pct": 39.0,
+   "prumer_na_obchod_pct": -0.099
+  }
+ },
+ {
+  "mena": "ETH",
+  "specialista": "Koupit a držet",
+  "poplatek": "—",
+  "nastaveni": {},
+  "trenink": {
+   "zisk_pct": -11.0
+  },
+  "test": {
+   "zisk_pct": -24.1
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "EMA křížení (dnešní minutový bot)",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "fast": 20,
+   "slow": 60,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 1296,
+   "zisk_pct": -99.9,
+   "ziskovych_pct": 31.0,
+   "prumer_na_obchod_pct": -0.561
+  },
+  "test": {
+   "obchodu": 1045,
+   "zisk_pct": -99.7,
+   "ziskovych_pct": 26.0,
+   "prumer_na_obchod_pct": -0.541
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "EMA křížení (dnešní minutový bot)",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "fast": 20,
+   "slow": 60,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 1296,
+   "zisk_pct": -97.0,
+   "ziskovych_pct": 40.0,
+   "prumer_na_obchod_pct": -0.262
+  },
+  "test": {
+   "obchodu": 1045,
+   "zisk_pct": -92.5,
+   "ziskovych_pct": 36.0,
+   "prumer_na_obchod_pct": -0.241
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "EMA křížení (dnešní minutový bot)",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "fast": 20,
+   "slow": 60,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 1480,
+   "zisk_pct": -74.8,
+   "ziskovych_pct": 43.0,
+   "prumer_na_obchod_pct": -0.087
+  },
+  "test": {
+   "obchodu": 1123,
+   "zisk_pct": -63.4,
+   "ziskovych_pct": 42.0,
+   "prumer_na_obchod_pct": -0.085
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Nákup po prudkém pádu",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "drop": 0.03,
+   "window": 15,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 125,
+   "zisk_pct": -47.8,
+   "ziskovych_pct": 35.0,
+   "prumer_na_obchod_pct": -0.5
+  },
+  "test": {
+   "obchodu": 34,
+   "zisk_pct": 1.9,
+   "ziskovych_pct": 50.0,
+   "prumer_na_obchod_pct": 0.077
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Nákup po prudkém pádu",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "drop": 0.03,
+   "window": 15,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 125,
+   "zisk_pct": -24.0,
+   "ziskovych_pct": 38.0,
+   "prumer_na_obchod_pct": -0.2
+  },
+  "test": {
+   "obchodu": 34,
+   "zisk_pct": 12.9,
+   "ziskovych_pct": 53.0,
+   "prumer_na_obchod_pct": 0.378
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Nákup po prudkém pádu",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "drop": 0.02,
+   "window": 15,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 495,
+   "zisk_pct": -5.0,
+   "ziskovych_pct": 44.0,
+   "prumer_na_obchod_pct": -0.003
+  },
+  "test": {
+   "obchodu": 140,
+   "zisk_pct": -6.7,
+   "ziskovych_pct": 46.0,
+   "prumer_na_obchod_pct": -0.043
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Nákup po pádu jen v rostoucím trhu",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "drop": 0.02,
+   "window": 15,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 76,
+   "zisk_pct": -41.9,
+   "ziskovych_pct": 26.0,
+   "prumer_na_obchod_pct": -0.697
+  },
+  "test": {
+   "obchodu": 12,
+   "zisk_pct": -10.6,
+   "ziskovych_pct": 17.0,
+   "prumer_na_obchod_pct": -0.921
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Nákup po pádu jen v rostoucím trhu",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "drop": 0.02,
+   "window": 15,
+   "tp": 0.015,
+   "sl": 0.01,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 101,
+   "zisk_pct": -21.4,
+   "ziskovych_pct": 39.0,
+   "prumer_na_obchod_pct": -0.231
+  },
+  "test": {
+   "obchodu": 16,
+   "zisk_pct": -9.6,
+   "ziskovych_pct": 31.0,
+   "prumer_na_obchod_pct": -0.622
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Nákup po pádu jen v rostoucím trhu",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "drop": 0.02,
+   "window": 60,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 219,
+   "zisk_pct": -0.9,
+   "ziskovych_pct": 46.0,
+   "prumer_na_obchod_pct": 0.007
+  },
+  "test": {
+   "obchodu": 58,
+   "zisk_pct": 3.0,
+   "ziskovych_pct": 55.0,
+   "prumer_na_obchod_pct": 0.058
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Průraz nahoru s objemem",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 753,
+   "zisk_pct": -98.5,
+   "ziskovych_pct": 33.0,
+   "prumer_na_obchod_pct": -0.544
+  },
+  "test": {
+   "obchodu": 607,
+   "zisk_pct": -97.6,
+   "ziskovych_pct": 25.0,
+   "prumer_na_obchod_pct": -0.607
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Průraz nahoru s objemem",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 753,
+   "zisk_pct": -85.4,
+   "ziskovych_pct": 37.0,
+   "prumer_na_obchod_pct": -0.245
+  },
+  "test": {
+   "obchodu": 607,
+   "zisk_pct": -85.4,
+   "ziskovych_pct": 33.0,
+   "prumer_na_obchod_pct": -0.308
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Průraz nahoru s objemem",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 753,
+   "zisk_pct": -51.4,
+   "ziskovych_pct": 41.0,
+   "prumer_na_obchod_pct": -0.085
+  },
+  "test": {
+   "obchodu": 607,
+   "zisk_pct": -61.4,
+   "ziskovych_pct": 39.0,
+   "prumer_na_obchod_pct": -0.148
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Průraz jen v americké seanci",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 4,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 261,
+   "zisk_pct": -79.1,
+   "ziskovych_pct": 33.0,
+   "prumer_na_obchod_pct": -0.585
+  },
+  "test": {
+   "obchodu": 208,
+   "zisk_pct": -68.4,
+   "ziskovych_pct": 30.0,
+   "prumer_na_obchod_pct": -0.543
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Průraz jen v americké seanci",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 2,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 345,
+   "zisk_pct": -53.9,
+   "ziskovych_pct": 37.0,
+   "prumer_na_obchod_pct": -0.211
+  },
+  "test": {
+   "obchodu": 267,
+   "zisk_pct": -50.9,
+   "ziskovych_pct": 36.0,
+   "prumer_na_obchod_pct": -0.256
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Průraz jen v americké seanci",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "window": 240,
+   "vol_mult": 2,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 240
+  },
+  "trenink": {
+   "obchodu": 345,
+   "zisk_pct": -19.9,
+   "ziskovych_pct": 41.0,
+   "prumer_na_obchod_pct": -0.051
+  },
+  "test": {
+   "obchodu": 267,
+   "zisk_pct": -24.7,
+   "ziskovych_pct": 40.0,
+   "prumer_na_obchod_pct": -0.097
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Návrat k průměru (Bollinger + RSI)",
+  "poplatek": "Alpaca 0,25 %",
+  "nastaveni": {
+   "n": 20,
+   "k": 3.0,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 268,
+   "zisk_pct": -67.8,
+   "ziskovych_pct": 26.0,
+   "prumer_na_obchod_pct": -0.416
+  },
+  "test": {
+   "obchodu": 387,
+   "zisk_pct": -86.7,
+   "ziskovych_pct": 22.0,
+   "prumer_na_obchod_pct": -0.517
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Návrat k průměru (Bollinger + RSI)",
+  "poplatek": "Binance 0,10 %",
+  "nastaveni": {
+   "n": 20,
+   "k": 3.0,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 268,
+   "zisk_pct": -27.9,
+   "ziskovych_pct": 43.0,
+   "prumer_na_obchod_pct": -0.117
+  },
+  "test": {
+   "obchodu": 387,
+   "zisk_pct": -57.6,
+   "ziskovych_pct": 39.0,
+   "prumer_na_obchod_pct": -0.218
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Návrat k průměru (Bollinger + RSI)",
+  "poplatek": "Binance VIP 0,02 %",
+  "nastaveni": {
+   "n": 20,
+   "k": 3.0,
+   "tp": 0.03,
+   "sl": 0.015,
+   "max_hold": 60
+  },
+  "trenink": {
+   "obchodu": 268,
+   "zisk_pct": 10.8,
+   "ziskovych_pct": 51.0,
+   "prumer_na_obchod_pct": 0.043
+  },
+  "test": {
+   "obchodu": 387,
+   "zisk_pct": -21.2,
+   "ziskovych_pct": 51.0,
+   "prumer_na_obchod_pct": -0.058
+  }
+ },
+ {
+  "mena": "SOL",
+  "specialista": "Koupit a držet",
+  "poplatek": "—",
+  "nastaveni": {},
+  "trenink": {
+   "zisk_pct": -34.3
+  },
+  "test": {
+   "zisk_pct": -23.3
+  }
+ }
+]
