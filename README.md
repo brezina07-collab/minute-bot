@@ -1,13 +1,13 @@
-# Minutový bot – pokus (Ethereum, DEMO účet)
+# Lovec propadů – pokus (Ethereum a Solana, DEMO účet)
 
-⚠️ Jen **virtuální peníze** na demo (paper) účtu Alpaca. Je to experiment: chceme vidět naostro, jak se chová rychlý bot, jaké známe z TikToku.
+⚠️ Jen **virtuální peníze** na demo (paper) účtu Alpaca. Je to experiment.
 
-- Obchoduje **ETH/USD** a rozhoduje **každou minutu**. Hlavní bot (soukromý repozitář `trading-bot`) obchoduje Bitcoin, takže si nepřekáží.
-- **Vstup:** EMA 9 min překříží EMA 21 min nahoru a RSI(7) < 70.
-- **Výstup:** zisk +0,4 %, ztráta −0,3 %, nebo otočení EMA dolů.
-- **Velikost:** 10 000 $ na obchod. **Denní limit ztráty:** 1 000 $.
-- **Poplatek Alpaky:** 0,25 % za nákup i prodej. Proto potřebuje každý obchod vydělat víc než ~0,5 %, jinak skončí v mínusu.
+**Jak funguje:** každou minutu kontroluje Ethereum a Solanu. Když cena za 15 minut spadne o 3 % a víc, koupí za 10 000 $ a čeká na odraz. Prodá při zisku +3 %, ztrátě −1,5 % nebo nejpozději po 60 minutách. Když za den prodělá víc než 1 000 $, do půlnoci už nenakupuje.
 
-**Stav:** [STATUS.md](STATUS.md) se obnovuje každou hodinu. Obchody živě uvidíš v Alpace (Paper účet → Orders).
+**Proč tahle metoda:** v testu 6 minutových strategií na datech 2025–2026 (`research/`, výsledky v `results/research.md`) byla jediná, která v roce 2026 vydělala i s poplatky Alpaky (0,25 % za nákup i prodej). V roce 2025 ale prodělala, proto je to pokus. Bitcoin nehlídá, ten na stejném účtu obchoduje hlavní bot.
+
+Předchozí pokus (EMA křížení každou minutu) prodělal 272 $ ve 4 obchodech. V testu by za rok přišel o 99 % účtu kvůli poplatkům; jeho deník je v `results/journal_ema.csv`.
+
+**Stav:** [STATUS.md](STATUS.md) (obnovuje se každou hodinu). Obchody živě: Alpaca → Paper účet → Orders.
 
 **Zastavení:** Actions → Minutový bot → ⋯ → Disable workflow, a u běžícího běhu Cancel workflow.

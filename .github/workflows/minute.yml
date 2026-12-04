@@ -1,4 +1,4 @@
-# Minutový bot (pokus) – Ethereum na DEMO účtu Alpaca. Běží NON-STOP: jeden běh ~6 hodin, pak se sám spustí znovu.
+# Lovec propadů (pokus) – Ethereum a Solana na DEMO účtu Alpaca, kontrola každou minutu. Běží NON-STOP: jeden běh ~6 hodin, pak se sám spustí znovu.
 # Zastavení: Actions -> Minutový bot -> ⋯ -> Disable workflow + u běžícího běhu Cancel workflow.
 name: Minutový bot
 
@@ -6,6 +6,10 @@ on:
   schedule:
     - cron: "2 */6 * * *"   # záloha pro případ přerušení řetězu
   workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Kolik minut má trvat jedno kolo (54 = normální běh)"
+        default: "54"
 
 permissions:
   contents: write
@@ -35,7 +39,7 @@ jobs:
           git config user.name "minute-bot"
           git config user.email "actions@users.noreply.github.com"
           for i in 1 2 3 4 5 6; do
-            python minute_bot.py --minutes 54 || echo "Běh selhal, pokračuji"
+            python minute_bot.py --minutes "${{ inputs.minutes || 54 }}" || echo "Běh selhal, pokračuji"
             git add results STATUS.md || true
             git commit -q -m "Minutový bot $(date -u '+%F %H:%M')" || true
             for t in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
