@@ -1,10 +1,10 @@
 # Minutový bot – pokus (ETH, DEMO účet)
 
-_Aktualizováno: 2026-12-04 01:03 UTC · rozhoduje každou minutu_
+_Aktualizováno: 2026-12-04 01:58 UTC · rozhoduje každou minutu_
 
 | | |
 |---|---|
-| Cena ETH | 1,610.89 $ |
+| Cena ETH | 1,604.44 $ |
 | Teď | WAIT – Čekám na signál |
 | Pozice | ne |
 | Uzavřených obchodů | 1 (ziskových 0 %) |
