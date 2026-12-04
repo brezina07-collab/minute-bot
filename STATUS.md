@@ -1,18 +1,20 @@
 # Minutový bot – pokus (ETH, DEMO účet)
 
-_Aktualizováno: 2026-12-04 00:08 UTC · rozhoduje každou minutu_
+_Aktualizováno: 2026-12-04 01:03 UTC · rozhoduje každou minutu_
 
 | | |
 |---|---|
-| Cena ETH | 1,611.57 $ |
+| Cena ETH | 1,610.89 $ |
 | Teď | WAIT – Čekám na signál |
 | Pozice | ne |
-| Uzavřených obchodů | 0 (ziskových 0 %) |
-| **Celkový výsledek** | **+0.00 $** (včetně poplatků) |
-| Výsledek dnes | +0.00 $ |
+| Uzavřených obchodů | 1 (ziskových 0 %) |
+| **Celkový výsledek** | **-213.90 $** (včetně poplatků) |
+| Výsledek dnes | -213.90 $ |
 
 ## Posledních 15 záznamů
 | Čas (UTC) | Akce | Cena | Zisk | Důvod |
 |---|---|---|---|---|
+| 12-04T00:28 | SELL | 1,621.26 | -213.9 | Take-profit +0.42 % |
+| 12-04T00:22 | BUY | 1,617.02 |  | EMA 9 překřížila EMA 21 nahoru, RSI 70 |
 
 Zastavení: Actions → Minutový bot → ⋯ → Disable workflow + Cancel workflow u běžícího běhu.
