@@ -122,6 +122,26 @@ def load_state():
     return s
 
 
+def recompute(s):
+    """Spočítá výsledky znovu z deníku: zisk = prodej × cena × (1 − poplatek) − (nákup × cena)."""
+    if not os.path.exists(JOURNAL):
+        return s
+    rows, trades, buy = list(csv.DictReader(open(JOURNAL, encoding="utf-8"))), [], None
+    for r in rows:
+        if r["akce"] == "BUY":
+            buy = r
+        elif r["akce"] == "SELL" and buy:
+            pl = float(r["mnozstvi"]) * float(r["cena"]) * (1 - 0.0025) - float(buy["mnozstvi"]) * float(buy["cena"])
+            trades.append((r["cas_utc"][:10], pl))
+            buy = None
+    today = datetime.now(timezone.utc).date().isoformat()
+    s["trades"], s["wins"] = len(trades), sum(pl > 0 for _, pl in trades)
+    s["total_pl"] = sum(pl for _, pl in trades)
+    s["day_pl"] = sum(pl for d, pl in trades if d == today)
+    s["day"] = today
+    return s
+
+
 def log(row):
     new = not os.path.exists(JOURNAL)
     with open(JOURNAL, "a", newline="", encoding="utf-8") as f:
@@ -144,6 +164,13 @@ def write_status(s, last_price, last_action):
              f"| **Celkový výsledek** | **{s['total_pl']:+,.2f} $** (včetně poplatků) |",
              f"| Výsledek dnes | {s['day_pl']:+,.2f} $ |", "",
              "## Posledních 15 záznamů", "| Čas (UTC) | Akce | Cena | Zisk | Důvod |", "|---|---|---|---|---|"]
+    buy = None
+    for r in rows:                      # zisk vždy přepočítat z nákupu a prodeje (staré záznamy měly chybný odhad)
+        if r["akce"] == "BUY":
+            buy = r
+        elif r["akce"] == "SELL" and buy:
+            r["zisk_usd"] = f"{float(r['mnozstvi']) * float(r['cena']) * (1 - 0.0025) - float(buy['mnozstvi']) * float(buy['cena']):+.2f}"
+            buy = None
     lines += [f"| {r['cas_utc'][5:16]} | {r['akce']} | {float(r['cena']):,.2f} | {r['zisk_usd']} | {r['duvod']} |" for r in rows[-15:][::-1]]
     lines += ["", "Zastavení: Actions → Minutový bot → ⋯ → Disable workflow + Cancel workflow u běžícího běhu."]
     open(STATUS, "w", encoding="utf-8").write("\n".join(lines) + "\n")
@@ -154,7 +181,7 @@ def main():
     ap.add_argument("--minutes", type=int, default=55)
     a = ap.parse_args()
     os.makedirs("results", exist_ok=True)
-    b, s = Broker(), load_state()
+    b, s = Broker(), recompute(load_state())
     end = time.time() + a.minutes * 60
     last_price, last_action = 0.0, "start"
     if s["pos"] and b.qty() <= 0:          # pozice zmizela (např. ruční prodej) -> srovnat stav
@@ -180,13 +207,13 @@ def main():
         if action == "BUY":
             px, q = b.buy(BUDGET)
             if px:
-                s["pos"] = {"entry": px, "qty": q, "cost": BUDGET}
+                s["pos"] = {"entry": px, "qty": q, "cost": px * q}
                 log([now, "BUY", px, q, "", why])
                 print(now, "KOUPENO", q, "ETH za", px, "|", why)
         elif action == "SELL":
             px, q = b.sell_all()
             if px:
-                pl = q * px * (1 - 0.0025) - s["pos"]["cost"]       # odhad vč. poplatku Alpaky 0,25 % na každé straně
+                pl = q * px * (1 - 0.0025) - s["pos"]["cost"]       # vč. poplatku Alpaky (u nákupu je už v menším množství)
                 s["day_pl"] += pl
                 s["total_pl"] += pl
                 s["trades"] += 1
