@@ -1,13 +1,13 @@
 # Lovec propadů – pokus (Ethereum a Solana, DEMO účet)
 
-_Aktualizováno: 2026-12-04 13:01 UTC · kontroluje trh každou minutu_
+_Aktualizováno: 2026-12-04 13:04 UTC · kontroluje trh každou minutu_
 
 Kupuje, když cena za 15 minut spadne o 3 % a víc. Prodá při +3 %, −1,5 % nebo po 60 minutách.
 
 | Měna | Cena | Teď |
 |---|---|---|
-| ETH | 1,577.80 $ | WAIT – Čekám na propad (teď -0.53 % pod 15min maximem) |
-| SOL | 65.98 $ | WAIT – Čekám na propad (teď -0.57 % pod 15min maximem) |
+| ETH | 1,576.20 $ | WAIT – Čekám na propad (teď -0.38 % pod 15min maximem) |
+| SOL | 65.78 $ | WAIT – Čekám na propad (teď -0.72 % pod 15min maximem) |
 
 | | |
 |---|---|
