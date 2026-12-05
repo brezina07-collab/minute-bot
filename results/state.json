@@ -1,18 +1,31 @@
 {
- "pos": {},
+ "pos": {
+  "ETH/USD": {
+   "entry": 1272.451481091,
+   "qty": 7.716585256,
+   "cost": 9818.980337962174,
+   "time": "2026-12-05T12:56:02+00:00"
+  },
+  "SOL/USD": {
+   "entry": 53.653745402,
+   "qty": 182.943115667,
+   "cost": 9815.583351045856,
+   "time": "2026-12-05T12:57:02+00:00"
+  }
+ },
  "day": "2026-12-05",
- "day_pl": 0,
- "total_pl": -1210.7256174038612,
- "trades": 3,
+ "day_pl": -247.6029731109429,
+ "total_pl": -1458.328590514804,
+ "trades": 4,
  "wins": 0,
  "last": {
   "ETH/USD": {
-   "price": 1368.43,
-   "action": "WAIT \u2013 \u010cek\u00e1m na propad (te\u010f -0.63 % pod 15min maximem)"
+   "price": 1280.2355,
+   "action": "HOLD \u2013 Dr\u017e\u00edm 4 min (+0.61 %)"
   },
   "SOL/USD": {
-   "price": 55.9487,
-   "action": "WAIT \u2013 \u010cek\u00e1m na propad (te\u010f -0.75 % pod 15min maximem)"
+   "price": 53.87485,
+   "action": "HOLD \u2013 Dr\u017e\u00edm 3 min (+0.41 %)"
   }
  }
 }
