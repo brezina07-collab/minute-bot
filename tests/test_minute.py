@@ -18,18 +18,29 @@ NOW = datetime(2026, 12, 4, 12, 0, tzinfo=timezone.utc)
 class TestSignal(unittest.TestCase):
     def test_dip_detected(self):
         close = pd.Series([100.0] * 10 + [99, 98, 97.5, 97.2, 96.9])
-        self.assertTrue(m.signal(close)["dip"])            # 96,9 je o 3,1 % pod maximem 100
+        self.assertTrue(m.signal(close, 96.85, 96.95)["dip"])          # o 3,1 % pod maximem 100
 
     def test_no_dip(self):
-        self.assertFalse(m.signal(pd.Series([100.0] * 14 + [98.0]))["dip"])
+        self.assertFalse(m.signal(pd.Series([100.0] * 14 + [98.0]), 97.95, 98.05)["dip"])
 
     def test_old_high_outside_window_ignored(self):
-        close = pd.Series([120.0] + [100.0] * 15 + [98.5])  # 120 je starší než 15 minut
-        self.assertFalse(m.signal(close)["dip"])
+        close = pd.Series([120.0] + [100.0] * 15 + [98.5])
+        self.assertFalse(m.signal(close, 98.45, 98.55)["dip"])
+
+    def test_single_spike_in_bars_is_ignored(self):
+        close = pd.Series([100.0] * 10 + [110.0] + [100.0] * 4)        # jedna chybná svíčka +10 %
+        self.assertFalse(m.signal(close, 99.95, 100.05)["dip"])        # není to propad o 9 %
+
+    def test_bad_data_and_wide_spread_block_buy(self):
+        close = pd.Series([100.0] * 12 + [98.0, 97.5, 96.8])
+        self.assertFalse(m.signal(close, 90.0, 90.1)["data_ok"])       # svíčky 96,8 vs. nabídka 90
+        wide = m.signal(close, 96.4, 97.2)
+        self.assertFalse(wide["dip"])
+        self.assertEqual(m.decide(wide, None, False, NOW)[0], "WAIT")
 
 
 class TestDecide(unittest.TestCase):
-    SIG = {"price": 100.0, "drop": -0.031, "dip": True}
+    SIG = {"price": 100.0, "bid": 100.0, "ask": 100.0, "drop": -0.031, "spread": 0.0, "data_ok": True, "dip": True}
 
     def test_buy_on_dip(self):
         self.assertEqual(m.decide(self.SIG, None, False, NOW)[0], "BUY")
@@ -40,11 +51,13 @@ class TestDecide(unittest.TestCase):
 
     def test_exits(self):
         pos = {"entry": 100.0, "time": NOW.isoformat()}
-        self.assertEqual(m.decide({**self.SIG, "price": 103.1}, pos, False, NOW)[0], "SELL")        # take-profit
-        self.assertEqual(m.decide({**self.SIG, "price": 98.4}, pos, False, NOW)[0], "SELL")         # stop-loss
+        self.assertEqual(m.decide({**self.SIG, "bid": 103.1}, pos, False, NOW)[0], "SELL")          # take-profit
+        self.assertEqual(m.decide({**self.SIG, "bid": 98.4}, pos, False, NOW)[0], "SELL")           # stop-loss
         later = NOW + timedelta(minutes=61)
-        self.assertEqual(m.decide({**self.SIG, "price": 100.5}, pos, False, later)[0], "SELL")      # časový limit
-        self.assertEqual(m.decide({**self.SIG, "price": 100.5}, pos, False, NOW)[0], "HOLD")
+        self.assertEqual(m.decide({**self.SIG, "bid": 100.5}, pos, False, later)[0], "SELL")        # časový limit
+        self.assertEqual(m.decide({**self.SIG, "bid": 100.5}, pos, False, NOW)[0], "HOLD")
+        # chybná svíčka +9 % nesmí spustit "take-profit", když skutečná nabídka je pod nákupem
+        self.assertEqual(m.decide({**self.SIG, "price": 109.0, "bid": 99.0}, pos, False, NOW)[0], "HOLD")
 
 
 class TestResults(unittest.TestCase):
@@ -74,6 +87,9 @@ class TestLoop(unittest.TestCase):
             def closes(self):
                 s = pd.Series([100.0] * 12 + [98.0, 97.5, 96.8])
                 return {"ETH/USD": s * 15, "SOL/USD": s}
+
+            def quotes(self):
+                return {"ETH/USD": (1451.9, 1452.1), "SOL/USD": (96.79, 96.81)}
 
             def qty(self, sym):
                 return self.h.get(sym, 0.0)

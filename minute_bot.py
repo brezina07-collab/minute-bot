@@ -36,19 +36,30 @@ def pos_symbol(sym):
     return sym.replace("/", "")
 
 
-def signal(close: pd.Series) -> dict:
-    """Z uzavřených minutových cen jedné měny: aktuální cena a pád pod 15minutové maximum."""
-    window = close.iloc[-WINDOW:]
-    price = float(close.iloc[-1])
-    drop = price / float(window.max()) - 1
-    return {"price": price, "drop": drop, "dip": drop <= -DROP}
+MAX_SPREAD = 0.005                 # nekupovat, když je rozdíl nákupní/prodejní ceny větší než 0,5 %
+MAX_DATA_GAP = 0.015               # svíčky a skutečná nabídka se liší o víc než 1,5 % -> data nespolehlivá
+
+
+def signal(close: pd.Series, bid: float, ask: float) -> dict:
+    """Rozhoduje se podle SKUTEČNÉ nabídky na burze (bid = za kolik prodám, ask = za kolik koupím).
+
+    Minutové svíčky slouží jen k určení 15minutového maxima. Jednotlivé ojedinělé výkyvy ve svíčkách
+    (chybné obchody) se vyhladí klouzavým mediánem ze 3 minut, aby nevznikaly falešné propady ani zisky.
+    """
+    mid = (bid + ask) / 2
+    smooth = close.rolling(3, min_periods=1).median()
+    high = float(smooth.iloc[-WINDOW:].max())
+    drop = mid / high - 1
+    spread = (ask - bid) / mid
+    data_ok = abs(float(close.iloc[-1]) / mid - 1) <= MAX_DATA_GAP
+    return {"price": mid, "bid": bid, "ask": ask, "drop": drop, "spread": spread, "data_ok": data_ok,
+            "dip": drop <= -DROP and spread <= MAX_SPREAD and data_ok}
 
 
 def decide(sig: dict, pos: dict | None, blocked: bool, now: datetime) -> tuple[str, str]:
     """pos = {"entry", "qty", "cost", "time"} nebo None. Vrací (akce, důvod)."""
-    p = sig["price"]
     if pos:
-        ch = p / pos["entry"] - 1
+        ch = sig["bid"] / pos["entry"] - 1                 # zisk počítám z ceny, za kterou opravdu prodám
         held_min = (now - datetime.fromisoformat(pos["time"])).total_seconds() / 60
         if ch >= TP:
             return "SELL", f"Take-profit {ch * 100:+.2f} %"
@@ -59,6 +70,10 @@ def decide(sig: dict, pos: dict | None, blocked: bool, now: datetime) -> tuple[s
         return "HOLD", f"Držím {held_min:.0f} min ({ch * 100:+.2f} %)"
     if blocked:
         return "WAIT", "Denní limit ztráty – dnes už nenakupuji"
+    if not sig["data_ok"]:
+        return "WAIT", "Data ze svíček nesedí s nabídkou na burze – nevěřím jim, čekám"
+    if sig["drop"] <= -DROP and sig["spread"] > MAX_SPREAD:
+        return "WAIT", f"Propad, ale trh je teď moc řídký (rozdíl cen {sig['spread'] * 100:.2f} %) – nekupuji"
     if sig["dip"]:
         return "BUY", f"Propad {sig['drop'] * 100:.2f} % za {WINDOW} min – kupuji na odraz"
     return "WAIT", f"Čekám na propad (teď {sig['drop'] * 100:+.2f} % pod 15min maximem)"
@@ -91,6 +106,12 @@ class Broker:
             if len(s) >= 5:
                 out[sym] = s
         return out
+
+    def quotes(self) -> dict:
+        """Aktuální nejlepší nabídka (bid, ask) pro všechny hlídané měny."""
+        from alpaca.data.requests import CryptoLatestQuoteRequest
+        q = self.data.get_crypto_latest_quote(CryptoLatestQuoteRequest(symbol_or_symbols=SYMBOLS))
+        return {s: (float(v.bid_price), float(v.ask_price)) for s, v in q.items() if v.bid_price and v.ask_price}
 
     def qty(self, sym) -> float:
         try:
@@ -196,13 +217,15 @@ def main():
         if s["day"] != now.date().isoformat():
             s = recompute(s)
         try:
-            closes = b.closes()
+            closes, quotes = b.closes(), b.quotes()
         except Exception as e:
             print("data nedostupná:", e)
             time.sleep(30)
             continue
         for sym, close in closes.items():
-            sig = signal(close)
+            if sym not in quotes:
+                continue
+            sig = signal(close, *quotes[sym])
             held = b.qty(sym)
             pos = s["pos"].get(sym)
             if pos is None and held * sig["price"] > 50:          # pozice bez záznamu (pozdní vyplnění) -> převzít
