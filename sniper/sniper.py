@@ -137,7 +137,11 @@ def check_exit(pos, cur):
     pos["peak"] = max(pos["peak"], price)
     held_h = (now() - datetime.fromisoformat(pos["opened"])).total_seconds() / 3600
     if cur["liq"] < pos["liq0"] * RUG_LIQ:
-        return True, f"Likvidita spadla z {pos['liq0']:.0f} na {cur['liq']:.0f} $ (rug pull)", 0.0
+        # Likvidita zmizela. Když spadla i cena -> rug pull (ztráta 100 %).
+        # Když cena drží, pool se nejspíš jen přesunul jinam (např. pump.fun -> Raydium) -> prodej za poslední cenu.
+        if price < pos["peak"] * 0.5 or price <= 0:
+            return True, f"Likvidita spadla z {pos['liq0']:.0f} na {cur['liq']:.0f} $ a cena se zřítila (rug pull)", 0.0
+        return True, "Pool uzavřen / přesunut – prodáno za poslední cenu", price
     if price >= pos["entry"] * TP_MULT:
         return True, "Take-profit 2×", price
     if price <= pos["peak"] * (1 - TRAIL):

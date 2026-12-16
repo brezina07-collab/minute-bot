@@ -48,7 +48,9 @@ class TestExit(unittest.TestCase):
         s.check_exit(p, {"price": 1.5, "liq": 20_000})
         self.assertTrue(s.check_exit(p, {"price": 1.34, "liq": 20_000})[1].startswith("Trailing"))
         p = self.pos()
-        self.assertIn("rug pull", s.check_exit(p, {"price": 1.0, "liq": 1_000})[1])
+        self.assertIn("rug pull", s.check_exit(p, {"price": 0.2, "liq": 1_000})[1])
+        p = self.pos()
+        self.assertEqual(s.check_exit(p, {"price": 1.0, "liq": 0})[1:], ("Pool uzavřen / přesunut – prodáno za poslední cenu", 1.0))
         p = self.pos()
         for _ in range(14):
             self.assertFalse(s.check_exit(p, None)[0])
