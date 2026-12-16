@@ -11,3 +11,6 @@ Předchozí pokus (EMA křížení každou minutu) prodělal 272 $ ve 4 obchodec
 **Stav:** [STATUS.md](STATUS.md) (obnovuje se každou hodinu). Obchody živě: Alpaca → Paper účet → Orders.
 
 **Zastavení:** Actions → Minutový bot → ⋯ → Disable workflow, a u běžícího běhu Cancel workflow.
+
+## Cvičný sniper (BEZ PENĚZ)
+Napodobuje „sniper“ bota z TikToku, který kupuje úplně nové memecoiny. Sleduje živě nové tokeny na Ethereu a Solaně, podle stejných pravidel „jakože“ koupí za 100 $ a zapisuje, co by se stalo. **Nic se nekupuje doopravdy.** Stav: [sniper/STATUS.md](sniper/STATUS.md).
