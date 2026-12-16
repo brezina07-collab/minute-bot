@@ -1,0 +1,3 @@
+sit,token,nakup_utc,prodej_utc,vlozeno_usd,vysledek_usd,zisk_usd,duvod,pool
+solana,COSMICMO / SOL,2026-12-16T08:16,2026-12-16T08:17,100.0,0.0,-100.0,Likvidita spadla z 6922 na 255 $ (rug pull),DpLv1P4pN1vMUFMUFY3gYehQZtJkczsVWcSkV2Sv3p1p
+solana,NPC / SOL,2026-12-16T08:16,2026-12-16T08:18,100.0,55.93,-44.07,Trailing stop −10 % pod maximem,3YahjQBgUj6224n4NbaFPEXhL8Y7dGPjVvUeDZAXhvUH
