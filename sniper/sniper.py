@@ -137,7 +137,8 @@ def select(c, net, v="video"):
 def exit_value(pos, price, net):
     """Kolik $ dostanu při prodeji za danou cenu (po skluzu, poplatku bota a síti)."""
     gross = pos["tokens"] * price
-    return gross * (1 - SLIP) * (1 - BOT_FEE) - NETWORKS[net]["gas"]
+    impact = min(0.5, gross / max(pos.get("liq_now") or pos["liq0"], 1))   # větší prodej v malém poolu = horší cena
+    return gross * (1 - SLIP - impact) * (1 - BOT_FEE) - NETWORKS[net]["gas"]
 
 
 def open_position(c, net, v="video"):
@@ -157,6 +158,7 @@ def check_exit(pos, cur):
             return True, "Pool zmizel (rug pull)", 0.0
         return False, "", 0.0
     pos["misses"] = 0
+    pos["liq_now"] = cur["liq"]
     price = cur["price"]
     pos["peak"] = max(pos["peak"], price)
     held_h = (now() - datetime.fromisoformat(pos["opened"])).total_seconds() / 3600
@@ -168,7 +170,8 @@ def check_exit(pos, cur):
         return True, "Pool uzavřen / přesunut – prodáno za poslední cenu", price
     r = VARIANTS[pos.get("var", "video")]
     if price >= pos["entry"] * r["tp"]:
-        return True, f"Take-profit {r['tp']:g}×", price
+        # skutečný bot prodá v okamžiku, kdy cena dosáhne cíle – ne na vrcholu skoku, který vidíme až o minutu později
+        return True, f"Take-profit {r['tp']:g}×", min(price, pos["entry"] * r["tp"])
     if price <= pos["peak"] * (1 - r["trail"]):
         return True, f"Trailing stop −{r['trail'] * 100:.0f} % pod maximem", price
     if held_h >= MAX_HOLD_H:

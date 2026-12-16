@@ -39,11 +39,12 @@ class TestExit(unittest.TestCase):
     def test_costs_on_entry(self):
         p = self.pos()
         self.assertAlmostEqual(p["entry"], 1.02)
-        self.assertAlmostEqual(s.exit_value(p, 1.02, "solana"), (100 * 0.99 - 0.05) * 0.98 * 0.99 - 0.05, places=4)
+        g = 100 * 0.99 - 0.05
+        self.assertAlmostEqual(s.exit_value(p, 1.02, "solana"), g * (0.98 - g / 10_000) * 0.99 - 0.05, places=4)
 
     def test_take_profit_trailing_rug(self):
         p = self.pos()
-        self.assertEqual(s.check_exit(p, {"price": 2.1, "liq": 20_000})[1], "Take-profit 2×")
+        self.assertEqual(s.check_exit(p, {"price": 5.0, "liq": 20_000})[1:], ("Take-profit 2×", 2.04))
         p = self.pos()
         s.check_exit(p, {"price": 1.5, "liq": 20_000})
         self.assertTrue(s.check_exit(p, {"price": 1.34, "liq": 20_000})[1].startswith("Trailing"))
