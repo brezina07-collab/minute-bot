@@ -28,9 +28,14 @@ NETWORKS = {
 }
 STAKE = 100.0
 SLIP, BOT_FEE = 0.02, 0.01
-MAX_AGE_H, MIN_LIQ, MIN_BUYS_H1, MIN_BUYERS_H1 = 6, 3_000, 15, 10
-TP_MULT, TRAIL, MAX_HOLD_H, RUG_LIQ = 2.0, 0.10, 24, 0.25
-MAX_OPEN = 40
+MAX_HOLD_H, RUG_LIQ = 24, 0.25
+MAX_OPEN = 40          # na jednu variantu
+# Tři varianty běží zároveň na stejných datech -> po pár týdnech uvidíme, která pravidla fungují nejlíp.
+VARIANTS = {
+    "video":  {"label": "Jako na videu", "min_age_m": 0, "max_age_h": 6, "min_liq": 3_000, "min_buys": 15, "min_buyers": 10, "tp": 2.0, "trail": 0.10},
+    "prisny": {"label": "Přísný (přežil 30 min, větší zájem)", "min_age_m": 30, "max_age_h": 6, "min_liq": 20_000, "min_buys": 60, "min_buyers": 40, "tp": 2.0, "trail": 0.15},
+    "trpelivy": {"label": "Trpělivý (přežil 2 h, drží déle)", "min_age_m": 120, "max_age_h": 24, "min_liq": 30_000, "min_buys": 50, "min_buyers": 30, "tp": 3.0, "trail": 0.30},
+}
 DIR = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(DIR, "results", "state.json")
 JOURNAL = os.path.join(DIR, "results", "trades.csv")
@@ -69,8 +74,17 @@ def parse_pool(p):
     }
 
 
+_HP = {}
+
+
 def honeypot_ok(token, chain_id):
-    """Kontrola podvodu na Ethereu. Vrací (ok, důvod)."""
+    """Kontrola podvodu na Ethereu (výsledek se pamatuje). Vrací (ok, důvod)."""
+    if token not in _HP:
+        _HP[token] = _honeypot(token, chain_id)
+    return _HP[token]
+
+
+def _honeypot(token, chain_id):
     d = get(f"https://api.honeypot.is/v2/IsHoneypot?address={token}&chainID={chain_id}", retries=1)
     if not d:
         return False, "kontrola podvodu nedostupná"
@@ -90,20 +104,28 @@ def honeypot_ok(token, chain_id):
     return True, f"podvod nezjištěn (riziko {risk})"
 
 
-def select(c, net):
-    """Filtr podle pravidel. Vrací (ok, důvod)."""
-    cfg = NETWORKS[net]
+def age_hours(c):
+    try:
+        return (now() - datetime.fromisoformat(c["created"].replace("Z", "+00:00"))).total_seconds() / 3600
+    except Exception:
+        return None
+
+
+def select(c, net, v="video"):
+    """Filtr podle pravidel varianty. Vrací (ok, důvod)."""
+    cfg, r = NETWORKS[net], VARIANTS[v]
     if c["quote_sym"] not in cfg["quote"]:
         return False, "neobchoduje se proti WETH/SOL"
-    try:
-        age_h = (now() - datetime.fromisoformat(c["created"].replace("Z", "+00:00"))).total_seconds() / 3600
-    except Exception:
+    age_h = age_hours(c)
+    if age_h is None:
         return False, "neznámé stáří"
-    if age_h > MAX_AGE_H:
-        return False, "starší než 6 h"
-    if c["liq"] < MIN_LIQ:
+    if age_h > r["max_age_h"]:
+        return False, "příliš starý"
+    if age_h * 60 < r["min_age_m"]:
+        return False, "ještě moc mladý"
+    if c["liq"] < r["min_liq"]:
         return False, f"malá likvidita ({c['liq']:.0f} $)"
-    if c["buys_h1"] < MIN_BUYS_H1 or c["buyers_h1"] < MIN_BUYERS_H1:
+    if c["buys_h1"] < r["min_buys"] or c["buyers_h1"] < r["min_buyers"]:
         return False, "málo kupujících"
     if c["price"] <= 0:
         return False, "bez ceny"
@@ -118,10 +140,12 @@ def exit_value(pos, price, net):
     return gross * (1 - SLIP) * (1 - BOT_FEE) - NETWORKS[net]["gas"]
 
 
-def open_position(c, net):
+def open_position(c, net, v="video"):
     cost_in = STAKE * (1 - BOT_FEE) - NETWORKS[net]["gas"]
     fill = c["price"] * (1 + SLIP)
-    return {"net": net, "pool": c["pool"], "name": c["name"], "token": c["token"], "entry": fill,
+    return {"var": v, "feat": {"stari_min": round((age_hours(c) or 0) * 60), "likvidita": round(c["liq"]),
+                               "nakupy_h1": c["buys_h1"], "kupujici_h1": c["buyers_h1"], "fdv": round(c["fdv"])},
+            "net": net, "pool": c["pool"], "name": c["name"], "token": c["token"], "entry": fill,
             "tokens": cost_in / fill, "peak": c["price"], "liq0": c["liq"], "opened": now().isoformat(), "misses": 0}
 
 
@@ -142,10 +166,11 @@ def check_exit(pos, cur):
         if price < pos["peak"] * 0.5 or price <= 0:
             return True, f"Likvidita spadla z {pos['liq0']:.0f} na {cur['liq']:.0f} $ a cena se zřítila (rug pull)", 0.0
         return True, "Pool uzavřen / přesunut – prodáno za poslední cenu", price
-    if price >= pos["entry"] * TP_MULT:
-        return True, "Take-profit 2×", price
-    if price <= pos["peak"] * (1 - TRAIL):
-        return True, "Trailing stop −10 % pod maximem", price
+    r = VARIANTS[pos.get("var", "video")]
+    if price >= pos["entry"] * r["tp"]:
+        return True, f"Take-profit {r['tp']:g}×", price
+    if price <= pos["peak"] * (1 - r["trail"]):
+        return True, f"Trailing stop −{r['trail'] * 100:.0f} % pod maximem", price
     if held_h >= MAX_HOLD_H:
         return True, "Časový limit 24 h", price
     return False, "", price
@@ -154,7 +179,11 @@ def check_exit(pos, cur):
 def load_state():
     s = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
     s.setdefault("open", [])
-    s.setdefault("seen", [])
+    s.setdefault("seen", {})
+    if isinstance(s["seen"], list):
+        s["seen"] = {"video": s["seen"]}
+    for v in VARIANTS:
+        s["seen"].setdefault(v, [])
     s.setdefault("checked", {"eth": 0, "solana": 0})
     s.setdefault("rejected", {})
     return s
@@ -165,34 +194,38 @@ def log_trade(pos, value, reason):
     with open(JOURNAL, "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         if new:
-            w.writerow(["sit", "token", "nakup_utc", "prodej_utc", "vlozeno_usd", "vysledek_usd", "zisk_usd", "duvod", "pool"])
-        w.writerow([pos["net"], pos["name"], pos["opened"][:16], now().isoformat()[:16], STAKE, round(value, 2),
-                    round(value - STAKE, 2), reason, pos["pool"]])
+            w.writerow(["varianta", "sit", "token", "nakup_utc", "prodej_utc", "vlozeno_usd", "vysledek_usd", "zisk_usd",
+                        "max_nasobek", "duvod", "stari_min", "likvidita", "nakupy_h1", "kupujici_h1", "fdv", "pool"])
+        f_ = pos.get("feat", {})
+        w.writerow([pos.get("var", "video"), pos["net"], pos["name"], pos["opened"][:16], now().isoformat()[:16], STAKE,
+                    round(value, 2), round(value - STAKE, 2), round(pos["peak"] / pos["entry"], 2), reason,
+                    f_.get("stari_min"), f_.get("likvidita"), f_.get("nakupy_h1"), f_.get("kupujici_h1"), f_.get("fdv"), pos["pool"]])
 
 
 def write_status(s):
     rows = list(csv.DictReader(open(JOURNAL, encoding="utf-8"))) if os.path.exists(JOURNAL) else []
     lines = ["# Cvičný sniper – nové memecoiny (BEZ PENĚZ)", "",
              f"_Aktualizováno: {now():%Y-%m-%d %H:%M} UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_", "",
-             "Pravidla jako bot z TikToku: nový token (max 6 h), likvidita ≥ 3 000 $, aspoň 15 nákupů za hodinu, "
-             "kontrola podvodu (Ethereum). Prodej při 2×, při poklesu o 10 % pod maximum, nebo po 24 h.", "",
-             "| Síť | Posouzeno tokenů | Uzavřených „nákupů“ | Ziskových | Vloženo | Výsledek | Nejlepší | Nejhorší |",
+             "Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Jako na videu** (hned nové tokeny), "
+             "**Přísný** (jen tokeny, které přežily 30 min a mají velký zájem), **Trpělivý** (přežily 2 h, prodej až při 3× nebo poklesu o 30 %). "
+             "Ethereum navíc kontrola podvodu. Prodej nejpozději po 24 h.", "",
+             "| Varianta | Síť | Uzavřených | Ziskových | Vloženo | Výsledek | Nejlepší | Rug pully |",
              "|---|---|---|---|---|---|---|---|"]
-    for net, cfg in NETWORKS.items():
-        r = [x for x in rows if x["sit"] == net]
-        z = [float(x["zisk_usd"]) for x in r]
-        wins = sum(v > 0 for v in z)
-        lines.append(f"| {cfg['name']} | {s['checked'].get(net, 0)} | {len(r)} | {wins} ({wins / len(r) * 100:.0f} %) | "
-                     f"{len(r) * STAKE:,.0f} $ | **{sum(z):+,.2f} $** | {max(z):+,.0f} $ | {min(z):+,.0f} $ |" if r else
-                     f"| {cfg['name']} | {s['checked'].get(net, 0)} | 0 | — | — | — | — | — |")
-    all_z = [float(x["zisk_usd"]) for x in rows]
-    if all_z:
-        lines += ["", f"**Celkem:** {len(all_z)} uzavřených, vloženo {len(all_z) * STAKE:,.0f} $, výsledek **{sum(all_z):+,.2f} $** "
-                      f"({sum(all_z) / (len(all_z) * STAKE) * 100:+.1f} %)."]
-    lines += ["", f"## Otevřené „pozice“ ({len(s['open'])})", "| Síť | Token | Od (UTC) | Nákup | Maximum |", "|---|---|---|---|---|"]
-    lines += [f"| {NETWORKS[p['net']]['name']} | {p['name']} | {p['opened'][5:16]} | {p['entry']:.3g} $ | {p['peak']:.3g} $ |" for p in s["open"]] or ["| — | — | — | — | — |"]
-    lines += ["", "## Posledních 15 uzavřených", "| Síť | Token | Zisk | Důvod |", "|---|---|---|---|"]
-    lines += [f"| {NETWORKS[x['sit']]['name']} | {x['token']} | {float(x['zisk_usd']):+,.2f} $ | {x['duvod']} |" for x in rows[-15:][::-1]] or ["| — | — | — | — |"]
+    for v, r_ in VARIANTS.items():
+        for net, cfg in NETWORKS.items():
+            r = [x for x in rows if x.get("varianta", "video") == v and x["sit"] == net]
+            z = [float(x["zisk_usd"]) for x in r]
+            if not r:
+                lines.append(f"| {r_['label']} | {cfg['name']} | 0 | — | — | — | — | — |")
+                continue
+            wins, rugs = sum(q > 0 for q in z), sum("rug" in x["duvod"] for x in r)
+            lines.append(f"| {r_['label']} | {cfg['name']} | {len(r)} | {wins} ({wins / len(r) * 100:.0f} %) | {len(r) * STAKE:,.0f} $ | "
+                         f"**{sum(z):+,.2f} $** ({sum(z) / (len(r) * STAKE) * 100:+.0f} %) | {max(z):+,.0f} $ | {rugs} |")
+    lines += ["", f"Posouzeno nových tokenů: Ethereum {s['checked'].get('eth', 0)}, Solana {s['checked'].get('solana', 0)}."]
+    lines += ["", f"## Otevřené „pozice“ ({len(s['open'])})", "| Varianta | Síť | Token | Od (UTC) | Nákup | Maximum |", "|---|---|---|---|---|---|"]
+    lines += [f"| {p.get('var', 'video')} | {NETWORKS[p['net']]['name']} | {p['name']} | {p['opened'][5:16]} | {p['entry']:.3g} $ | {p['peak']:.3g} $ |" for p in s["open"]] or ["| — | — | — | — | — | — |"]
+    lines += ["", "## Posledních 15 uzavřených", "| Varianta | Síť | Token | Zisk | Důvod |", "|---|---|---|---|---|"]
+    lines += [f"| {x.get('varianta', 'video')} | {NETWORKS[x['sit']]['name']} | {x['token']} | {float(x['zisk_usd']):+,.2f} $ | {x['duvod']} |" for x in rows[-15:][::-1]] or ["| — | — | — | — | — |"]
     top = sorted(s["rejected"].items(), key=lambda kv: -kv[1])[:6]
     lines += ["", "## Proč filtr tokeny odmítl", "| Důvod | Počet |", "|---|---|"] + [f"| {k} | {v} |" for k, v in top]
     lines += ["", "Zastavení: Actions → Cvičný sniper → ⋯ → Disable workflow + Cancel workflow u běžícího běhu."]
@@ -227,25 +260,32 @@ def cycle(s, scan_new: bool):
                     f"{GT}/networks/{net}/trending_pools?page=1&duration=1h"):
             d = get(url)
             found += (d or {}).get("data", [])
+        seen_now = set()
         for p in found:
             c = parse_pool(p)
-            if c["pool"] in s["seen"]:
+            if c["pool"] in seen_now:
                 continue
-            ok, why = select(c, net)
-            if not ok and why in ("málo kupujících", "bez ceny"):
-                continue                     # zájem může ještě přijít -> zkontrolovat znovu při dalším skenu
-            s["seen"].append(c["pool"])
-            s["checked"][net] = s["checked"].get(net, 0) + 1
-            if not ok:
-                key = why.split(" (")[0]
-                s["rejected"][key] = s["rejected"].get(key, 0) + 1
-                continue
-            if len(s["open"]) >= MAX_OPEN:
-                continue
-            pos = open_position(c, net)
-            s["open"].append(pos)
-            print(now().isoformat()[:16], NETWORKS[net]["name"], c["name"], "„KOUPENO“ za 100 $ |", why)
-        s["seen"] = s["seen"][-3000:]
+            seen_now.add(c["pool"])
+            for v in VARIANTS:
+                if c["pool"] in s["seen"][v]:
+                    continue
+                ok, why = select(c, net, v)
+                if not ok and why in ("málo kupujících", "bez ceny", "ještě moc mladý") or (not ok and "malá likvidita" in why and v != "video"):
+                    continue                 # může se ještě zlepšit -> zkusit znovu při dalším skenu
+                s["seen"][v].append(c["pool"])
+                if v == "video":
+                    s["checked"][net] = s["checked"].get(net, 0) + 1
+                if not ok:
+                    if v == "video":
+                        key = why.split(" (")[0]
+                        s["rejected"][key] = s["rejected"].get(key, 0) + 1
+                    continue
+                if sum(1 for q in s["open"] if q.get("var", "video") == v) >= MAX_OPEN:
+                    continue
+                s["open"].append(open_position(c, net, v))
+                print(now().isoformat()[:16], VARIANTS[v]["label"], NETWORKS[net]["name"], c["name"], "„KOUPENO“ za 100 $")
+    for v in VARIANTS:
+        s["seen"][v] = s["seen"][v][-4000:]
 
 
 def main():

@@ -57,6 +57,21 @@ class TestExit(unittest.TestCase):
         self.assertTrue(s.check_exit(p, None)[0])
 
 
+class TestVariants(unittest.TestCase):
+    def test_strict_needs_survival_and_interest(self):
+        young = s.parse_pool(pool("a", liq=50_000, buys=100, buyers=80, age_min=10, quote="SOL"))
+        old = s.parse_pool(pool("b", liq=50_000, buys=100, buyers=80, age_min=45, quote="SOL"))
+        self.assertTrue(s.select(young, "solana", "video")[0])
+        self.assertEqual(s.select(young, "solana", "prisny")[1], "ještě moc mladý")
+        self.assertTrue(s.select(old, "solana", "prisny")[0])
+        self.assertFalse(s.select(old, "solana", "trpelivy")[0])
+
+    def test_patient_exits(self):
+        p = s.open_position(s.parse_pool(pool("a", price=1.0, quote="SOL")), "solana", "trpelivy")
+        self.assertFalse(s.check_exit(p, {"price": 2.2, "liq": 20_000})[0])     # 2× ještě neprodává
+        self.assertTrue(s.check_exit(p, {"price": 1.5, "liq": 20_000})[1].startswith("Trailing stop −30"))
+
+
 class TestCycle(unittest.TestCase):
     def test_buy_then_sell_and_status(self):
         d = tempfile.mkdtemp()
@@ -69,9 +84,10 @@ class TestCycle(unittest.TestCase):
             return {"data": []}
         with mock.patch.object(s, "get", fake_get), mock.patch.object(s, "JOURNAL", os.path.join(d, "t.csv")), \
              mock.patch.object(s, "STATUS", os.path.join(d, "S.md")):
-            st = s.load_state.__wrapped__() if hasattr(s.load_state, "__wrapped__") else {"open": [], "seen": [], "checked": {}, "rejected": {}}
+            with mock.patch.object(s, "STATE", os.path.join(d, "none.json")):
+                st = s.load_state()
             s.cycle(st, scan_new=True)
-            self.assertEqual(len(st["open"]), 1)
+            self.assertEqual([p["var"] for p in st["open"]], ["video"])   # mladý malý token -> jen varianta „video“
             s.cycle(st, scan_new=True)                     # stejný pool se nekoupí dvakrát
             self.assertEqual(len(st["open"]), 1)
             prices["now"] = 0.0025
