@@ -1,0 +1,15 @@
+name: Kontrola zdrojů dat (sniper)
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          H='Accept: application/json;version=20230302'
+          curl -s -m 20 -H "$H" "https://api.geckoterminal.com/api/v2/networks/eth/new_pools?page=1" | head -c 2500; echo; echo ======
+          curl -s -m 20 -H "$H" "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1" | python3 -c "import json,sys;d=json.load(sys.stdin)['data'];print(len(d));print(json.dumps(d[0]['attributes'])[:1200]);print(d[0]['relationships']['base_token'])"; echo ======
+          TOK=$(curl -s -m 20 -H "$H" "https://api.geckoterminal.com/api/v2/networks/eth/new_pools?page=1" | python3 -c "import json,sys;d=json.load(sys.stdin)['data'];print(d[0]['relationships']['base_token']['data']['id'].split('_',1)[1])")
+          echo token $TOK
+          curl -s -m 20 "https://api.honeypot.is/v2/IsHoneypot?address=$TOK&chainID=1" | head -c 2500; echo
