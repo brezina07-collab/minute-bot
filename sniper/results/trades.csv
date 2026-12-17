@@ -647,3 +647,22 @@ video,solana,CYBE78 / SOL,2026-12-16T23:26,2026-12-16T23:27,100.0,0.0,-100.0,0.9
 video,solana,TWTR / SOL,2026-12-16T23:26,2026-12-16T23:28,100.0,0.0,-100.0,1.6,Likvidita spadla z 12434 na 0 $ a cena se zřítila (rug pull),2,12434,242,159,40201,4TxFjAxeQCePxwdWQDecnADhAXBMAwAUgWatMeHUighi
 video,solana,whale / SOL,2026-12-16T23:22,2026-12-16T23:29,100.0,190.03,90.03,2.15,Take-profit 2×,2,12814,198,195,44564,BLwoWcmrifgqXby9yaDVFfq6MhydzA8X5ktVRhDoT6mN
 video,solana,DEBAG / SOL,2026-12-16T23:22,2026-12-16T23:29,100.0,66.9,-33.1,1.42,Pool uzavřen / přesunut – prodáno za poslední cenu,2,73913,82,82,20451571,CzhAFpFdmkBCeeuxFJMeChmiPZqUtETZyCG1puuxiJUx
+video,solana,Achi / SOL,2026-12-16T23:28,2026-12-16T23:35,100.0,0.0,-100.0,1.21,Trailing stop −10 % pod maximem,2,9965,19,19,5357,Tx1E935UemnDoWqEjwS1huxtdkUWpiZ8PQ6Ax1B6NwD
+video,solana,STONKS / SOL,2026-12-16T23:30,2026-12-16T23:35,100.0,78.83,-21.17,1.69,Pool uzavřen / přesunut – prodáno za poslední cenu,2,10952,109,90,32822,48EFb9yYsAHER8bgpax62mh1ALuQjZ4MvEPnkdRgeH78
+video,solana,ORDERS / SOL,2026-12-16T23:12,2026-12-16T23:36,100.0,113.55,13.55,1.44,Trailing stop −10 % pod maximem,1,9581,19,19,4945,HTv29f6TBUVFms8HqUb6M8fGFYDKDfVd6wKSoWsubE2t
+video,solana,Sam / SOL,2026-12-16T23:36,2026-12-16T23:37,100.0,183.12,83.12,2.27,Take-profit 2×,2,3208,62,61,0,h1skiEg6t1YsaLY89zB2LMmfGPe1zJgzVyyo8vdtrSi
+video,solana,SHIBU / SOL,2026-12-16T23:36,2026-12-16T23:38,100.0,189.54,89.54,2.83,Take-profit 2×,2,9677,43,31,0,9CBdPSdjZS6rYjVrEKgcJN3hw9NiVMwSSDBp91A1p2s8
+video,solana,KAVAL / SOL,2026-12-16T23:38,2026-12-16T23:41,100.0,78.44,-21.56,0.98,Trailing stop −10 % pod maximem,2,3496,15,15,0,ymxBkHKocQDeNakij6giVr92XB9gpggvFTEHeF1M4cL
+video,solana,MIKOL / SOL,2026-12-16T23:38,2026-12-16T23:45,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,11260,55,52,0,C3hY8rVhkiVZTs5MZTBqDZZDdEhmAZ7yjNt6UYskiNmN
+video,solana,SOMEONE / SOL,2026-12-16T23:42,2026-12-16T23:45,100.0,555.23,455.23,11.81,Pool uzavřen / přesunut – prodáno za poslední cenu,1,12160,62,52,7739,8i935dNTbKaBuP1Ang5Mnj9SmT3EGHWwG34zJHuTyxAz
+video,solana,Magnus / SOL,2026-12-16T23:46,2026-12-16T23:47,100.0,28.69,-71.31,0.98,Trailing stop −10 % pod maximem,1,3177,229,154,5977,8J1KT2pctus7n62FXZRV8JNpALwAETDWvSEvRQDZ9KKM
+video,solana,whale / SOL,2026-12-16T23:30,2026-12-16T23:51,100.0,189.25,89.25,2.6,Take-profit 2×,2,8338,25,22,23293,2KEpnm3x4Pg8ZN5oreJy4LLqf9RJk9eXDHzHx8vUDn44
+video,solana,SANIC / SOL,2026-12-16T23:52,2026-12-16T23:53,100.0,75.05,-24.95,0.98,Trailing stop −10 % pod maximem,2,3299,210,144,5850,Dh1YiXTPzNC2RZmppg1x4Z1edhWVKq9kdoBQSGRJd3Zj
+video,solana,meme / SOL,2026-12-16T23:50,2026-12-16T23:57,100.0,76.02,-23.98,0.98,Trailing stop −10 % pod maximem,2,3104,53,39,1994,5kZWTr69LRxj5GzLToSsVeFjN3mjgUaiYwUPmJRv6GpE
+video,solana,$PEACH / SOL,2026-12-16T23:58,2026-12-16T23:59,100.0,0.0,-100.0,0.98,Likvidita spadla z 4639 na 74 $ a cena se zřítila (rug pull),2,4639,69,10,6952,CF6aHnWZrU3DNz7LonMx4Ew4zWZmrPYuaEwB2jv2W58h
+video,solana,MEME / SOL,2026-12-16T23:56,2026-12-17T00:03,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,10918,108,80,30135,3p7H1B3DNRLXdUKfjLju5rnZ7RTVFy9PMdhhJoFqzpwK
+video,solana,NOTHINGBURGER / SOL,2026-12-17T00:00,2026-12-17T00:03,100.0,84.23,-15.77,1.02,Trailing stop −10 % pod maximem,1,9133,326,232,28466,FJtzPiJZcgC8ELPLtBCLrxswHgvPyUrYP2BFujP4nBgH
+video,solana,MEME / SOL,2026-12-17T00:04,2026-12-17T00:08,100.0,0.53,-99.47,1.1,Trailing stop −10 % pod maximem,2,12309,65,55,6829,9Pg1eGwcsQuCU6qDuZwzLe5rMpERBs4daHTL749WP9nd
+video,solana,Gbpchain / SOL,2026-12-17T00:04,2026-12-17T00:08,100.0,0.0,-100.0,1.1,Likvidita spadla z 67117 na 0 $ a cena se zřítila (rug pull),2,67117,22,22,48921,Acodj9573Jpxfq3rW4QBeP79jKzphrZF6mC4SXU7yWpX
+trpelivy,solana,VAR / SOL,2026-12-16T22:02,2026-12-17T00:11,100.0,110.63,10.63,1.16,Pool uzavřen / přesunut – prodáno za poslední cenu,583,60304,6691,477,81559,7TDLwKRWK6duccmcnxyedpethsaD9uUJUga8HP5tQ7eF
+video,solana,BOBO / SOL,2026-12-17T00:16,2026-12-17T00:19,100.0,4421.28,4321.28,94.03,Pool uzavřen / přesunut – prodáno za poslední cenu,2,15515,101,87,43479,5rY3fArzDfbFXfXiRbHtyRjgQCgi9AmY87J2CAQ7NAeR
