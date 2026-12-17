@@ -1,27 +1,25 @@
 # Cvičný sniper – nové memecoiny (BEZ PENĚZ)
 
-_Aktualizováno: 2026-12-17 10:30 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
+_Aktualizováno: 2026-12-17 11:25 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
 
 Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Jako na videu** (hned nové tokeny), **Přísný** (jen tokeny, které přežily 30 min a mají velký zájem), **Trpělivý** (přežily 2 h, prodej až při 3× nebo poklesu o 30 %). Ethereum navíc kontrola podvodu. Prodej nejpozději po 24 h.
 
 | Varianta | Síť | Uzavřených | Ziskových | Vloženo | Výsledek | Nejlepší | Rug pully |
 |---|---|---|---|---|---|---|---|
 | Jako na videu | Ethereum | 6 | 3 (50 %) | 600 $ | **+173.05 $** (+29 %) | +82 $ | 0 |
-| Jako na videu | Solana | 712 | 300 (42 %) | 71,200 $ | **+113,107,061.27 $** (+158858 %) | +96,359,965 $ | 68 |
+| Jako na videu | Solana | 713 | 301 (42 %) | 71,300 $ | **+113,107,089.33 $** (+158635 %) | +96,359,965 $ | 68 |
 | Přísný (přežil 30 min, větší zájem) | Ethereum | 4 | 1 (25 %) | 400 $ | **-91.68 $** (-23 %) | +0 $ | 0 |
 | Přísný (přežil 30 min, větší zájem) | Solana | 16 | 5 (31 %) | 1,600 $ | **+654,310.76 $** (+40894 %) | +337,522 $ | 0 |
 | Trpělivý (přežil 2 h, drží déle) | Ethereum | 0 | — | — | — | — | — |
-| Trpělivý (přežil 2 h, drží déle) | Solana | 18 | 3 (17 %) | 1,800 $ | **-346.33 $** (-19 %) | +188 $ | 1 |
+| Trpělivý (přežil 2 h, drží déle) | Solana | 19 | 4 (21 %) | 1,900 $ | **-326.72 $** (-17 %) | +188 $ | 1 |
 
-Posouzeno nových tokenů: Ethereum 485, Solana 14498.
+Posouzeno nových tokenů: Ethereum 505, Solana 15009.
 
-## Otevřené „pozice“ (43)
+## Otevřené „pozice“ (41)
 | Varianta | Síť | Token | Od (UTC) | Nákup | Maximum |
 |---|---|---|---|---|---|
-| trpelivy | Solana | XPAY / SOL | 12-16T10:41 | 8.89e-05 $ | 0.000111 $ |
-| video | Solana | Memeployed / SOL | 12-16T11:23 | 7.47e-06 $ | 1.01e-05 $ |
 | video | Solana | SWAP / SOL | 12-16T12:21 | 1.62e-05 $ | 2.02e-05 $ |
-| trpelivy | Solana | NBC / SOL | 12-16T12:31 | 0.286 $ | 0.373 $ |
+| trpelivy | Solana | NBC / SOL | 12-16T12:31 | 0.286 $ | 0.379 $ |
 | video | Solana | KLING / SOL | 12-16T13:11 | 8.35e-06 $ | 1.63e-05 $ |
 | video | Solana | rrrrr / SOL | 12-16T13:13 | 4.09e-06 $ | 4.01e-06 $ |
 | video | Solana | rrrrr / SOL | 12-16T13:19 | 4.09e-06 $ | 4.01e-06 $ |
@@ -60,11 +58,13 @@ Posouzeno nových tokenů: Ethereum 485, Solana 14498.
 | video | Solana | 0772 / SOL | 12-17T02:57 | 1.34e-05 $ | 1.86e-05 $ |
 | video | Solana | ACTII / SOL | 12-17T06:12 | 1.77e-05 $ | 1.77e-05 $ |
 | video | Solana | XmasDragon / SOL | 12-17T06:40 | 1.25e-05 $ | 1.32e-05 $ |
-| prisny | Solana | TENEO / SOL | 12-17T10:03 | 3.48e-05 $ | 3.69e-05 $ |
+| prisny | Solana | TENEO / SOL | 12-17T10:03 | 3.48e-05 $ | 3.95e-05 $ |
 
 ## Posledních 15 uzavřených
 | Varianta | Síť | Token | Zisk | Důvod |
 |---|---|---|---|---|
+| video | Solana | Memeployed / SOL | +28.06 $ | Časový limit 24 h |
+| trpelivy | Solana | XPAY / SOL | +19.61 $ | Časový limit 24 h |
 | prisny | Solana | UNKNOWN / SOL | +337,521.74 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
 | prisny | Solana | AI / SOL | -9.10 $ | Trailing stop −15 % pod maximem |
 | prisny | Solana | SI / SOL | -40.82 $ | Trailing stop −15 % pod maximem |
@@ -78,17 +78,15 @@ Posouzeno nových tokenů: Ethereum 485, Solana 14498.
 | video | Solana | PTY / SOL | +89.72 $ | Take-profit 2× |
 | video | Solana | GENOME / SOL | +90.48 $ | Take-profit 2× |
 | video | Solana | BEANIE / SOL | +90.81 $ | Take-profit 2× |
-| video | Solana | GENOME / SOL | -35.79 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | TOYS / SOL | +11.67 $ | Trailing stop −10 % pod maximem |
 
 ## Proč filtr tokeny odmítl
 | Důvod | Počet |
 |---|---|
-| malá likvidita | 11971 |
-| neobchoduje se proti WETH/SOL | 1510 |
-| příliš starý | 194 |
+| malá likvidita | 12384 |
+| neobchoduje se proti WETH/SOL | 1581 |
+| příliš starý | 200 |
 | riziko high | 13 |
-| kontrola podvodu nedostupná | 6 |
+| kontrola podvodu nedostupná | 7 |
 | honeypot – nejde prodat | 2 |
 
 Zastavení: Actions → Cvičný sniper → ⋯ → Disable workflow + Cancel workflow u běžícího běhu.
