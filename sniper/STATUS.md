@@ -1,6 +1,6 @@
 # Cvičný sniper – nové memecoiny (BEZ PENĚZ)
 
-_Aktualizováno: 2026-12-17 06:50 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
+_Aktualizováno: 2026-12-17 07:45 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
 
 Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Jako na videu** (hned nové tokeny), **Přísný** (jen tokeny, které přežily 30 min a mají velký zájem), **Trpělivý** (přežily 2 h, prodej až při 3× nebo poklesu o 30 %). Ethereum navíc kontrola podvodu. Prodej nejpozději po 24 h.
 
@@ -13,7 +13,7 @@ Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Ja
 | Trpělivý (přežil 2 h, drží déle) | Ethereum | 0 | — | — | — | — | — |
 | Trpělivý (přežil 2 h, drží déle) | Solana | 17 | 2 (12 %) | 1,700 $ | **-354.30 $** (-21 %) | +188 $ | 1 |
 
-Posouzeno nových tokenů: Ethereum 413, Solana 12439.
+Posouzeno nových tokenů: Ethereum 420, Solana 12973.
 
 ## Otevřené „pozice“ (43)
 | Varianta | Síť | Token | Od (UTC) | Nákup | Maximum |
@@ -21,7 +21,7 @@ Posouzeno nových tokenů: Ethereum 413, Solana 12439.
 | trpelivy | Solana | XPAY / SOL | 12-16T10:41 | 8.89e-05 $ | 0.000111 $ |
 | video | Solana | Memeployed / SOL | 12-16T11:23 | 7.47e-06 $ | 1.01e-05 $ |
 | video | Solana | SWAP / SOL | 12-16T12:21 | 1.62e-05 $ | 2.02e-05 $ |
-| trpelivy | Solana | NBC / SOL | 12-16T12:31 | 0.286 $ | 0.354 $ |
+| trpelivy | Solana | NBC / SOL | 12-16T12:31 | 0.286 $ | 0.359 $ |
 | video | Solana | KLING / SOL | 12-16T13:11 | 8.35e-06 $ | 1.63e-05 $ |
 | video | Solana | rrrrr / SOL | 12-16T13:13 | 4.09e-06 $ | 4.01e-06 $ |
 | video | Solana | rrrrr / SOL | 12-16T13:19 | 4.09e-06 $ | 4.01e-06 $ |
@@ -58,7 +58,7 @@ Posouzeno nových tokenů: Ethereum 413, Solana 12439.
 | video | Solana | TENEO / SOL | 12-16T23:40 | 4.96e-06 $ | 4.86e-06 $ |
 | video | Solana | SQUID / SOL | 12-16T23:48 | 4.03e-06 $ | 3.95e-06 $ |
 | video | Solana | 0772 / SOL | 12-17T02:57 | 1.34e-05 $ | 1.86e-05 $ |
-| trpelivy | Solana | ASSTRA / SOL | 12-17T03:56 | 0.000666 $ | 0.00078 $ |
+| trpelivy | Solana | ASSTRA / SOL | 12-17T03:56 | 0.000666 $ | 0.000797 $ |
 | video | Solana | ACTII / SOL | 12-17T06:12 | 1.77e-05 $ | 1.77e-05 $ |
 | video | Solana | XmasDragon / SOL | 12-17T06:40 | 1.25e-05 $ | 1.32e-05 $ |
 
@@ -84,10 +84,10 @@ Posouzeno nových tokenů: Ethereum 413, Solana 12439.
 ## Proč filtr tokeny odmítl
 | Důvod | Počet |
 |---|---|
-| malá likvidita | 10225 |
-| neobchoduje se proti WETH/SOL | 1361 |
+| malá likvidita | 10682 |
+| neobchoduje se proti WETH/SOL | 1386 |
 | příliš starý | 165 |
-| riziko high | 9 |
+| riziko high | 10 |
 | kontrola podvodu nedostupná | 3 |
 | honeypot – nejde prodat | 2 |
 
