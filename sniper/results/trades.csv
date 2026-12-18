@@ -1725,3 +1725,32 @@ video,solana,PQCA / SOL,2026-12-18T21:30,2026-12-18T22:17,100.0,0.0,-100.0,1.06,
 prisny,solana,PQCA / SOL,2026-12-18T21:30,2026-12-18T22:17,100.0,0.0,-100.0,1.06,Likvidita spadla z 65535 na 6862 $ a cena se zřítila (rug pull),101,65535,4905,4896,284289,BkNV5dQtqoXHiZrCzYiKYBPwY21juzw2JeTRLQ6WfPdb
 trpelivy,solana,PQCA / SOL,2026-12-18T21:51,2026-12-18T22:17,100.0,0.0,-100.0,1.05,Likvidita spadla z 65593 na 6862 $ a cena se zřítila (rug pull),122,65593,5060,5050,285834,BkNV5dQtqoXHiZrCzYiKYBPwY21juzw2JeTRLQ6WfPdb
 video,solana,COINMAS / SOL,2026-12-18T22:15,2026-12-18T22:17,100.0,48.7,-51.3,1.04,Pool uzavřen / přesunut – prodáno za poslední cenu,2,13607,98,72,50743,7ky1T1fvT1DgpqHsz4Tgtai7JGH6xEsEGrNMGHFr9E2o
+video,solana,TRD / SOL,2026-12-18T22:21,2026-12-18T22:22,100.0,80.83,-19.17,0.98,Trailing stop −10 % pod maximem,46,21824,5229,1574,125210,HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+video,solana,SNEK / SOL,2026-12-18T22:21,2026-12-18T22:24,100.0,190.07,90.07,2.71,Take-profit 2×,1,12595,45,42,7433,6E7x1Tpc1xbbuwYsaB1hhgoQPoiWMugNxwocGg8UAist
+video,solana,mmrich / SOL,2026-12-17T22:28,2026-12-18T22:30,100.0,91.15,-8.85,0.98,Časový limit 24 h,3,3086,23,10,8023,BLETWLrTLkoNgmfJvcbWcNKd4EkuYyfgt1FkuuSk7zyS
+prisny,solana,TRD / SOL,2026-12-18T22:21,2026-12-18T22:30,100.0,61.73,-38.27,0.98,Trailing stop −15 % pod maximem,46,21824,5229,1574,125210,HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV
+video,solana,PENGU / SOL,2026-12-18T22:00,2026-12-18T22:34,100.0,150.05,50.05,1.77,Trailing stop −10 % pod maximem,3,25336,190,187,14010,5o81i2Qux6GKqmpNzUDSJ7D6TLoYKeAKrsHbuApgiund
+video,solana,Claude AI / SOL,2026-12-18T22:18,2026-12-18T22:37,100.0,96.48,-3.52,1.7,Trailing stop −10 % pod maximem,1,10313,16,16,30858,6YhiophG3QabxjA2XGEcuBHgEq47XevL1CHj729zH4Er
+video,solana,SAFEMARS / SOL,2026-12-18T22:38,2026-12-18T22:40,100.0,190.16,90.16,2.99,Take-profit 2×,2,12384,29,28,0,ANtMzJ1au6DvdQzR93pQtTEk7FfWMByp5hHNSP36GAxz
+video,solana,$HEEHEE$ / SOL,2026-12-17T22:44,2026-12-18T22:45,100.0,93.03,-6.97,0.98,Časový limit 24 h,2,8855,28,10,22555,H9ZcR8y1QLKE5W1V27tX64xBmHD5ChZTQW2M2TzjwvGh
+video,solana,Niacufo / SOL,2026-12-18T22:38,2026-12-18T22:45,100.0,57.15,-42.85,1.22,Pool uzavřen / přesunut – prodáno za poslední cenu,2,81310,39,39,0,BWT3fAuhHDycboWQDokmoQTLyomJ6xYeDUCs5EFXv46z
+video,solana,SANTA / SOL,2026-12-18T22:41,2026-12-18T22:45,100.0,32.83,-67.17,1.01,Trailing stop −10 % pod maximem,1,3327,171,145,5678,6pNAk4FeBYnqDhPSZuK6nBBHpkvqDa2hTbpLQtQqwj9W
+video,solana,VECTORX / SOL,2026-12-18T22:43,2026-12-18T22:45,100.0,67.03,-32.97,0.98,Trailing stop −10 % pod maximem,1,8954,24,23,23860,6DUm2HfXKyQME93pSzoZ5XfhQEkWg13Q8mANEcf8bFTh
+video,solana,SLOPOCRACY / SOL,2026-12-18T22:43,2026-12-18T22:45,100.0,60.08,-39.92,1.28,Pool uzavřen / přesunut – prodáno za poslední cenu,2,11950,33,29,36532,DQAYngiJ89RF5uTtHB7AbxnuEuL8r7oQ1JqrZaePevWq
+video,solana,DecemBEAR / SOL,2026-12-18T22:50,2026-12-18T22:51,100.0,183.88,83.88,2.01,Take-profit 2×,2,4038,151,133,9259,5ULuVYg9aC4JNo4tbM2SXm62i2daiMg85y5Z36tHMjtL
+video,solana,ASTRA / SOL,2026-12-18T22:47,2026-12-18T22:52,100.0,156.24,56.24,1.93,Trailing stop −10 % pod maximem,2,3010,123,96,5115,DTuacQXT6Ygte7T1kSDisui9rLJcLMt445qXxbSsJR8G
+video,solana,ASTRA / SOL,2026-12-18T22:50,2026-12-18T22:52,100.0,51.57,-48.43,1.12,Pool uzavřen / přesunut – prodáno za poslední cenu,2,12574,125,105,36378,G91ka8dscL3F4cRgtHgNqzYHaugzXBQv3xKJak8QycyZ
+video,solana,$MFRG / SOL,2026-12-17T22:52,2026-12-18T22:54,100.0,150.18,50.18,1.6,Časový limit 24 h,2,4246,54,15,11040,F2Bzf6bgi16dcRJ2n9dABSyGZgeoEA146JgAjGChmHWv
+video,solana,MIM / SOL,2026-12-18T22:56,2026-12-18T23:00,100.0,190.08,90.08,2.53,Take-profit 2×,1,12840,46,43,8137,BWmr8YaepqnPStXGAqLokGsR9kdEBdCWkThPmJxYXwod
+video,solana,PODE / SOL,2026-12-18T22:56,2026-12-18T23:00,100.0,190.02,90.02,2.26,Take-profit 2×,2,13229,64,59,7423,FxTQzgE3hhx49Ds1CgLMAyc2ogjHgaQJqNw96wFGE1os
+video,solana,SLOPOCRACY / SOL,2026-12-18T22:59,2026-12-18T23:00,100.0,48.22,-51.78,1.03,Pool uzavřen / přesunut – prodáno za poslední cenu,1,22348,53,48,11562,HwoLCEZcAitwZ8bWNi4gKM7YScXbxXugTcVmjmeerAVv
+video,solana,RU OKs BTC / SOL,2026-12-18T22:09,2026-12-18T23:09,100.0,83.67,-16.33,1.92,Trailing stop −10 % pod maximem,130,11935,10402,736,39770,9PpDzmXDVurFsw4yaqYvRGJbLqj7zRMmYRLrjhjv793F
+video,solana,TRD / SOL,2026-12-18T22:56,2026-12-18T23:09,100.0,431352.75,431252.75,9173.61,Pool uzavřen / přesunut – prodáno za poslední cenu,45,84165,6315,2007,47436,GyVqE9b5tzVJNghc8JKLyV7PJXNDr8C1g4uHD8fnzScF
+prisny,solana,TRD / SOL,2026-12-18T22:56,2026-12-18T23:09,100.0,431352.75,431252.75,9173.61,Pool uzavřen / přesunut – prodáno za poslední cenu,45,84165,6315,2007,47436,GyVqE9b5tzVJNghc8JKLyV7PJXNDr8C1g4uHD8fnzScF
+video,solana,梁杰财 / SOL,2026-12-18T23:05,2026-12-18T23:09,100.0,2921.24,2821.24,62.13,Pool uzavřen / přesunut – prodáno za poslední cenu,189,151939,8061,2001,90826,Bniena6mh35gHZigYUuh1WnKHBFY832wXyu5ova9uWcN
+prisny,solana,梁杰财 / SOL,2026-12-18T23:05,2026-12-18T23:09,100.0,2921.24,2821.24,62.13,Pool uzavřen / přesunut – prodáno za poslední cenu,189,151939,8061,2001,90826,Bniena6mh35gHZigYUuh1WnKHBFY832wXyu5ova9uWcN
+trpelivy,solana,梁杰财 / SOL,2026-12-18T23:05,2026-12-18T23:09,100.0,2921.24,2821.24,62.13,Pool uzavřen / přesunut – prodáno za poslední cenu,189,151939,8061,2001,90826,Bniena6mh35gHZigYUuh1WnKHBFY832wXyu5ova9uWcN
+video,solana,e/opt / SOL,2026-12-18T23:11,2026-12-18T23:12,100.0,89.04,-10.96,1.89,Pool uzavřen / přesunut – prodáno za poslední cenu,2,19764,32,31,10387,G54gFR8LKxotTeuqrZe2svMZKkn6xz3c1C3uRuFjxLz9
+video,solana,e/opt / SOL,2026-12-18T23:14,2026-12-18T23:15,100.0,68.07,-31.93,0.98,Trailing stop −10 % pod maximem,2,8447,151,102,21522,BFiGZFEcrKfHwynEEkin8mvNvodKnya3YayHPzMs8GxJ
+video,solana,qCAT / SOL,2026-12-18T23:14,2026-12-18T23:15,100.0,19.82,-80.18,0.98,Trailing stop −10 % pod maximem,2,3132,127,122,5891,3KjUYvXWjtzmDtcnvGCjpCMyWrqM9nFxCTZ7nG5vC4yt
+trpelivy,solana,CLANKER / SOL,2026-12-18T22:35,2026-12-18T23:16,100.0,75.52,-24.48,1.41,Trailing stop −30 % pod maximem,122,44050,3895,1433,253806,B9rhyFQMzRtcDAoTHUFbEt3YKQV3Nu3H8w1aoUkbjQob
