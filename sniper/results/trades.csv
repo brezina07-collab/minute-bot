@@ -1589,3 +1589,22 @@ video,solana,CHEPE / SOL,2026-12-18T16:35,2026-12-18T16:37,100.0,282.8,182.8,6.0
 video,solana,BABYPINO / SOL,2026-12-18T16:47,2026-12-18T16:48,100.0,0.0,-100.0,0.98,Likvidita spadla z 12628 na 0 $ a cena se zřítila (rug pull),2,12628,16,16,6957,AQWBhEdksRYdeJt7zwfVgM5Zf543K1NkMtC85ns4E7yr
 video,solana,Uncertainty / SOL,2026-12-18T16:47,2026-12-18T16:48,100.0,203.24,103.24,2.25,Pool uzavřen / přesunut – prodáno za poslední cenu,2,3834,322,316,9880,4qAXWbHGsVPFUkgMjN823fKkNnyhsL97nSEPoTFEos7s
 video,solana,豆豆 / SOL,2026-12-18T16:47,2026-12-18T16:48,100.0,55.84,-44.16,0.98,Trailing stop −10 % pod maximem,2,9098,138,102,24039,7rUgqyTLN3aQtr9EMnFKFGsXkyS2yZgXn76LxhWFU33H
+video,solana,GATO / SOL,2026-12-18T16:50,2026-12-18T16:51,100.0,35.59,-64.41,0.98,Trailing stop −10 % pod maximem,1,3049,70,61,5357,2Z2jCSqjqKaTL8kiuxiGDsn2qWAKVh5nLNEPKHNxHAfn
+video,solana,QUINN / SOL,2026-12-18T16:55,2026-12-18T16:56,100.0,21.92,-78.08,0.98,Trailing stop −10 % pod maximem,1,3019,62,61,5878,2tZaxfrNC8TgC9YDhrbcaihiTwNwcy2GbS1HYBdnh7vj
+video,solana,sanic / SOL,2026-12-18T16:58,2026-12-18T16:59,100.0,80.66,-19.34,0.98,Trailing stop −10 % pod maximem,1,12469,20,20,12418,Z2AaHSYJ31pMk4Knegm4wBG7pXXA6zJzr33w489RRRY
+video,solana,vibes / SOL,2026-12-18T17:01,2026-12-18T17:03,100.0,71.92,-28.08,0.98,Trailing stop −10 % pod maximem,33,20490,7628,3550,108555,GWjK5rVDq3qL9pvjjYoFcWpeGqqpDLw6whuN65BR1Yzx
+prisny,solana,vibes / SOL,2026-12-18T17:01,2026-12-18T17:03,100.0,71.92,-28.08,0.98,Trailing stop −15 % pod maximem,33,20490,7628,3550,108555,GWjK5rVDq3qL9pvjjYoFcWpeGqqpDLw6whuN65BR1Yzx
+video,solana,AGENB / SOL,2026-12-18T17:01,2026-12-18T17:05,100.0,189.77,89.77,2.13,Take-profit 2×,1,12146,31,31,7329,28rVctW4z32yiRsaUUVgSRwaRFXdLwA3FG7ih1Th27vp
+video,solana,EXIT / SOL,2026-12-18T17:04,2026-12-18T17:05,100.0,25.48,-74.52,0.98,Trailing stop −10 % pod maximem,2,3666,189,167,6118,4Lmm8kwHrGmY8C8DKzcopragjLp8UWyeMaJrbz7PtKs2
+video,solana,kiti / SOL,2026-12-18T17:04,2026-12-18T17:06,100.0,83.3,-16.7,0.98,Trailing stop −10 % pod maximem,88,10459,956,316,30859,7VmQRNDACj9G7YRM74dMVWzXCXif1ZDymXUeDPRV8egF
+video,solana,Carl / SOL,2026-12-18T17:13,2026-12-18T17:17,100.0,63.84,-36.16,0.98,Trailing stop −10 % pod maximem,1,8212,89,72,22724,57pW3yWLxFF4QyHw8Zagvur8r1Yj33JXYUj4Uo61YnYV
+video,solana,Carl / SOL,2026-12-18T17:16,2026-12-18T17:17,100.0,50.35,-49.65,1.07,Pool uzavřen / přesunut – prodáno za poslední cenu,1,16445,119,108,69684,232Qkt2GhwdqnA8gTyjs7kjUNLsyjSWVTPMMvQ2g6bku
+video,solana,HUGINNS / SOL,2026-12-18T17:19,2026-12-18T17:23,100.0,69.0,-31.0,1.47,Pool uzavřen / přesunut – prodáno za poslední cenu,1,11451,70,68,37466,9JWuXDZSUwfNXWaHMAYtdgEMDyD2VFtS1KRdZVE85w3D
+video,solana,EDGE / SOL,2026-12-18T17:04,2026-12-18T17:26,100.0,82.51,-17.49,0.98,Trailing stop −10 % pod maximem,140,3821,161,92,5571,BeJ47WfcVAmvpepzqeixwoQXNGBTsCMWJF17YJWbdaKB
+video,solana,Blanda / SOL,2026-12-18T17:16,2026-12-18T17:27,100.0,189.58,89.58,2.19,Take-profit 2×,1,10824,15,15,6058,9ZpD2EjVLpkzYeWVrg8pjthBAXFT5wrh5Rb8rMLxUBNP
+video,solana,HASH / SOL,2026-12-18T17:16,2026-12-18T17:29,100.0,189.53,89.53,2.19,Take-profit 2×,1,10828,16,16,6104,Fpyc9SoLdRcPTvEE2RouNVYDuF11Xj9jXcvtQnCqFmTM
+video,solana,RATTLE / SOL,2026-12-18T17:19,2026-12-18T17:30,100.0,77.54,-22.46,0.98,Trailing stop −10 % pod maximem,1,3403,21,15,2854,2wn3mLrsCDgGmHn4NGTVG2q5y7tHzPUsBaUpjsRURpbp
+video,solana,ARCH / SOL,2026-12-18T17:31,2026-12-18T17:35,100.0,96.59,-3.41,1.25,Trailing stop −10 % pod maximem,2,7875,92,56,17794,5v96pYFnhqCped7Avo53ccDWxov2Mt2ZUxpx8LEaKzTx
+video,solana,PIKACHU / SOL,2026-12-18T17:37,2026-12-18T17:38,100.0,71.99,-28.01,0.98,Trailing stop −10 % pod maximem,2,3060,101,79,0,BW3uFErdqRswGkhFEp4KDa35scmM3hRea5irJivmenon
+video,solana,MICHAEL / SOL,2026-12-18T17:34,2026-12-18T17:39,100.0,161.53,61.53,1.93,Trailing stop −10 % pod maximem,1,13814,18,18,0,8fM88QELhybwFcFL2VHo8xV28hEqEuMd1cy15n7mWZyM
+video,solana,CHICKZZ / SOL,2026-12-18T17:40,2026-12-18T17:41,100.0,0.0,-100.0,0.98,Likvidita spadla z 5945 na 642 $ a cena se zřítila (rug pull),2,5945,41,14,20220,BqN57WwKZriwpN2oPSXMHhfPyFZHPhEZUfh3ttYrgwj5
