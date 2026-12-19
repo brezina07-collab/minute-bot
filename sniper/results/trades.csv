@@ -2049,3 +2049,32 @@ video,solana,Collective / SOL,2026-12-19T09:08,2026-12-19T09:15,100.0,118.86,18.
 video,eth,EIP / WETH,2026-12-19T03:53,2026-12-19T09:16,100.0,0.0,-100.0,0.98,Likvidita spadla z 8713 na 0 $ a cena se zřítila (rug pull),35,8713,28,28,14997,0x34a11431819882d1bbfc5ad27e7ca6dd13df3f62
 video,eth,MarkedPrey / WETH,2026-12-19T02:58,2026-12-19T09:18,100.0,0.0,-100.0,0.98,Likvidita spadla z 9687 na 0 $ a cena se zřítila (rug pull),33,9687,39,38,16306,0x8db8713cbe28c2b2c28a8d4e29a3f47c7f9ef933
 video,solana,ADINROSS / SOL,2026-12-19T09:17,2026-12-19T09:18,100.0,421248.35,421148.35,8958.72,Pool uzavřen / přesunut – prodáno za poslední cenu,1,11745,28,27,34757,6CzLK7ehjoTwvsaLQPZkXHyT7JCRLsmC4wRjq2RWBZnd
+video,solana,SANTARALLY / SOL,2026-12-19T09:23,2026-12-19T09:24,100.0,17.23,-82.77,0.98,Trailing stop −10 % pod maximem,2,4062,18,18,9114,GTAg24NNqH4bRPBdsCddz6jLkya5DA1c81EajuXdVXCe
+video,solana,Santa / SOL,2026-12-19T09:08,2026-12-19T09:26,100.0,189.5,89.5,2.01,Take-profit 2×,1,10842,19,19,5777,ExRDobASUbxToS9HyPZK4GNRnR373PkioKf6zz47aV1i
+video,solana,conviction / SOL,2026-12-19T09:25,2026-12-19T09:26,100.0,54.84,-45.16,0.98,Trailing stop −10 % pod maximem,2,3105,97,81,4946,99Yq8KvaFGXrkL4iGYDKgMKoQMAhqE1wy7WDTRp8VrTB
+video,solana,HONSE / SOL,2026-12-19T09:25,2026-12-19T09:26,100.0,0.0,-100.0,0.98,Likvidita spadla z 13031 na 0 $ a cena se zřítila (rug pull),2,13031,199,127,41581,4eWEQuf9GBZG14ETsMDkMtXuccPZJ26qE9SkdtrGWg8j
+video,solana,Blanda / SOL,2026-12-19T09:20,2026-12-19T09:29,100.0,0.0,-100.0,1.53,Likvidita spadla z 12095 na 0 $ a cena se zřítila (rug pull),3,12095,30,29,7209,G2qpxxmUXf2GWcAbDtUnZVUJgpK5X9X16uii9SsG5DxQ
+video,solana,TOGI / SOL,2026-12-19T08:59,2026-12-19T09:30,100.0,50.33,-49.67,1.08,Pool uzavřen / přesunut – prodáno za poslední cenu,37,76764,4297,1989,214215,4pDYQqGd9DdaiprKTLJ8YZzdNwceHr5oP7Tke4rcwTcM
+prisny,solana,TOGI / SOL,2026-12-19T08:59,2026-12-19T09:30,100.0,50.33,-49.67,1.08,Pool uzavřen / přesunut – prodáno za poslední cenu,37,76764,4297,1989,214215,4pDYQqGd9DdaiprKTLJ8YZzdNwceHr5oP7Tke4rcwTcM
+video,solana,SANTAMUS / SOL,2026-12-19T09:28,2026-12-19T09:32,100.0,78.63,-21.37,0.98,Trailing stop −10 % pod maximem,23,33988,3976,3129,282481,611GXrcNGJKgacHTFW21Ncy8Edz46PACJJg8Z7YBBRT5
+prisny,solana,McEntee / SOL,2026-12-19T09:02,2026-12-19T09:35,100.0,3679.2,3579.2,78.25,Pool uzavřen / přesunut – prodáno za poslední cenu,50,158613,4382,1991,106916,Gr8h1zbSgTigBQhz8C234cuB58Ggd1QPD5et72EqL34d
+video,solana,ROCKET / SOL,2026-12-19T09:34,2026-12-19T09:35,100.0,83.06,-16.94,0.98,Trailing stop −10 % pod maximem,1,15830,40,12,0,9mCxd4UL1WTVrdyig2orn2BCEyTrgtm5mUPMkP7XyRvZ
+video,solana,MYRON / SOL,2026-12-19T09:34,2026-12-19T09:35,100.0,46.76,-53.24,0.98,Trailing stop −10 % pod maximem,1,3928,57,45,0,CBL838fJmVh2HmYLLx1Ly4ph7EvSSKogonP3Pid4nLex
+video,solana,CLAV / SOL,2026-12-19T09:28,2026-12-19T09:38,100.0,50.38,-49.62,1.11,Pool uzavřen / přesunut – prodáno za poslední cenu,2,35099,113,87,18371,91zuGH1yBXPHx9UAs37YkLNNdteUZww4FbUu69fRd9yR
+video,solana,FERWREN / SOL,2026-12-19T09:34,2026-12-19T09:38,100.0,52.95,-47.05,1.13,Pool uzavřen / přesunut – prodáno za poslední cenu,1,78470,67,67,0,AJrDCMpr6bUDGms5k9BQZ2mdUEgapU2Y4gDNxtedh524
+video,solana,HERMES / SOL,2026-12-19T08:44,2026-12-19T09:41,100.0,189.88,89.88,2.02,Take-profit 2×,57,12609,11440,698,42795,7MiExeAmbsA7PSMGrhhuWDxrfCLcVUewc5DRPEVDnT5C
+video,solana,FIBONACCI / SOL,2026-12-19T09:40,2026-12-19T09:41,100.0,0.0,-100.0,0.98,Likvidita spadla z 12227 na 0 $ a cena se zřítila (rug pull),2,12227,59,55,34952,9AFSC9A2MP44oxLgjgDBWFnxQqZ45nLk5xkg69JLX4sL
+video,solana,FIBONACCI / SOL,2026-12-19T09:40,2026-12-19T09:41,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,12841,80,72,41349,63PrUg5n7a5Ex1J779oc7U9o2YSRqDnfQMKsHd8Rmkpz
+video,solana,DONUT / SOL,2026-12-18T09:44,2026-12-19T09:45,100.0,94.67,-5.33,0.99,Časový limit 24 h,1,16870,20,20,60659,76o1YNyuNmgoUnHTUwd1Ypy86wdxG5CNTmbtaKY5ZZnU
+prisny,solana,SANTAMUS / SOL,2026-12-19T09:37,2026-12-19T09:48,100.0,86.17,-13.83,1.07,Trailing stop −15 % pod maximem,32,33719,6463,5214,250613,611GXrcNGJKgacHTFW21Ncy8Edz46PACJJg8Z7YBBRT5
+video,solana,MIMI / SOL,2026-12-19T09:40,2026-12-19T09:50,100.0,0.0,-100.0,1.61,Likvidita spadla z 11517 na 0 $ a cena se zřítila (rug pull),2,11517,18,17,6502,CEefJ2j3spCzxdRjzu4jmQfUEfKRcn6y3wxmLgAKcWcP
+video,solana,MYRIAD / SOL,2026-12-18T09:56,2026-12-19T09:57,100.0,93.42,-6.58,0.98,Časový limit 24 h,1,11501,87,81,38844,9uZkkZ12EbARhUVjuswQkeLUFQraUD7xN93przdKgj3y
+video,solana,Aerial / SOL,2026-12-19T09:58,2026-12-19T09:59,100.0,70.64,-29.36,0.98,Trailing stop −10 % pod maximem,1,3279,158,124,6777,7Lqxdan7YqAZmPhd3HGopofahgaAZhtExv3CT3hVEVj7
+video,solana,SPEED / SOL,2026-12-19T09:49,2026-12-19T10:00,100.0,68.01,-31.99,1.45,Pool uzavřen / přesunut – prodáno za poslední cenu,1,25001,62,57,12770,4xdghcvdUPfPzCupHyvpPimDEWRcWm78a8yuqX1ME19X
+video,solana,MIMI / SOL,2026-12-19T09:52,2026-12-19T10:05,100.0,189.7,89.7,2.12,Take-profit 2×,2,11504,20,19,6529,FWce8qrqPcAHQAEDiMM6HHU4HkFdmrwofw5vwkmAeCEh
+video,solana,BAWK / SOL,2026-12-19T10:04,2026-12-19T10:05,100.0,24.92,-75.08,0.98,Trailing stop −10 % pod maximem,2,10369,340,135,30595,Gxd2qedTYNbQSF96BZZZxWdLpPTkf3uUMaUAPb1iYHDo
+video,solana,Aerial / SOL,2026-12-19T10:01,2026-12-19T10:08,100.0,190.6,90.6,2.63,Take-profit 2×,2,23498,92,84,12536,2UwbfvziBWf8tTkWv8ENLMNC2dZc1wbzAd6HjkhZ9gYD
+video,solana,LEBDOVE / SOL,2026-12-19T10:10,2026-12-19T10:11,100.0,0.0,-100.0,0.98,Likvidita spadla z 77730 na 0 $ a cena se zřítila (rug pull),1,77730,33,32,40231,FGybELPEwgJxc5Ha92vL6DyTRPujKJ37XermHoGqXrek
+video,solana,BCF / SOL,2026-12-19T10:01,2026-12-19T10:14,100.0,189.54,89.54,2.02,Take-profit 2×,45,11367,4683,2081,18634,E7zwy91xQpJA96ii3RNeebNtFuvYCMAkdLEh7HDLsXyc
+video,solana,FINNBAGS / SOL,2026-12-19T10:07,2026-12-19T10:14,100.0,190.5,90.5,2.7,Take-profit 2×,2,16063,134,119,9206,CkHjFcmTX6xMnuonm3H6Sqm5FmGL9AuhYtjR28r5DuDa
+video,solana,FINNBAGS / SOL,2026-12-19T10:13,2026-12-19T10:14,100.0,5468.65,5368.65,116.3,Pool uzavřen / přesunut – prodáno za poslední cenu,1,12265,29,29,37791,2aa1jQY4haLfRB7KYgQjpgG3zHzojQeKSfS1VzJErWFU
