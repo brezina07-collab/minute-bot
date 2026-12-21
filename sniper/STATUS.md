@@ -1,21 +1,21 @@
 # Cvičný sniper – nové memecoiny (BEZ PENĚZ)
 
-_Aktualizováno: 2026-12-21 18:26 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
+_Aktualizováno: 2026-12-21 19:22 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
 
 Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Jako na videu** (hned nové tokeny), **Přísný** (jen tokeny, které přežily 30 min a mají velký zájem), **Trpělivý** (přežily 2 h, prodej až při 3× nebo poklesu o 30 %). Ethereum navíc kontrola podvodu. Prodej nejpozději po 24 h.
 
 | Varianta | Síť | Uzavřených | Ziskových | Vloženo | Výsledek | Nejlepší | Rug pully |
 |---|---|---|---|---|---|---|---|
-| Jako na videu | Ethereum | 93 | 13 (14 %) | 9,300 $ | **-4,744.43 $** (-51 %) | +85 $ | 40 |
-| Jako na videu | Solana | 3382 | 1380 (41 %) | 338,200 $ | **+3,049,367,062.84 $** (+901646 %) | +2,758,576,113 $ | 349 |
-| Přísný (přežil 30 min, větší zájem) | Ethereum | 14 | 5 (36 %) | 1,400 $ | **-98.49 $** (-7 %) | +85 $ | 0 |
-| Přísný (přežil 30 min, větší zájem) | Solana | 385 | 190 (49 %) | 38,500 $ | **+5,436,822,500.12 $** (+14121617 %) | +3,778,137,222 $ | 19 |
+| Jako na videu | Ethereum | 94 | 13 (14 %) | 9,400 $ | **-4,844.43 $** (-52 %) | +85 $ | 41 |
+| Jako na videu | Solana | 3409 | 1391 (41 %) | 340,900 $ | **+3,049,806,984.72 $** (+894634 %) | +2,758,576,113 $ | 354 |
+| Přísný (přežil 30 min, větší zájem) | Ethereum | 16 | 6 (38 %) | 1,600 $ | **-69.93 $** (-4 %) | +85 $ | 0 |
+| Přísný (přežil 30 min, větší zájem) | Solana | 389 | 191 (49 %) | 38,900 $ | **+5,437,259,808.96 $** (+13977532 %) | +3,778,137,222 $ | 19 |
 | Trpělivý (přežil 2 h, drží déle) | Ethereum | 6 | 1 (17 %) | 600 $ | **-214.97 $** (-36 %) | +2 $ | 0 |
-| Trpělivý (přežil 2 h, drží déle) | Solana | 139 | 51 (37 %) | 13,900 $ | **+9,829,043.01 $** (+70713 %) | +8,869,271 $ | 11 |
+| Trpělivý (přežil 2 h, drží déle) | Solana | 140 | 51 (36 %) | 14,000 $ | **+9,828,943.01 $** (+70207 %) | +8,869,271 $ | 12 |
 
-Posouzeno nových tokenů: Ethereum 2238, Solana 56489.
+Posouzeno nových tokenů: Ethereum 2253, Solana 56884.
 
-## Otevřené „pozice“ (49)
+## Otevřené „pozice“ (46)
 | Varianta | Síť | Token | Od (UTC) | Nákup | Maximum |
 |---|---|---|---|---|---|
 | video | Solana | PENGUIN / SOL | 12-20T19:45 | 1.82e-06 $ | 1.79e-06 $ |
@@ -29,10 +29,10 @@ Posouzeno nových tokenů: Ethereum 2238, Solana 56489.
 | video | Solana | LMAO / SOL | 12-21T00:48 | 1.4e-05 $ | 1.37e-05 $ |
 | video | Solana | SOLANA / SOL | 12-21T01:25 | 1.71e-06 $ | 1.68e-06 $ |
 | video | Solana | $Blaze / SOL | 12-21T02:58 | 7.52e-06 $ | 7.37e-06 $ |
-| video | Solana | USFF / SOL | 12-21T03:11 | 4.99 $ | 5.97 $ |
-| prisny | Solana | USFF / SOL | 12-21T03:11 | 4.99 $ | 5.97 $ |
+| video | Solana | USFF / SOL | 12-21T03:11 | 4.99 $ | 6.04 $ |
+| prisny | Solana | USFF / SOL | 12-21T03:11 | 4.99 $ | 6.04 $ |
 | video | Ethereum | rewardpointslop / WETH | 12-21T04:32 | 2.65e-05 $ | 2.6e-05 $ |
-| trpelivy | Solana | USFF / SOL | 12-21T04:35 | 5.1 $ | 5.97 $ |
+| trpelivy | Solana | USFF / SOL | 12-21T04:35 | 5.1 $ | 6.04 $ |
 | video | Solana | PumpMas / SOL | 12-21T05:33 | 1.97e-08 $ | 1.93e-08 $ |
 | video | Solana | KNOLO / SOL | 12-21T05:51 | 2.52e-07 $ | 2.47e-07 $ |
 | video | Solana | go / SOL | 12-21T06:55 | 6.33e-06 $ | 6.2e-06 $ |
@@ -42,11 +42,8 @@ Posouzeno nových tokenů: Ethereum 2238, Solana 56489.
 | video | Solana | TIMOTHÉE / SOL | 12-21T10:01 | 6.46e-05 $ | 0.000127 $ |
 | video | Solana | SOLC / SOL | 12-21T10:04 | 0.00722 $ | 0.00871 $ |
 | prisny | Solana | SOLC / SOL | 12-21T10:04 | 0.00722 $ | 0.00871 $ |
-| trpelivy | Solana | CSM / SOL | 12-21T11:15 | 3.39e-05 $ | 6.39e-05 $ |
 | video | Solana | TIGERV / SOL | 12-21T12:37 | 6.99e-06 $ | 6.86e-06 $ |
-| video | Solana | GRINCH / SOL | 12-21T12:43 | 0.205 $ | 0.201 $ |
 | video | Solana | Cheese / SOL | 12-21T12:52 | 0.00161 $ | 0.00171 $ |
-| video | Ethereum | DYPE / WETH | 12-21T12:56 | 9.7e-12 $ | 9.51e-12 $ |
 | video | Ethereum | 鳄小将 / WETH | 12-21T13:51 | 1.07e-05 $ | 1.05e-05 $ |
 | video | Solana | VAR / SOL | 12-21T13:54 | 2.67e-05 $ | 3.5e-05 $ |
 | video | Solana | drauwex / SOL | 12-21T14:24 | 9.57e-06 $ | 1.2e-05 $ |
@@ -55,44 +52,44 @@ Posouzeno nových tokenů: Ethereum 2238, Solana 56489.
 | trpelivy | Solana | VAR / SOL | 12-21T15:53 | 3.32e-05 $ | 3.5e-05 $ |
 | video | Solana | CALLBALL / SOL | 12-21T16:55 | 1.68e-06 $ | 1.76e-06 $ |
 | video | Solana | GRAB / SOL | 12-21T17:01 | 2.8e-06 $ | 2.74e-06 $ |
-| video | Solana | USFF / SOL | 12-21T17:01 | 0.214 $ | 0.225 $ |
-| video | Solana | CSM / SOL | 12-21T17:03 | 5.1e-05 $ | 7.06e-05 $ |
+| video | Solana | USFF / SOL | 12-21T17:01 | 0.214 $ | 0.235 $ |
+| video | Solana | CSM / SOL | 12-21T17:03 | 5.1e-05 $ | 8.49e-05 $ |
 | video | Ethereum | PEPE / WETH | 12-21T17:48 | 5.69e-12 $ | 1.02e-11 $ |
 | video | Solana | SOLC / SOL | 12-21T17:53 | 2.33e-05 $ | 2.29e-05 $ |
 | prisny | Solana | SOLC / SOL | 12-21T17:53 | 2.33e-05 $ | 2.29e-05 $ |
-| video | Solana | Bears / SOL | 12-21T18:02 | 4.75e-05 $ | 5.05e-05 $ |
-| prisny | Solana | Bears / SOL | 12-21T18:02 | 4.75e-05 $ | 5.05e-05 $ |
-| video | Solana | Bears / SOL | 12-21T18:05 | 9.62e-05 $ | 0.000142 $ |
-| prisny | Solana | CSM / SOL | 12-21T18:14 | 6.97e-05 $ | 7.06e-05 $ |
-| prisny | Ethereum | KEKIUS / WETH 0.01% | 12-21T18:18 | 9.26e-05 $ | 0.000117 $ |
-| video | Solana | NODAL / SOL | 12-21T18:18 | 7.08e-05 $ | 7.07e-05 $ |
-| video | Solana | DOROSHI / SOL | 12-21T18:25 | 0.000151 $ | 0.000148 $ |
+| prisny | Solana | CSM / SOL | 12-21T18:14 | 6.97e-05 $ | 8.49e-05 $ |
+| video | Solana | NODAL / SOL | 12-21T18:18 | 7.08e-05 $ | 8.88e-05 $ |
+| video | Solana | CHEESE / SOL | 12-21T18:35 | 0.000165 $ | 0.000162 $ |
+| prisny | Solana | CHEESE / SOL | 12-21T18:35 | 0.000165 $ | 0.000162 $ |
+| prisny | Solana | NODAL / SOL | 12-21T19:00 | 8.4e-05 $ | 8.88e-05 $ |
+| trpelivy | Solana | CSM / SOL | 12-21T19:03 | 8.12e-05 $ | 8.49e-05 $ |
+| video | Solana | SpaceX / SOL | 12-21T19:12 | 4.74e-05 $ | 5.33e-05 $ |
 
 ## Posledních 15 uzavřených
 | Varianta | Síť | Token | Zisk | Důvod |
 |---|---|---|---|---|
-| video | Solana | PUMPC / SOL | -16.14 $ | Trailing stop −10 % pod maximem |
-| video | Ethereum | Cheese / WETH 0.01% | -27.14 $ | Trailing stop −10 % pod maximem |
-| video | Solana | STREAM / SOL | -78.02 $ | Trailing stop −10 % pod maximem |
-| video | Solana | FLY / SOL | -74.68 $ | Trailing stop −10 % pod maximem |
-| video | Solana | SOLC / SOL | -4.59 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | CUTTER / SOL | -38.71 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | BEHALF / SOL | +9.57 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| prisny | Solana | Bears / SOL | +91.03 $ | Take-profit 2× |
-| video | Solana | Bears / SOL | +91.03 $ | Take-profit 2× |
-| prisny | Solana | CSM / SOL | +91.21 $ | Take-profit 2× |
-| video | Solana | CSM / SOL | +91.21 $ | Take-profit 2× |
-| video | Solana | Coucou / SOL | +90.84 $ | Take-profit 2× |
-| video | Solana | CONSTITUTI / SOL | +2,136,718.51 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | Hedgy / SOL | +3.20 $ | Trailing stop −10 % pod maximem |
-| video | Solana | PurrLM / SOL | -77.41 $ | Trailing stop −10 % pod maximem |
+| video | Solana | Pumpnofun / SOL | +9.35 $ | Trailing stop −10 % pod maximem |
+| video | Solana | FARTCOIN / SOL | -13.73 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Ethereum | DYPE / WETH | -100.00 $ | Likvidita spadla z 9536 na 0 $ a cena se zřítila (rug pull) |
+| video | Solana | RENT / SOL | -35.75 $ | Trailing stop −10 % pod maximem |
+| video | Solana | SOLC / SOL | -100.00 $ | Likvidita spadla z 10345 na 0 $ a cena se zřítila (rug pull) |
+| video | Solana | CAPI / SOL | +91.09 $ | Take-profit 2× |
+| video | Solana | USDQUAK / SOL | +2,548.76 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | SKYE / SOL | +90.57 $ | Take-profit 2× |
+| video | Solana | QUANTKIDV2 / SOL | -100.00 $ | Likvidita spadla z 11599 na 0 $ a cena se zřítila (rug pull) |
+| video | Solana | QUANTKIDV2 / SOL | -79.44 $ | Trailing stop −10 % pod maximem |
+| video | Solana | DOGS / SOL | +90.26 $ | Take-profit 2× |
+| trpelivy | Solana | CSM / SOL | -100.00 $ | Likvidita spadla z 32969 na 0 $ a cena se zřítila (rug pull) |
+| video | Solana | SOLC / SOL | +88.57 $ | Take-profit 2× |
+| video | Solana | UKCART / SOL | -100.00 $ | Likvidita spadla z 71540 na 0 $ a cena se zřítila (rug pull) |
+| prisny | Ethereum | Cheese / WETH 0.01% | +31.38 $ | Trailing stop −15 % pod maximem |
 
 ## Proč filtr tokeny odmítl
 | Důvod | Počet |
 |---|---|
-| malá likvidita | 47896 |
-| neobchoduje se proti WETH/SOL | 5360 |
-| příliš starý | 965 |
+| malá likvidita | 48220 |
+| neobchoduje se proti WETH/SOL | 5415 |
+| příliš starý | 971 |
 | riziko high | 61 |
 | kontrola podvodu nedostupná | 22 |
 | honeypot – nejde prodat | 5 |
