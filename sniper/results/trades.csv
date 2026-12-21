@@ -4154,3 +4154,32 @@ video,solana,ETHC / SOL,2026-12-21T22:48,2026-12-21T22:53,100.0,183.48,83.48,2.6
 video,solana,YOYOCHAN / SOL,2026-12-21T22:54,2026-12-21T22:55,100.0,25.93,-74.07,0.98,Trailing stop −10 % pod maximem,1,3621,62,49,6623,GR2RPsvPYMM5Pyu7QP45Jti89LSmMMqcNbG71UWintSX
 video,solana,PEPEC / SOL,2026-12-21T22:54,2026-12-21T22:55,100.0,44.79,-55.21,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,23709,22,21,2,7G3TSJiYvJo6VtpynFc1gMN5EwDSVdcaFxJxqMUnCcRT
 video,solana,STONKC / SOL,2026-12-21T22:57,2026-12-21T22:58,100.0,32.01,-67.99,0.98,Trailing stop −10 % pod maximem,2,3065,61,55,5656,AbYcKV1dCxe6FurMzUxf4EV3VHiyH3YQDrevwtMF6uFu
+video,eth,Trump gifts Elon / WETH,2026-12-20T23:09,2026-12-21T23:11,100.0,89.48,-10.52,0.98,Časový limit 24 h,60,11761,50,49,43032,0xdbba393842ca8038569375c9e70798181d3bf1e0
+video,solana,FELT / SOL,2026-12-21T23:07,2026-12-21T23:11,100.0,107.26,7.26,1.28,Trailing stop −10 % pod maximem,52,5474,890,330,9532,5AhN7twCub7zV8kqGp3nrER3SM2jgnpe65uTnVvqUiid
+video,solana,d/acc / SOL,2026-12-21T23:07,2026-12-21T23:11,100.0,98.76,-1.24,1.89,Trailing stop −10 % pod maximem,12,5102,2497,863,8860,H7CdGUcMUYbKkGsnfBun48et1igtdxhyxC3e6u5Xe3XY
+video,solana,Nietzsche / SOL,2026-12-21T23:10,2026-12-21T23:11,100.0,198.09,98.09,2.18,Pool uzavřen / přesunut – prodáno za poslední cenu,1,3987,186,150,9641,FeRrWx7BjA5rkgBGLRqPk99P6YrG2LARE8eTMLKPSuB4
+video,solana,QUANTAPAWS / SOL,2026-12-21T22:01,2026-12-21T23:12,100.0,191.71,91.71,6733.93,Take-profit 2×,93,172542,6321,871,96817,HLdsiwBjP5ha8AsWwmVn9Yi7Ay8sysmqvdCM1MG9UsRn
+prisny,solana,QUANTAPAWS / SOL,2026-12-21T22:01,2026-12-21T23:12,100.0,191.71,91.71,6733.93,Take-profit 2×,93,172542,6321,871,96817,HLdsiwBjP5ha8AsWwmVn9Yi7Ay8sysmqvdCM1MG9UsRn
+trpelivy,solana,QUANTAPAWS / SOL,2026-12-21T22:30,2026-12-21T23:12,100.0,287.4,187.4,6202.14,Take-profit 3×,121,185240,6342,179,105119,HLdsiwBjP5ha8AsWwmVn9Yi7Ay8sysmqvdCM1MG9UsRn
+video,solana,OBLIT / SOL,2026-12-21T23:00,2026-12-21T23:12,100.0,107.89,7.89,1.39,Trailing stop −10 % pod maximem,25,20381,3710,1322,102593,CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa
+video,solana,SOLCCAT / SOL,2026-12-21T23:16,2026-12-21T23:17,100.0,0.0,-100.0,0.98,Likvidita spadla z 13515 na 1 $ a cena se zřítila (rug pull),1,13515,28,28,7602,FqFWeXmqaNJgk2jh4eQ4mBJecH2gqY2qoVJfT1s4XPy6
+video,solana,BTCC / SOL,2026-12-21T23:16,2026-12-21T23:20,100.0,84.07,-15.93,1.01,Trailing stop −10 % pod maximem,30,25086,6339,4977,155026,4EMF2kTLfuCiQoxDUYQACyxqR1yqhEqqAF8sVttWE311
+video,solana,THREE / SOL,2026-12-21T23:19,2026-12-21T23:20,100.0,44.6,-55.4,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,9253,18,18,2,FZfsH6JabuvzroAzcZotoBSvqH98KMxUiVmYZNS4XxhW
+video,solana,StonksC / SOL,2026-12-21T23:19,2026-12-21T23:20,100.0,82.76,-17.24,0.98,Trailing stop −10 % pod maximem,55,19260,6814,4600,95347,H1aAyRtxJuYenDXLL9AhK27yS4dHt1ERsgea2B9ZGeuT
+prisny,solana,OBLIT / SOL,2026-12-21T23:07,2026-12-21T23:21,100.0,140.84,40.84,1.76,Trailing stop −15 % pod maximem,32,22644,4757,1605,126609,CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa
+prisny,solana,BTCC / SOL,2026-12-21T23:16,2026-12-21T23:21,100.0,76.47,-23.53,1.01,Trailing stop −15 % pod maximem,30,25086,6339,4977,155026,4EMF2kTLfuCiQoxDUYQACyxqR1yqhEqqAF8sVttWE311
+trpelivy,solana,SOLC / SOL,2026-12-21T22:09,2026-12-21T23:23,100.0,65.28,-34.72,0.98,Trailing stop −30 % pod maximem,1173,281153,558,319,3731434,DoDVVWc1V2DfimaYzFwrVcRpixrACC17zC2XzUEsvfJN
+video,solana,ROBBIE / SOL,2026-12-21T23:19,2026-12-21T23:23,100.0,105.54,5.54,2.25,Pool uzavřen / přesunut – prodáno za poslední cenu,1,13875,86,68,7815,75a6T6joMNcMhHaP2ijCLZtJZEpkL62JoXUGWpZH7Y1N
+video,solana,BUTTHOLE / SOL,2026-12-21T23:34,2026-12-21T23:38,100.0,25.79,-74.21,1.76,Trailing stop −10 % pod maximem,2,3416,134,108,0,3V7genKYoEBEdrqs42qvzAcZ1JBSWCAisNsa4tBozkNA
+video,solana,CONNECTOME / SOL,2026-12-21T23:34,2026-12-21T23:38,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,13784,25,24,0,Vwqia7wQsCrQGodniEzqFjAThxdsspXHJgyd2JbYi9b
+video,solana,mememas / SOL,2026-12-21T23:34,2026-12-21T23:38,100.0,18.02,-81.98,1.05,Trailing stop −10 % pod maximem,1,4141,118,93,0,7xvj1CYHqQ5WxgChyKuNwdctLvuDXEqyqZDHg67V55Y4
+video,solana,SANTAMUS / SOL,2026-12-21T23:37,2026-12-21T23:38,100.0,21.92,-78.08,0.98,Trailing stop −10 % pod maximem,1,3520,46,44,0,JB417SKZXBJTw4jQ9fWrpzGUGHuR4JXTJvTV1G6mGnZf
+prisny,solana,StonksC / SOL,2026-12-21T23:34,2026-12-21T23:39,100.0,81.62,-18.38,1.15,Trailing stop −15 % pod maximem,70,21382,7569,4461,115842,H1aAyRtxJuYenDXLL9AhK27yS4dHt1ERsgea2B9ZGeuT
+video,solana,XPAY / SOL,2026-12-21T21:53,2026-12-21T23:42,100.0,58.99,-41.01,1.26,Pool uzavřen / přesunut – prodáno za poslední cenu,347,41885,6113,510,43825,6aLwHr91ymevfSacUmifqRDqzPwGJteLsEi3kh1wnyP2
+prisny,solana,XPAY / SOL,2026-12-21T21:53,2026-12-21T23:42,100.0,58.99,-41.01,1.26,Pool uzavřen / přesunut – prodáno za poslední cenu,347,41885,6113,510,43825,6aLwHr91ymevfSacUmifqRDqzPwGJteLsEi3kh1wnyP2
+trpelivy,solana,XPAY / SOL,2026-12-21T21:53,2026-12-21T23:42,100.0,58.99,-41.01,1.26,Pool uzavřen / přesunut – prodáno za poslední cenu,347,41885,6113,510,43825,6aLwHr91ymevfSacUmifqRDqzPwGJteLsEi3kh1wnyP2
+video,solana,CHRISTMAS / SOL,2026-12-21T23:25,2026-12-21T23:44,100.0,189.31,89.31,2.12,Take-profit 2×,1,9336,58,51,26886,6fEtXJtcwHGMkuNapx4jCKJsFjS6b7DCaNYHmth64Pjq
+video,solana,CLANKER / SOL,2026-12-21T23:43,2026-12-21T23:44,100.0,82.1,-17.9,0.98,Trailing stop −10 % pod maximem,20,46988,8152,7485,518024,2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8
+video,solana,PILLY / SOL,2026-12-21T23:46,2026-12-21T23:47,100.0,48.9,-51.1,1.04,Pool uzavřen / přesunut – prodáno za poslední cenu,1,13468,36,31,7476,9rUoeSvPjCjmfsn1c5Zxugo5T4vfTqHod98wUd4YKkS3
+video,eth,WOJAK / WETH 0.01%,2026-12-21T23:51,2026-12-21T23:56,100.0,84.94,-15.06,1.04,Trailing stop −10 % pod maximem,15,18622,74,74,70295,0xe4f2f16a0e4fdffabe76f520cc8d228c7648d2a7
+video,solana,TICKER / SOL,2026-12-21T23:55,2026-12-21T23:56,100.0,0.0,-100.0,0.98,Likvidita spadla z 11848 na 0 $ a cena se zřítila (rug pull),2,11848,20,20,6378,7utnySczf7ZrixxAy9yXXd49N6VMujozA7gTNwsLuY6E
