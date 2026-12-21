@@ -3852,3 +3852,21 @@ video,solana,INSTAR / SOL,2026-12-21T11:48,2026-12-21T11:55,100.0,3.63,-96.37,1.
 video,eth,WORK / WETH,2026-12-21T06:31,2026-12-21T11:58,100.0,0.0,-100.0,0.98,Likvidita spadla z 9751 na 0 $ a cena se zřítila (rug pull),55,9751,50,50,14084,0x161bd724f85b9fe74459f46e1732498da8d2661c
 video,solana,RR / SOL,2026-12-21T11:54,2026-12-21T11:58,100.0,0.0,-100.0,1.18,Likvidita spadla z 24291 na 0 $ a cena se zřítila (rug pull),2,24291,61,58,12280,FNxx3ek93mGYdwHTsnxn7XtyLMv5ZouGwQgLvCTqz7gX
 video,solana,COLONY / SOL,2026-12-21T11:57,2026-12-21T11:58,100.0,47.98,-52.02,1.02,Pool uzavřen / přesunut – prodáno za poslední cenu,2,20296,36,33,53228,73TFH6A8gF1bEjz4aWqcC2YArP6xQGHqEZug7fRos852
+video,solana,Cheese / SOL,2026-12-21T11:42,2026-12-21T12:08,100.0,190.83,90.83,2.04,Take-profit 2×,2,23544,101,101,1628002,Gq4zMQs6vTcwWodeu2rKQu1tyBPkki43kLfT9LzBn6j2
+video,solana,COLONY / SOL,2026-12-21T11:48,2026-12-21T12:11,100.0,1411722.68,1411622.68,30023.21,Pool uzavřen / přesunut – prodáno za poslední cenu,3,20208,86,83,10446,7fWooaqMg4evU1rAzn2HZcP4sBrJrjoALcu3YaUwisdh
+video,solana,MIRIN / SOL,2026-12-21T12:04,2026-12-21T12:14,100.0,97.06,-2.94,1.02,Pool uzavřen / přesunut – prodáno za poslední cenu,2,22706,16,16,22807,DshrJusPqsbe1hASyHUXsSBGpVD8WCu2Lp2UjKwrbUUc
+video,solana,$CCOW / SOL,2026-12-20T12:15,2026-12-21T12:17,100.0,116.36,16.36,1.24,Časový limit 24 h,3,3947,26,11,10030,C4FJ3CUauBmJ6GybeFbwg4WchVm2UT5GdbRpkQHGixqf
+video,solana,WoW / SOL,2026-12-21T12:04,2026-12-21T12:17,100.0,73.26,-26.74,1.01,Trailing stop −10 % pod maximem,2,3172,21,16,1666,2GUARfx3ckJi7BtXBbb1ugtzZAbqX7t6kbhdBuRARETZ
+video,solana,NMW / SOL,2026-12-21T12:13,2026-12-21T12:20,100.0,135.74,35.74,2.89,Pool uzavřen / přesunut – prodáno za poslední cenu,12,21094,5423,2232,194830,G2UCM2Ufy4rCdP6BAiLBqCt2ogCzVYy8RHRnAV777Sdt
+video,solana,鳄小将 / SOL,2026-12-21T12:16,2026-12-21T12:20,100.0,79.48,-20.52,1.8,Pool uzavřen / přesunut – prodáno za poslední cenu,2,11661,21,21,37900,3Nsadak6MP9qbN6iTwDseEE7hf6s4bMzL5mkzBdgxGMm
+video,solana,ECDYON / SOL,2026-12-21T12:16,2026-12-21T12:20,100.0,16.71,-83.29,1.84,Trailing stop −10 % pod maximem,2,3328,134,106,7203,HzzHSshSgVN2teABGskrZaLu2cumic2nGCqPpKQdPwtA
+video,solana,WoW / SOL,2026-12-21T12:25,2026-12-21T12:26,100.0,82.08,-17.92,0.98,Trailing stop −10 % pod maximem,24,11566,3888,1245,35421,EKfNfc8Z8BqGBMvKB63i7uuzDbyovYLGG86BC3nXYTDL
+video,solana,鳄小将 / SOL,2026-12-21T12:25,2026-12-21T12:29,100.0,1174309.93,1174209.93,24974.14,Pool uzavřen / přesunut – prodáno za poslední cenu,2,11895,207,164,55930,9m2tHtXBQUtRUcC3guFYUuRHwZhEVwQj6ug9vrsfQCXX
+video,solana,Jeff / SOL,2026-12-21T12:04,2026-12-21T12:30,100.0,157.8,57.8,1.85,Trailing stop −10 % pod maximem,1,24301,19,19,12306,HDs4xP9H2fHS3xZUAioYgZXaKvQkP1zNnU6LwtVyZzAz
+video,solana,鳄小将 / SOL,2026-12-21T12:31,2026-12-21T12:35,100.0,189.62,89.62,2.27,Take-profit 2×,2,11311,27,26,52498,7Yni4cK8saTcniBRKs7tYQE7TeGNLPRUUSGGtxaWhhgg
+video,solana,PHYLLO / SOL,2026-12-20T12:36,2026-12-21T12:38,100.0,128.63,28.63,1.35,Časový limit 24 h,1,13061,23,21,0,YJvHSPTLMJ9xqPhvheispDwosxpaCkyJfSGTRx9ZYUS
+video,solana,鳄小将 / SOL,2026-12-21T12:37,2026-12-21T12:44,100.0,97.93,-2.07,2.08,Pool uzavřen / přesunut – prodáno za poslední cenu,3,27993,56,50,14280,GaqkFvnYQ5KEWbWRyiVKLJFfsZ5xNLP7J2HcDwwukKkt
+video,solana,Cheese / SOL,2026-12-21T12:37,2026-12-21T12:45,100.0,97.58,-2.42,1.02,Pool uzavřen / přesunut – prodáno za poslední cenu,3,37828,22,18,42308,6vL4s6vRvATurdDY8N4ikmiV8ANcQJSWitXAprXgSCjv
+video,solana,INSTAR / SOL,2026-12-21T12:40,2026-12-21T12:45,100.0,0.0,-100.0,1.11,Likvidita spadla z 19545 na 0 $ a cena se zřítila (rug pull),2,19545,19,18,0,A4748iJ5Jj9NSaqHLPXPwqUz648oko7Pu5hB9rmW4r5W
+video,solana,SantaMusk / SOL,2026-12-21T10:59,2026-12-21T12:50,100.0,5155.19,5055.19,109.64,Pool uzavřen / přesunut – prodáno za poslední cenu,2,122310,45,33,64192,4qdyYPyma2UwQ8aUuUcuSNBJYGm3ixBhyUYHKjwrtdDx
+prisny,solana,SantaMusk / SOL,2026-12-21T12:04,2026-12-21T12:50,100.0,3914.82,3814.82,83.26,Pool uzavřen / přesunut – prodáno za poslední cenu,67,150349,6906,1750,84386,4qdyYPyma2UwQ8aUuUcuSNBJYGm3ixBhyUYHKjwrtdDx
