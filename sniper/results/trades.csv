@@ -4654,3 +4654,43 @@ trpelivy,solana,fomo / SOL,2026-12-22T12:09,2026-12-22T14:31,100.0,101.35,1.35,1
 video,solana,ORACLE / SOL,2026-12-22T14:29,2026-12-22T14:33,100.0,88.75,-11.25,1.89,Pool uzavřen / přesunut – prodáno za poslední cenu,2,9731,23,23,5572,6s9QFxBMSUZD4pJk7hVvGqViYkBCuF4f3Jvt3PLReyJU
 video,solana,CUB / SOL,2026-12-22T14:32,2026-12-22T14:34,100.0,70.04,-29.96,1.66,Pool uzavřen / přesunut – prodáno za poslední cenu,2,12229,52,47,39832,6RRbHLpiaiZJbvAGQbjFDgQykpQzF2hA3RJaHYijyiNx
 video,solana,MONEY / SOL,2026-12-22T14:32,2026-12-22T14:39,100.0,70.51,-29.49,1.5,Pool uzavřen / přesunut – prodáno za poslední cenu,2,13410,136,128,44319,6Mjmd1K9spCz46s3ytQ17tppYTaNmHYmpnp98TwE6To2
+video,solana,Christmas / SOL,2026-12-22T14:17,2026-12-22T14:42,100.0,190.87,90.87,2.1,Take-profit 2×,2,24190,45,44,12966,GLrdMwgbK8n3NVy6d1DG5FkA9j4Mnm9xWhwM1Z8MugUY
+video,solana,SOLC / SOL,2026-12-22T14:29,2026-12-22T14:44,100.0,43.9,-56.1,1.04,Pool uzavřen / přesunut – prodáno za poslední cenu,21,31949,7359,2144,377162,Gasz1VpGoeAFkHptz5aPzqYzXWumHne6RCaQnZ3BKDtV
+prisny,solana,SOLC / SOL,2026-12-22T14:38,2026-12-22T14:44,100.0,41.22,-58.78,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,30,34203,9741,2146,410077,Gasz1VpGoeAFkHptz5aPzqYzXWumHne6RCaQnZ3BKDtV
+video,solana,Jubb / SOL,2026-12-22T14:41,2026-12-22T14:45,100.0,24.97,-75.03,1.92,Trailing stop −10 % pod maximem,3,3509,33,33,7723,4DNT3U9Ddfb5drrhGUw2s4KPEbPZqmPoCWJCQLWjXUdb
+prisny,solana,GRINCH / SOL,2026-12-22T14:43,2026-12-22T14:45,100.0,72.11,-27.89,0.98,Trailing stop −15 % pod maximem,132,24666,4019,1283,145058,AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd
+video,solana,STABLE / SOL,2026-12-22T14:46,2026-12-22T14:47,100.0,45.77,-54.23,0.98,Trailing stop −10 % pod maximem,2,3125,27,24,3711,4bXwpzyKXX8WNXyecX34aP9GoRoX2cWW2ShfNpZmpN5v
+video,solana,PAPER / SOL,2026-12-22T14:46,2026-12-22T14:48,100.0,77.16,-22.84,1.64,Pool uzavřen / přesunut – prodáno za poslední cenu,2,12711,106,84,9262,J238dUfvC81sxxNSqTPfksCghtPQU2N1Hdck2CyVtt3H
+video,solana,Grinch / SOL,2026-12-22T14:49,2026-12-22T14:54,100.0,85.06,-14.94,1.81,Pool uzavřen / přesunut – prodáno za poslední cenu,2,7778,32,32,4671,GAsW11qY2bEq3ASJgA8h2XF8rrBJwtuHUne3Z9ZhtKWL
+video,solana,Classics / SOL,2026-12-22T14:52,2026-12-22T14:57,100.0,118.73,18.73,1.49,Trailing stop −10 % pod maximem,33,35086,10416,2332,266965,FFoazizYd3nsfxkHZbEVXfLPkqaMoRsZoVBjsu9n2QWp
+prisny,solana,Classics / SOL,2026-12-22T14:52,2026-12-22T14:57,100.0,118.73,18.73,1.49,Trailing stop −15 % pod maximem,33,35086,10416,2332,266965,FFoazizYd3nsfxkHZbEVXfLPkqaMoRsZoVBjsu9n2QWp
+video,solana,Gpt / SOL,2026-12-21T14:58,2026-12-22T14:59,100.0,91.73,-8.27,0.98,Časový limit 24 h,2,3995,42,11,10103,AFEsRjbFs76yuh9k9FGcNiyjPnbaGm5GNFZ63NKickxN
+video,solana,TinfoilCat / SOL,2026-12-22T14:41,2026-12-22T14:59,100.0,190.84,90.84,2.08,Take-profit 2×,3,23724,41,41,1680885,H4zH6ra1EzY8Cj5y2Rn3cNig8GcGL2DAsd16iX55g2VG
+video,solana,BLOOD / SOL,2026-12-22T14:58,2026-12-22T14:59,100.0,26.54,-73.46,0.98,Trailing stop −10 % pod maximem,2,3684,19,18,5474,BqJVnwfEi8g2ERtCXfVDKYsYpp7PyCwFbk3FsPcJvpgt
+video,solana,Datacat / SOL,2026-12-22T14:55,2026-12-22T15:02,100.0,199.38,99.38,4.24,Pool uzavřen / přesunut – prodáno za poslední cenu,2,11031,30,29,6277,4oFyb38RAR2T8Y4b9z3Du82Z2y4F4FDDJT3XDHsSmsPg
+video,solana,BDNS / SOL,2026-12-22T15:01,2026-12-22T15:03,100.0,69.81,-30.19,1.04,Trailing stop −10 % pod maximem,3,6673,71,63,14205,AobAUHhLNZM1PgyunkFyUkUygpdFzxyzW4N32pYwxxTh
+video,solana,Grinch / SOL,2026-12-22T14:55,2026-12-22T15:05,100.0,190.7,90.7,8.81,Take-profit 2×,2,23810,39,39,12758,6qKbkFYv8DaR6RmxVSNzbC4jStssa62NBV4tZyYZqpRa
+video,solana,Grinch / SOL,2026-12-22T15:04,2026-12-22T15:05,100.0,97.83,-2.17,1.03,Pool uzavřen / přesunut – prodáno za poslední cenu,2,15872,70,55,16420,F3P2GPBfd5XP3ivNRzpfmpLqZLCJkyXB2uMoqe1Ep37P
+video,solana,JASMINE / SOL,2026-12-22T15:07,2026-12-22T15:08,100.0,217.87,117.87,2.43,Pool uzavřen / přesunut – prodáno za poslední cenu,2,3770,330,322,9381,JE562ovxMp2nMthKXNVaXzJ2UaqoZi9BkiM49iWtofrU
+video,solana,CAUCUS / SOL,2026-12-22T15:07,2026-12-22T15:11,100.0,184.92,84.92,2.34,Take-profit 2×,2,3016,20,20,3354,6rTB4fCzZFzKZRjpLCK1FLFq5Pfpdejshk3dAKGH8xDX
+video,solana,ETCHES / SOL,2026-12-22T15:07,2026-12-22T15:14,100.0,95.63,-4.37,1.63,Trailing stop −10 % pod maximem,2,7706,42,34,8154,4WQMoyFwDF9A8BKTmvubdXZ2ZLsPizfS5UufoYdiFwdK
+video,solana,Grinch / SOL,2026-12-22T15:10,2026-12-22T15:17,100.0,188.57,88.57,2.14,Take-profit 2×,2,7635,32,31,4658,BSHU1Sida4i31fdy6SS9t9xW7DeR6nJEP2HmW7J4wRdW
+video,solana,Trilly / SOL,2026-12-22T15:13,2026-12-22T15:17,100.0,77.02,-22.98,0.98,Trailing stop −10 % pod maximem,49,26836,8825,1669,166385,FGDGyPJyo9armXhx9kyDgMR29tGAdFZFSJ6JEksxuE7q
+prisny,solana,Trilly / SOL,2026-12-22T15:13,2026-12-22T15:17,100.0,77.02,-22.98,0.98,Trailing stop −15 % pod maximem,49,26836,8825,1669,166385,FGDGyPJyo9armXhx9kyDgMR29tGAdFZFSJ6JEksxuE7q
+video,solana,Grinch / SOL,2026-12-22T15:04,2026-12-22T15:20,100.0,189.52,89.52,2.31,Take-profit 2×,2,10169,24,24,5154,864bx3NavkipprJxK5dVDja4QvPb3jTWfUgkNu3cKWBS
+video,solana,Aplzero / SOL,2026-12-22T15:13,2026-12-22T15:20,100.0,73.39,-26.61,1.56,Pool uzavřen / přesunut – prodáno za poslední cenu,2,72650,36,36,38580,HhNQ67c89gmLFegXAA1uC9T7P5q6KVJipKEXvcFvYxkq
+video,solana,Paper / SOL,2026-12-22T15:16,2026-12-22T15:20,100.0,91.92,-8.08,1.96,Pool uzavřen / přesunut – prodáno za poslední cenu,2,9760,39,36,5106,FHNWXnU3nRWfdWNRKSEj7q74J38hZhiB18BLQEHn5J6d
+video,solana,L2E / SOL,2026-12-22T15:16,2026-12-22T15:20,100.0,103.22,3.22,1.08,Pool uzavřen / přesunut – prodáno za poslední cenu,2,77099,16,16,77464,BsuJ1uQfdKFKJ8jpgtSxpd7dkmcBgJf9fBPqtfgiE263
+video,solana,Skillcoin / SOL,2026-12-22T15:16,2026-12-22T15:20,100.0,21.12,-78.88,1.7,Trailing stop −10 % pod maximem,2,3848,64,63,8635,HpyhDNW4uBeYq5hsNhB7hko71C7m3GpE9Azi5kr46wNm
+video,solana,Grinch / SOL,2026-12-22T15:01,2026-12-22T15:21,100.0,190.88,90.88,2.01,Take-profit 2×,2,24712,27,27,17232,Eub8mBkjEUjSNcotA6NQVM5x6ABSyrTtRWLStEacnqFw
+video,solana,BLUECOLLAR / SOL,2026-12-22T15:22,2026-12-22T15:23,100.0,189.62,89.62,2.22,Take-profit 2×,2,12134,128,82,35809,3MH6CThXs3j2hSTcQHD3tPRTWdLYjd5jDAe1iSgJwCQu
+video,solana,SOLC / SOL,2026-12-22T15:04,2026-12-22T15:24,100.0,190.83,90.83,2.14,Take-profit 2×,2,23758,49,48,12240,8xHWCK5AJsyd1LynbPxrZqJuzZRAA7B2U41pCRCRVAoT
+video,solana,BUNK / SOL,2026-12-22T13:56,2026-12-22T15:26,100.0,136.08,36.08,1.59,Trailing stop −10 % pod maximem,42,65450,4295,2006,218314,9CGyWBFAHzxJKQrEcsvy7n31fFiUwz5eNFUn5SUrGaYY
+trpelivy,solana,Grinch / SOL,2026-12-22T14:08,2026-12-22T15:26,100.0,93.64,-6.36,1.43,Trailing stop −30 % pod maximem,122,63154,12346,4706,853568,4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN
+video,solana,MRBEAST / SOL,2026-12-22T15:25,2026-12-22T15:26,100.0,148.62,48.62,1.62,Pool uzavřen / přesunut – prodáno za poslední cenu,2,3745,252,184,6312,4zxTWiGw5G9BNUVNLmLuS7EwKfbTd4M8dkM424GxoypX
+video,solana,L2E / SOL,2026-12-22T15:25,2026-12-22T15:26,100.0,98.22,-1.78,1.03,Pool uzavřen / přesunut – prodáno za poslední cenu,3,21492,19,18,22038,4daP2Q6RHE5StSKXB4pr43PABB2jds4nDHJ9ecp56Cs9
+video,solana,L2E / SOL,2026-12-22T15:19,2026-12-22T15:29,100.0,189.47,89.47,2.07,Take-profit 2×,2,9992,114,112,5289,D7kJfJmpHdyvyPZqWBAydphwxNTcgUgkABFnKAN84Aqe
+video,solana,L2E / SOL,2026-12-22T15:25,2026-12-22T15:32,100.0,121.89,21.89,1.43,Trailing stop −10 % pod maximem,28,27681,4194,1983,119485,2MwKJFDMozyYN9amTj8wm9nxa5FiL79vfBcmXNCt4pRB
+video,solana,SCORE / SOL,2026-12-22T15:31,2026-12-22T15:32,100.0,29.88,-70.12,0.98,Trailing stop −10 % pod maximem,2,3133,22,19,5069,4JgDa5FgqVzNRxY98yiMPdnrk6BVkbXK9oTr6KLPErw9
+prisny,solana,L2E / SOL,2026-12-22T15:28,2026-12-22T15:33,100.0,122.87,22.87,1.57,Trailing stop −15 % pod maximem,31,27374,4357,2039,121223,2MwKJFDMozyYN9amTj8wm9nxa5FiL79vfBcmXNCt4pRB
+video,solana,SCORE / SOL,2026-12-22T15:31,2026-12-22T15:35,100.0,50.64,-49.36,1.08,Pool uzavřen / přesunut – prodáno za poslední cenu,2,13676,19,19,49638,Ca3h4qtVsBSAq95C5tCMFuD5UP6Zzwyuva2dT6MZkQMn
