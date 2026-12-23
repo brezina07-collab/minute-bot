@@ -1,24 +1,23 @@
 # Cvičný sniper – nové memecoiny (BEZ PENĚZ)
 
-_Aktualizováno: 2026-12-23 18:19 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
+_Aktualizováno: 2026-12-23 19:14 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
 
 Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Jako na videu** (hned nové tokeny), **Přísný** (jen tokeny, které přežily 30 min a mají velký zájem), **Trpělivý** (přežily 2 h, prodej až při 3× nebo poklesu o 30 %). Ethereum navíc kontrola podvodu. Prodej nejpozději po 24 h.
 
 | Varianta | Síť | Uzavřených | Ziskových | Vloženo | Výsledek | Nejlepší | Rug pully |
 |---|---|---|---|---|---|---|---|
 | Jako na videu | Ethereum | 135 | 19 (14 %) | 13,500 $ | **-6,853.23 $** (-51 %) | +85 $ | 59 |
-| Jako na videu | Solana | 4715 | 1899 (40 %) | 471,500 $ | **+3,080,756,442.44 $** (+653395 %) | +2,758,576,113 $ | 521 |
+| Jako na videu | Solana | 4736 | 1902 (40 %) | 473,600 $ | **+3,082,108,620.31 $** (+650783 %) | +2,758,576,113 $ | 522 |
 | Přísný (přežil 30 min, větší zájem) | Ethereum | 21 | 7 (33 %) | 2,100 $ | **-49.49 $** (-2 %) | +85 $ | 0 |
-| Přísný (přežil 30 min, větší zájem) | Solana | 515 | 242 (47 %) | 51,500 $ | **+5,442,617,431.20 $** (+10568189 %) | +3,778,137,222 $ | 22 |
+| Přísný (přežil 30 min, větší zájem) | Solana | 516 | 242 (47 %) | 51,600 $ | **+5,442,617,410.36 $** (+10547708 %) | +3,778,137,222 $ | 22 |
 | Trpělivý (přežil 2 h, drží déle) | Ethereum | 8 | 1 (12 %) | 800 $ | **-286.25 $** (-36 %) | +2 $ | 0 |
 | Trpělivý (přežil 2 h, drží déle) | Solana | 193 | 68 (35 %) | 19,300 $ | **+9,837,881.39 $** (+50973 %) | +8,869,271 $ | 14 |
 
-Posouzeno nových tokenů: Ethereum 2945, Solana 76476.
+Posouzeno nových tokenů: Ethereum 2962, Solana 76997.
 
-## Otevřené „pozice“ (40)
+## Otevřené „pozice“ (45)
 | Varianta | Síť | Token | Od (UTC) | Nákup | Maximum |
 |---|---|---|---|---|---|
-| video | Solana | SANDI / SOL | 12-22T18:27 | 5.1e-06 $ | 5.03e-06 $ |
 | video | Solana | Dog Think / SOL | 12-22T20:07 | 5.29e-06 $ | 5.19e-06 $ |
 | video | Solana | CACC / SOL | 12-22T20:39 | 1.69e-06 $ | 1.67e-06 $ |
 | video | Solana | chopsticks / SOL | 12-22T20:51 | 1.72e-06 $ | 1.71e-06 $ |
@@ -56,34 +55,40 @@ Posouzeno nových tokenů: Ethereum 2945, Solana 76476.
 | video | Solana | PIP / SOL | 12-23T17:11 | 1.7e-06 $ | 1.77e-06 $ |
 | video | Solana | Clawd / SOL | 12-23T17:13 | 1.71e-06 $ | 1.68e-06 $ |
 | video | Solana | Web4 / SOL | 12-23T17:35 | 1.68e-06 $ | 1.65e-06 $ |
-| video | Solana | Bunker / SOL | 12-23T18:07 | 1.71e-06 $ | 1.68e-06 $ |
-| video | Solana | humanso / SOL | 12-23T18:15 | 0.000142 $ | 0.000149 $ |
+| video | Solana | Bunker / SOL | 12-23T18:07 | 1.71e-06 $ | 1.69e-06 $ |
+| video | Solana | USQR / SOL | 12-23T18:35 | 0.123 $ | 0.121 $ |
+| prisny | Solana | Wifmas / SOL | 12-23T18:35 | 0.000302 $ | 0.000317 $ |
+| trpelivy | Solana | Wifmas / SOL | 12-23T18:35 | 0.000302 $ | 0.000317 $ |
+| prisny | Solana | USOV / SOL | 12-23T18:35 | 0.324 $ | 0.324 $ |
+| trpelivy | Solana | USOV / SOL | 12-23T18:35 | 0.324 $ | 0.324 $ |
+| video | Solana | 羊 2027 / SOL | 12-23T18:59 | 1.87e-05 $ | 2.51e-05 $ |
+| video | Solana | OILGENIE / SOL | 12-23T19:03 | 0.0352 $ | 0.0507 $ |
 
 ## Posledních 15 uzavřených
 | Varianta | Síť | Token | Zisk | Důvod |
 |---|---|---|---|---|
+| video | Solana | P27 / SOL | -53.95 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
 | video | Solana | USQR / SOL | -53.95 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | Harvo / SOL | -30.82 $ | Trailing stop −10 % pod maximem |
+| video | Solana | Harvo / SOL | -100.00 $ | Likvidita spadla z 16827 na 1 $ a cena se zřítila (rug pull) |
+| video | Solana | LinuxRunner / SOL | -86.59 $ | Trailing stop −10 % pod maximem |
+| video | Solana | EA / SOL | +84.20 $ | Take-profit 2× |
+| video | Solana | USQR / SOL | -53.95 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | XMSEVEVE / SOL | -91.63 $ | Trailing stop −10 % pod maximem |
+| prisny | Solana | humanso / SOL | -20.84 $ | Trailing stop −15 % pod maximem |
+| video | Solana | P27 / SOL | -26.45 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | BABYELON / SOL | +1,353,069.57 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
 | video | Solana | USQR / SOL | -54.19 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | GOD IS GOOD / SOL | +23.26 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | humanso / SOL | -11.39 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | TWSIM / SOL | -53.95 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | USFF / SOL | -53.95 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | pip / SOL | +90.77 $ | Take-profit 2× |
-| video | Solana | HUMANSO / SOL | +90.35 $ | Take-profit 2× |
-| video | Solana | Singularity / SOL | -14.86 $ | Časový limit 24 h |
-| video | Solana | Parker / SOL | +90.64 $ | Take-profit 2× |
-| video | Solana | USFF / SOL | -53.60 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | USFF / SOL | -53.80 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | Pumpmas / SOL | +83.27 $ | Take-profit 2× |
-| video | Solana | USFF / SOL | +164.76 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | pip / SOL | -22.33 $ | Trailing stop −10 % pod maximem |
+| video | Solana | USQR / SOL | -53.95 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | P27 / SOL | -53.95 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | USQR / SOL | -53.95 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
 
 ## Proč filtr tokeny odmítl
 | Důvod | Počet |
 |---|---|
-| malá likvidita | 64708 |
-| neobchoduje se proti WETH/SOL | 7363 |
-| příliš starý | 1330 |
+| malá likvidita | 65146 |
+| neobchoduje se proti WETH/SOL | 7403 |
+| příliš starý | 1340 |
 | riziko high | 86 |
 | kontrola podvodu nedostupná | 36 |
 | honeypot – nejde prodat | 7 |
