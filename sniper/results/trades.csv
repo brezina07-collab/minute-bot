@@ -5764,3 +5764,22 @@ video,solana,‮lebaB / SOL,2026-12-24T02:14,2026-12-24T02:19,100.0,102.59,2.59,
 video,solana,LCATS / SOL,2026-12-24T02:18,2026-12-24T02:23,100.0,0.0,-100.0,1.08,Likvidita spadla z 19969 na 4 $ a cena se zřítila (rug pull),1,19969,17,17,10434,J9gc9zquUa3VM9YcLsRC9e8ce9qQbFRrCxi2ddcKCvvD
 video,solana,LEAR / SOL,2026-12-24T02:28,2026-12-24T02:31,100.0,189.9,89.9,3.13,Take-profit 2×,2,12221,56,54,34592,Gtrvx3aLcMQFnEctNcwGBE9Gz1QydzVi8Ud9jkqpAb9T
 video,solana,BRO / SOL,2026-12-24T02:32,2026-12-24T02:33,100.0,83.72,-16.28,0.98,Trailing stop −10 % pod maximem,166,20291,3597,1186,89264,Ho7ofz2Ld6aM4Jya47Xy4wQsNiqz9f8TSV7kgv2JHCMM
+prisny,solana,BRO / SOL,2026-12-24T02:32,2026-12-24T02:34,100.0,75.17,-24.83,0.98,Trailing stop −15 % pod maximem,166,20291,3597,1186,89264,Ho7ofz2Ld6aM4Jya47Xy4wQsNiqz9f8TSV7kgv2JHCMM
+video,solana,FCR / SOL,2026-12-24T02:36,2026-12-24T02:37,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,178154,41,10,248884468,BH7eZ8hUoQtfGuyNy4XSaf23fsmbHYrdqvdiKnUsMCZn
+video,solana,GPRO / SOL,2026-12-24T02:36,2026-12-24T02:37,100.0,4.02,-95.98,0.98,Trailing stop −10 % pod maximem,2,9423,15,15,0,FFBqG5ECFaQ5jsEb3E6mkjqJoJsxHdQP1Dedr5qorYHG
+video,eth,Pepemas / WETH,2026-12-24T02:40,2026-12-24T02:47,100.0,180.76,80.76,2.16,Take-profit 2×,5,4389,16,16,3337,0xfd60a3bbc635ccf4568ae338723a57cb2eb800a5
+video,solana,LEAR / SOL,2026-12-24T02:38,2026-12-24T02:47,100.0,70.03,-29.97,1.49,Pool uzavřen / přesunut – prodáno za poslední cenu,2,24392,45,41,0,CWm7J34m5HrUHyWN7xJptT2UGFQqHB5UYkwydUB9bxcL
+prisny,solana,ZOLC / SOL,2026-12-24T02:46,2026-12-24T02:51,100.0,86.65,-13.35,1.08,Trailing stop −15 % pod maximem,45,40837,16105,6063,381114,6PUBZ5truZ77fEBcxcfmsP4tdtGSwGsSmfsptfkovZAP
+video,solana,Hocseal / SOL,2026-12-24T02:48,2026-12-24T02:51,100.0,65.49,-34.51,1.39,Pool uzavřen / přesunut – prodáno za poslední cenu,2,54540,33,33,29840,9ceEDnhTnaUi2wWMTNDEWibeehLYoEr7a4ViUUrkWCQF
+video,solana,TESLA / SOL,2026-12-24T02:16,2026-12-24T02:59,100.0,189.33,89.33,2.01,Take-profit 2×,2,10250,19,19,5221,D6b22Uj9LKPjJvrq7oaGNaH7oYAUx4GWKyQkbKktvTFu
+video,solana,LEAR / SOL,2026-12-24T02:50,2026-12-24T02:59,100.0,142.85,42.85,1.5,Pool uzavřen / přesunut – prodáno za poslední cenu,2,28404,16,14,30329,4azhNyu9m5hDdfNaDNTrJsQXYksCKYTHVkwcEhTdAmnN
+video,solana,BRKDRUM / SOL,2026-12-24T02:54,2026-12-24T03:01,100.0,60.95,-39.05,1.3,Pool uzavřen / přesunut – prodáno za poslední cenu,2,60386,46,46,32714,BZ19bVzdterNAJ2KbdWiWu9yUyNDHbKLucRy3NRxHNAo
+video,solana,LEAR / SOL,2026-12-24T03:00,2026-12-24T03:01,100.0,78.38,-21.62,0.98,Trailing stop −10 % pod maximem,2,9574,26,25,33756,HvGo6TcGsVT3q4C4J9dAWw7yiAv6NNyjJGi69D5cfa9s
+video,solana,GPRO / SOL,2026-12-24T03:02,2026-12-24T03:03,100.0,187.13,87.13,3.86,Take-profit 2×,2,20280,73,70,85947,9GPF61RHkk2nUd5UwR2h9dx9GSkZ1VjYVmXMv7JDfzZa
+video,solana,花兒 / SOL,2026-12-24T03:04,2026-12-24T03:05,100.0,68.89,-31.11,1.47,Pool uzavřen / přesunut – prodáno za poslední cenu,2,13923,179,159,82502,5XG42rqQhnhMJU91vFhzCuoQkjGXvPXGLwK6ZcuAmana
+video,solana,GOLEM / SOL,2026-12-24T03:00,2026-12-24T03:09,100.0,124.78,24.78,1.56,Trailing stop −10 % pod maximem,2,3743,149,113,7356,5CQzTjmum2PHngVbNb1X1Pe6AMJCjBdWT59c5jfSb7iA
+video,solana,FCR / SOL,2026-12-24T03:10,2026-12-24T03:11,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,177802,37,11,251853296,93Yx6E6CrecjeydMELpJ1q8m9WzgU11qjJmz9Gwgc2Ha
+video,solana,BRUH / SOL,2026-12-24T03:14,2026-12-24T03:15,100.0,184.71,84.71,2.37,Take-profit 2×,2,4805,92,78,3572,ApcD46EePqs2SPqu7EY7uSacFV3EzQm4rWguLhctzpHS
+video,solana,Classchy / SOL,2026-12-24T03:08,2026-12-24T03:17,100.0,71.5,-28.5,1.52,Pool uzavřen / přesunut – prodáno za poslední cenu,3,25098,65,54,13323,AtKmd3WHnjDvzsJ34NSaHnBL5LN4LFvPELrxU3He7WZM
+video,solana,DWTD / SOL,2026-12-24T03:16,2026-12-24T03:17,100.0,57.18,-42.82,0.98,Trailing stop −10 % pod maximem,2,4083,151,114,9675,8woZSGaXVk6Nfdzo61E6m7gqU3o1LbxWukhpLwRhQdLT
+video,solana,SUNSHINE / SOL,2026-12-24T03:20,2026-12-24T03:27,100.0,50.12,-49.88,1.07,Pool uzavřen / přesunut – prodáno za poslední cenu,2,12418,67,65,38074,2icu3UKpRKCP8WFotVebCdGQBCKTP1ji8fnuoHjyE3SA
