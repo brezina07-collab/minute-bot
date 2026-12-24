@@ -1,6 +1,6 @@
 # Cvičný sniper – nové memecoiny (BEZ PENĚZ)
 
-_Aktualizováno: 2026-12-24 09:54 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
+_Aktualizováno: 2026-12-24 10:49 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
 
 Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Jako na videu** (hned nové tokeny), **Přísný** (jen tokeny, které přežily 30 min a mají velký zájem), **Trpělivý** (přežily 2 h, prodej až při 3× nebo poklesu o 30 %). Ethereum navíc kontrola podvodu. Prodej nejpozději po 24 h.
 
@@ -13,7 +13,7 @@ Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Ja
 | Trpělivý (přežil 2 h, drží déle) | Ethereum | 8 | 1 (12 %) | 800 $ | **-286.25 $** (-36 %) | +2 $ | 0 |
 | Trpělivý (přežil 2 h, drží déle) | Solana | 203 | 72 (35 %) | 20,300 $ | **+9,839,411.06 $** (+48470 %) | +8,869,271 $ | 14 |
 
-Posouzeno nových tokenů: Ethereum 3418, Solana 85204.
+Posouzeno nových tokenů: Ethereum 3461, Solana 85669.
 
 ## Otevřené „pozice“ (45)
 | Varianta | Síť | Token | Od (UTC) | Nákup | Maximum |
@@ -29,7 +29,7 @@ Posouzeno nových tokenů: Ethereum 3418, Solana 85204.
 | video | Solana | Musk-rat / SOL | 12-23T14:54 | 1.72e-06 $ | 1.68e-06 $ |
 | video | Solana | GHOST / SOL | 12-23T15:26 | 1.68e-06 $ | 1.65e-06 $ |
 | video | Solana | Nasa / SOL | 12-23T15:43 | 1.68e-06 $ | 1.66e-06 $ |
-| video | Solana | FCR / SOL | 12-23T15:51 | 1.34 $ | 1.7 $ |
+| video | Solana | FCR / SOL | 12-23T15:51 | 1.34 $ | 1.72 $ |
 | video | Solana | BOT / SOL | 12-23T15:51 | 5.34e-05 $ | 5.35e-05 $ |
 | video | Solana | COINGEN / SOL | 12-23T16:05 | 4.28e-05 $ | 4.2e-05 $ |
 | video | Solana | X / SOL | 12-23T16:11 | 1.06e-05 $ | 1.24e-05 $ |
@@ -56,9 +56,9 @@ Posouzeno nových tokenů: Ethereum 3418, Solana 85204.
 | video | Solana | FLONK / SOL | 12-24T05:25 | 4.66e-06 $ | 4.58e-06 $ |
 | prisny | Solana | USOV / SOL | 12-24T05:28 | 0.355 $ | 0.36 $ |
 | trpelivy | Solana | USOV / SOL | 12-24T05:28 | 0.355 $ | 0.36 $ |
-| prisny | Solana | USFF / SOL | 12-24T05:28 | 1.3 $ | 1.32 $ |
+| prisny | Solana | USFF / SOL | 12-24T05:28 | 1.3 $ | 1.33 $ |
 | video | Solana | Christmas / SOL | 12-24T07:38 | 1.93e-05 $ | 2.25e-05 $ |
-| trpelivy | Solana | USFF / SOL | 12-24T07:41 | 1.31 $ | 1.32 $ |
+| trpelivy | Solana | USFF / SOL | 12-24T07:41 | 1.31 $ | 1.33 $ |
 | video | Solana | 女兒 / SOL | 12-24T07:49 | 0.000213 $ | 0.00033 $ |
 | video | Solana | curveball / SOL | 12-24T07:55 | 1.28e-05 $ | 1.25e-05 $ |
 | video | Solana | jing37 / SOL | 12-24T08:33 | 7.02e-06 $ | 6.88e-06 $ |
@@ -86,11 +86,11 @@ Posouzeno nových tokenů: Ethereum 3418, Solana 85204.
 ## Proč filtr tokeny odmítl
 | Důvod | Počet |
 |---|---|
-| malá likvidita | 72139 |
-| neobchoduje se proti WETH/SOL | 8273 |
-| příliš starý | 1403 |
+| malá likvidita | 72542 |
+| neobchoduje se proti WETH/SOL | 8327 |
+| příliš starý | 1409 |
 | riziko high | 100 |
-| kontrola podvodu nedostupná | 42 |
+| kontrola podvodu nedostupná | 43 |
 | honeypot – nejde prodat | 8 |
 
 Zastavení: Actions → Cvičný sniper → ⋯ → Disable workflow + Cancel workflow u běžícího běhu.
