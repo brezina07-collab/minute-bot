@@ -5898,3 +5898,12 @@ video,solana,SBAG / SOL,2026-12-24T08:21,2026-12-24T08:40,100.0,106.92,6.92,1.34
 video,solana,EVE / SOL,2026-12-24T08:41,2026-12-24T08:44,100.0,0.0,-100.0,1.15,Likvidita spadla z 12877 na 0 $ a cena se zřítila (rug pull),2,12877,96,96,6879,Da2PMsc5WzVqELDrspjmxw8wpDUq6q84n8AmiKUGu9R4
 video,solana,OFFICENOUN / SOL,2026-12-24T08:45,2026-12-24T08:50,100.0,0.0,-100.0,1.43,Likvidita spadla z 13433 na 0 $ a cena se zřítila (rug pull),2,13433,152,149,8764,ExhPMBaUiur43EqP5Z5UwGmC7zZcjXwsybRWtZh8XtWu
 video,solana,FCR / SOL,2026-12-24T08:51,2026-12-24T08:56,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,96684,101,10,296797009,7sogjgwT8brHYnrJy5oYC6Tqs59rTYBZ297yfzuTGdxN
+video,solana,FCR / SOL,2026-12-24T08:59,2026-12-24T09:00,100.0,68.26,-31.74,1.45,Pool uzavřen / přesunut – prodáno za poslední cenu,2,96801,81,10,297843609,BRGadHEnrwhgQRhDKaNvST55E5JXfk3uF6udwNYDHdiA
+video,solana,$MIBATT / SOL,2026-12-24T09:03,2026-12-24T09:04,100.0,79.29,-20.71,0.98,Trailing stop −10 % pod maximem,2,4933,47,10,14353,Pk2E4BvyjRKsmQw1HKCUnrKDiaJE2JgELxaTiNJ8PMc
+video,solana,FoodCoin / SOL,2026-12-24T09:05,2026-12-24T09:06,100.0,73.81,-26.19,0.98,Trailing stop −10 % pod maximem,2,8722,277,193,21845,8Vtc9JmRJXw3WtzgcQiUSG2tL28SJaTFYYvCydNExMLL
+video,solana,BRUH / SOL,2026-12-24T09:07,2026-12-24T09:14,100.0,544.31,444.31,11.58,Pool uzavřen / přesunut – prodáno za poslední cenu,2,12829,94,66,8387,8gyvexSBPijZAmEwU1KcvidFyDcxfZygbG3AcjNbpk8e
+video,solana,RSI / SOL,2026-12-24T09:17,2026-12-24T09:22,100.0,120.2,20.2,1.87,Trailing stop −10 % pod maximem,1,11888,41,39,37396,CD9tsrpZjxFkFEnHDHaSZ8XCbtEosr8M7wYuMrVCohuf
+video,solana,FCR / SOL,2026-12-24T09:23,2026-12-24T09:24,100.0,0.0,-100.0,0.98,Likvidita spadla z 97043 na 24 $ a cena se zřítila (rug pull),2,97043,100,10,301834063,Ah5hQN4pbnGLjTVf7MEWrCEN8YnGCURNcc8dXTYJLQs6
+video,solana,OFFICENOUN / SOL,2026-12-24T09:25,2026-12-24T09:38,100.0,189.52,89.52,1183960.43,Take-profit 2×,2,10989,164,160,5997,GJoqNQc1oHWawW1QxndZEUxP1gwok6D4KusW7YGZodbG
+video,solana,TESLA / SOL,2026-12-24T09:39,2026-12-24T09:48,100.0,0.0,-100.0,1.18,Likvidita spadla z 10454 na 0 $ a cena se zřítila (rug pull),2,10454,24,23,5378,J2HoVcbygCuJqxtqe15hWWN1sxr5MGb5N5gZiuE3QZA5
+trpelivy,solana,QSOLC / SOL,2026-12-24T07:41,2026-12-24T09:52,100.0,122.98,22.98,1.89,Trailing stop −30 % pod maximem,215,62256,12388,4245,813734,9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV
