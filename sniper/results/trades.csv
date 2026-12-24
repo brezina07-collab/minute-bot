@@ -5910,3 +5910,7 @@ trpelivy,solana,QSOLC / SOL,2026-12-24T07:41,2026-12-24T09:52,100.0,122.98,22.98
 prisny,solana,USFF / SOL,2026-12-24T05:28,2026-12-24T11:44,100.0,47.71,-52.29,1.02,Pool uzavřen / přesunut – prodáno za poslední cenu,43,609511,5329,1267,1280762258,3NsVmmCi5GdJzQkrSHPbmBio3tY3bvLnCCmR1abxSt5U
 trpelivy,solana,USFF / SOL,2026-12-24T07:41,2026-12-24T11:44,100.0,47.21,-52.79,1.01,Pool uzavřen / přesunut – prodáno za poslední cenu,176,653127,4629,1018,1288171898,3NsVmmCi5GdJzQkrSHPbmBio3tY3bvLnCCmR1abxSt5U
 video,solana,DJ KATO / SOL,2026-12-23T12:27,2026-12-24T12:28,100.0,91.84,-8.16,0.98,Časový limit 24 h,3,4161,54,10,14017,Hm5dERXKBaj5Prk4TGxJVNQeMHY93CeQewuT4fh68gSZ
+video,solana,PAIR / SOL,2026-12-24T12:29,2026-12-24T12:52,100.0,189.43,89.43,2.08,Take-profit 2×,1,10565,17,17,5434,4gXEuQwwmx9HYxSyj91eRuJ5JCvmAizDDQsiiDgjg9jp
+video,solana,$MON / SOL,2026-12-23T13:20,2026-12-24T13:21,100.0,93.09,-6.91,0.98,Časový limit 24 h,1,9285,61,15,23633,BEWdVkdi1Hv9mXyTH1fGfD6ZP5ZH4Zry1Hhs99uqP4UF
+video,solana,UOF / SOL,2026-12-24T13:21,2026-12-24T13:26,100.0,0.0,-100.0,1.04,Likvidita spadla z 23145 na 0 $ a cena se zřítila (rug pull),1,23145,15,15,12408,GsvQwbVxxGmyYDYvTyUR5wUXboLREUwPWqiC2EzjhmAm
+video,solana,BIT / SOL,2026-12-24T13:27,2026-12-24T13:30,100.0,73.25,-26.75,1.56,Pool uzavřen / přesunut – prodáno za poslední cenu,3,19221,33,33,55257,CgsUqd4EegEk7J15bMRWgm2ZYSg9p6aAPiXTFUFyufRs
