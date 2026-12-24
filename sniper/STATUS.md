@@ -1,6 +1,6 @@
 # Cvičný sniper – nové memecoiny (BEZ PENĚZ)
 
-_Aktualizováno: 2026-12-24 10:49 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
+_Aktualizováno: 2026-12-24 11:44 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
 
 Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Jako na videu** (hned nové tokeny), **Přísný** (jen tokeny, které přežily 30 min a mají velký zájem), **Trpělivý** (přežily 2 h, prodej až při 3× nebo poklesu o 30 %). Ethereum navíc kontrola podvodu. Prodej nejpozději po 24 h.
 
@@ -13,7 +13,7 @@ Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Ja
 | Trpělivý (přežil 2 h, drží déle) | Ethereum | 8 | 1 (12 %) | 800 $ | **-286.25 $** (-36 %) | +2 $ | 0 |
 | Trpělivý (přežil 2 h, drží déle) | Solana | 203 | 72 (35 %) | 20,300 $ | **+9,839,411.06 $** (+48470 %) | +8,869,271 $ | 14 |
 
-Posouzeno nových tokenů: Ethereum 3461, Solana 85669.
+Posouzeno nových tokenů: Ethereum 3493, Solana 86166.
 
 ## Otevřené „pozice“ (45)
 | Varianta | Síť | Token | Od (UTC) | Nákup | Maximum |
@@ -29,7 +29,7 @@ Posouzeno nových tokenů: Ethereum 3461, Solana 85669.
 | video | Solana | Musk-rat / SOL | 12-23T14:54 | 1.72e-06 $ | 1.68e-06 $ |
 | video | Solana | GHOST / SOL | 12-23T15:26 | 1.68e-06 $ | 1.65e-06 $ |
 | video | Solana | Nasa / SOL | 12-23T15:43 | 1.68e-06 $ | 1.66e-06 $ |
-| video | Solana | FCR / SOL | 12-23T15:51 | 1.34 $ | 1.72 $ |
+| video | Solana | FCR / SOL | 12-23T15:51 | 1.34 $ | 1.74 $ |
 | video | Solana | BOT / SOL | 12-23T15:51 | 5.34e-05 $ | 5.35e-05 $ |
 | video | Solana | COINGEN / SOL | 12-23T16:05 | 4.28e-05 $ | 4.2e-05 $ |
 | video | Solana | X / SOL | 12-23T16:11 | 1.06e-05 $ | 1.24e-05 $ |
@@ -86,9 +86,9 @@ Posouzeno nových tokenů: Ethereum 3461, Solana 85669.
 ## Proč filtr tokeny odmítl
 | Důvod | Počet |
 |---|---|
-| malá likvidita | 72542 |
-| neobchoduje se proti WETH/SOL | 8327 |
-| příliš starý | 1409 |
+| malá likvidita | 72960 |
+| neobchoduje se proti WETH/SOL | 8383 |
+| příliš starý | 1410 |
 | riziko high | 100 |
 | kontrola podvodu nedostupná | 43 |
 | honeypot – nejde prodat | 8 |
