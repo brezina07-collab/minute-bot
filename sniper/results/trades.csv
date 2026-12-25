@@ -6476,3 +6476,21 @@ video,solana,STUNNED / SOL,2026-12-25T17:48,2026-12-25T17:51,100.0,105.62,5.62,1
 video,solana,$PENG / SOL,2026-12-25T17:52,2026-12-25T17:53,100.0,15.77,-84.23,0.98,Trailing stop −10 % pod maximem,3,4439,292,215,13646,ETH6D2MKBxVwX3d79zy9sagfAjDex4BJTFqSkSsEz2nZ
 video,solana,REPL / SOL,2026-12-25T17:05,2026-12-25T17:55,100.0,190.78,90.78,2.13,Take-profit 2×,2,22688,73,73,13411,6ed7k7WibT12hM55EwAsPqEorb67bsu7UJQMBPXzThGm
 video,solana,TAPP / SOL,2026-12-25T17:30,2026-12-25T17:57,100.0,190.47,90.47,2.06,Take-profit 2×,2,17451,127,123,58850,FpPpcJfr6LBS6EoH1FE7far7gtDz9wUXxr6jsaDSjX5V
+video,solana,PAGER / SOL,2026-12-25T17:54,2026-12-25T17:59,100.0,131.2,31.2,1.7,Trailing stop −10 % pod maximem,2,10717,38,27,5673,3KdqviPtJwawfznBpggCeFPo2ZvFHhKJNPsbhcZamE4e
+prisny,solana,HELP / SOL,2026-12-25T17:42,2026-12-25T18:03,100.0,372903.64,372803.64,7930.57,Pool uzavřen / přesunut – prodáno za poslední cenu,55,108262,9181,2012,63586,2iAMKJpsiM1FLfrPGctRZkv3H5F6ybH4x9cZVdjgB7Ny
+video,solana,ZEBRA / SOL,2026-12-25T17:58,2026-12-25T18:03,100.0,190.25,90.25,2.3,Take-profit 2×,1,12729,38,35,8204,DbdVobUBMq7ajn98ibDLSofqPDuNxGqBF2yQaDPUuVx9
+video,solana,OWL / SOL,2026-12-24T18:03,2026-12-25T18:04,100.0,92.37,-7.63,0.98,Časový limit 24 h,1,3577,80,13,16203,DCcFWyi23x4B8Mngph9MMtDpUYw6VXyw6Fmmsw65A5pa
+trpelivy,solana,Pumpmas / SOL,2026-12-25T17:58,2026-12-25T18:10,100.0,62.9,-37.1,0.98,Trailing stop −30 % pod maximem,156,35630,6535,1591,270815,GD38zkCv8kaYJb7whvYxx9Cxw6Qvqho5FE7ykjsrRkU5
+video,solana,Alofor / SOL,2026-12-25T18:08,2026-12-25T18:10,100.0,0.0,-100.0,0.98,Likvidita spadla z 62364 na 0 $ a cena se zřítila (rug pull),2,62364,29,29,33864,FfuFcGvgkGQYYzSqkXBNaXrWQkdVqas9gSRS7vemtpsQ
+video,solana,RI / SOL,2026-12-25T18:10,2026-12-25T18:17,100.0,190.88,90.88,2.0,Take-profit 2×,2,25547,59,55,13201,742R1b2dVV4DPFj4yvHRuFz9eSNbQ1MQQN8G2LQrGm5
+video,eth,LBTC / WETH,2026-12-25T18:19,2026-12-25T18:29,100.0,0.0,-100.0,1.06,Likvidita spadla z 6660 na 0 $ a cena se zřítila (rug pull),7,6660,22,22,4818,0x2ff4f0702ba6eb9e8bd9cb1048801758ab61be3d
+video,solana,ZOGE / SOL,2026-12-25T17:56,2026-12-25T18:29,100.0,190.94,90.94,2.16,Take-profit 2×,2,24782,75,73,1716391,EV89cuf4mfTyM6M9u9GS4aytEjBJ9RM8J9yWoJGCB3nm
+video,solana,CRYPTMAS / SOL,2026-12-24T18:33,2026-12-25T18:34,100.0,100.9,0.9,1.09,Časový limit 24 h,2,5826,44,12,0,99aJf65Bg14bsQAsb137VkcNBcayxsnGNikAnsN9NEJ7
+video,solana,B3B / SOL,2026-12-25T18:30,2026-12-25T18:34,100.0,103.39,3.39,1.08,Pool uzavřen / přesunut – prodáno za poslední cenu,2,553757,16,16,553957,3fBkegWWqc8JrepY7F7zzMa28YYxGj34buUjh1wSK6Zu
+video,solana,KET / SOL,2026-12-25T18:36,2026-12-25T18:37,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,12343,30,29,0,8EKsvuj7gbq9KpH5QEyyVTrbtNj9PWbr6Pp6YkgAVz51
+video,solana,Max / SOL,2026-12-24T18:43,2026-12-25T18:44,100.0,88.01,-11.99,1.0,Časový limit 24 h,2,3322,148,146,1726,Eawzv3T6DqkQXy8wqyMUioBuPGGgAxWSzu7dkk5f9bb6
+video,solana,FCR / SOL,2026-12-25T18:42,2026-12-25T18:46,100.0,45.3,-54.7,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,208636,52,20,1475120714,2xGHa71hZg18QAiCUk69Yjb2UfxQG9e53oyE36Rki2jo
+video,solana,Pomo / SOL,2026-12-25T18:45,2026-12-25T18:46,100.0,70.84,-29.16,0.98,Trailing stop −10 % pod maximem,2,8945,55,53,21187,Hf1vgSJR6ggtJaQNu4YzJLEpPBdP3ynAUJkLjrJCh3M8
+video,solana,KET / SOL,2026-12-25T18:48,2026-12-25T18:49,100.0,45.77,-54.23,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,12124,54,49,35581,EF3F27hRmBrRRMh4YQyxvM4CjAnatuMmGHZFrawgZ1tY
+prisny,solana,TAPP / SOL,2026-12-25T18:16,2026-12-25T18:52,100.0,3224.14,3124.14,68.57,Pool uzavřen / přesunut – prodáno za poslední cenu,70,137097,9140,2001,97752,GZaDMbVQbkabbvBQCV6ky2rYhe2fvbNtZ74HxBen3u6k
+video,solana,TAP / SOL,2026-12-25T18:51,2026-12-25T18:53,100.0,104.36,4.36,1.23,Trailing stop −10 % pod maximem,2,12089,50,50,6272,BTjBvWXyPvUJt5am96oyHbi7UrY5ujHTnjHkw9u19Xpg
