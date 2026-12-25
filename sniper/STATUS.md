@@ -1,6 +1,6 @@
 # Cvičný sniper – nové memecoiny (BEZ PENĚZ)
 
-_Aktualizováno: 2026-12-25 11:34 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
+_Aktualizováno: 2026-12-25 12:29 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
 
 Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Jako na videu** (hned nové tokeny), **Přísný** (jen tokeny, které přežily 30 min a mají velký zájem), **Trpělivý** (přežily 2 h, prodej až při 3× nebo poklesu o 30 %). Ethereum navíc kontrola podvodu. Prodej nejpozději po 24 h.
 
@@ -13,7 +13,7 @@ Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Ja
 | Trpělivý (přežil 2 h, drží déle) | Ethereum | 8 | 1 (12 %) | 800 $ | **-286.25 $** (-36 %) | +2 $ | 0 |
 | Trpělivý (přežil 2 h, drží déle) | Solana | 219 | 73 (33 %) | 21,900 $ | **+9,838,744.37 $** (+44926 %) | +8,869,271 $ | 15 |
 
-Posouzeno nových tokenů: Ethereum 4268, Solana 99302.
+Posouzeno nových tokenů: Ethereum 4292, Solana 99834.
 
 ## Otevřené „pozice“ (46)
 | Varianta | Síť | Token | Od (UTC) | Nákup | Maximum |
@@ -40,9 +40,9 @@ Posouzeno nových tokenů: Ethereum 4268, Solana 99302.
 | video | Solana | STARRY / SOL | 12-24T21:01 | 1.72e-06 $ | 1.69e-06 $ |
 | video | Solana | DOGESTORM / SOL | 12-24T21:59 | 1.73e-06 $ | 1.7e-06 $ |
 | video | Solana | 0921 / SOL | 12-24T23:05 | 1.56e-05 $ | 1.53e-05 $ |
-| video | Solana | USOV / SOL | 12-24T23:10 | 0.417 $ | 0.501 $ |
-| prisny | Solana | USOV / SOL | 12-24T23:10 | 0.417 $ | 0.501 $ |
-| trpelivy | Solana | USOV / SOL | 12-25T00:35 | 0.43 $ | 0.501 $ |
+| video | Solana | USOV / SOL | 12-24T23:10 | 0.417 $ | 0.506 $ |
+| prisny | Solana | USOV / SOL | 12-24T23:10 | 0.417 $ | 0.506 $ |
+| trpelivy | Solana | USOV / SOL | 12-25T00:35 | 0.43 $ | 0.506 $ |
 | video | Solana | ELON / SOL | 12-25T01:07 | 1.86e-06 $ | 1.82e-06 $ |
 | video | Solana | rukemo / SOL | 12-25T01:11 | 1.18e-05 $ | 1.16e-05 $ |
 | video | Solana | INDIANMAN / SOL | 12-25T01:25 | 1.77e-06 $ | 1.78e-06 $ |
@@ -62,7 +62,7 @@ Posouzeno nových tokenů: Ethereum 4268, Solana 99302.
 | video | Solana | glimly / SOL | 12-25T08:48 | 7.65e-05 $ | 7.53e-05 $ |
 | video | Solana | captain / SOL | 12-25T09:17 | 8.95e-06 $ | 8.78e-06 $ |
 | video | Solana | COWBOY / SOL | 12-25T09:53 | 4.85e-06 $ | 4.76e-06 $ |
-| video | Solana | 女兒 / SOL | 12-25T10:45 | 3.57e-05 $ | 5.16e-05 $ |
+| video | Solana | 女兒 / SOL | 12-25T10:45 | 3.57e-05 $ | 6.95e-05 $ |
 | video | Solana | LADDER / SOL | 12-25T10:49 | 2.95e-05 $ | 2.89e-05 $ |
 
 ## Posledních 15 uzavřených
@@ -87,11 +87,11 @@ Posouzeno nových tokenů: Ethereum 4268, Solana 99302.
 ## Proč filtr tokeny odmítl
 | Důvod | Počet |
 |---|---|
-| malá likvidita | 84526 |
-| neobchoduje se proti WETH/SOL | 9596 |
-| příliš starý | 1509 |
+| malá likvidita | 85003 |
+| neobchoduje se proti WETH/SOL | 9629 |
+| příliš starý | 1510 |
 | riziko high | 112 |
-| kontrola podvodu nedostupná | 58 |
+| kontrola podvodu nedostupná | 59 |
 | honeypot – nejde prodat | 8 |
 
 Zastavení: Actions → Cvičný sniper → ⋯ → Disable workflow + Cancel workflow u běžícího běhu.
