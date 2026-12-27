@@ -7641,3 +7641,45 @@ video,solana,BTC / SOL,2026-12-27T12:10,2026-12-27T12:11,100.0,0.0,-100.0,0.98,T
 video,solana,Hedwig / SOL,2026-12-27T11:53,2026-12-27T12:12,100.0,189.78,89.78,2.12,Take-profit 2×,1,11531,24,24,6633,5FSkCEY6R7SFdQ3KaSu1D8YHLxNiuktxkHSyJ6KJHaoh
 video,solana,SINK / SOL,2026-12-27T12:10,2026-12-27T12:12,100.0,0.06,-99.94,1.22,Trailing stop −10 % pod maximem,1,12003,35,34,34425,6Q5Ra91L2yR7VRpXABDjDsFseD42WWcKYBNoH9pyGEea
 video,solana,WOLF / SOL,2026-12-26T12:14,2026-12-27T12:15,100.0,91.84,-8.16,0.98,Časový limit 24 h,1,4328,52,13,11010,DLRmax7YSEbxKZoH5trAMFbMsVregw2PwDbQxPWKwbUx
+video,solana,POUCH / SOL,2026-12-27T12:13,2026-12-27T12:20,100.0,101.97,1.97,1.3,Trailing stop −10 % pod maximem,2,6985,25,24,7606,G4kX8TppvCUqLF7UszXhD2LFo4zGqKZ1tdsJtj31MkNU
+video,solana,HOGWARTS / SOL,2026-12-27T12:16,2026-12-27T12:20,100.0,110.37,10.37,2.35,Pool uzavřen / přesunut – prodáno za poslední cenu,2,12156,61,54,33888,5qRgdW4PXBxormMidUjYEkFrLZEUtmnioueXieu1AWvs
+video,solana,China / SOL,2026-12-27T12:13,2026-12-27T12:24,100.0,191.56,91.56,240.86,Take-profit 2×,2,90987,52,49,48942,2LFtNRRs9eFfjNK2RUsYqHkcTJ2JMcWKejQqLQhjMW5a
+video,solana,Aptkey / SOL,2026-12-27T12:26,2026-12-27T12:33,100.0,66.02,-33.98,1.41,Pool uzavřen / přesunut – prodáno za poslední cenu,1,28473,20,20,15930,HsewhdiC2EmCEssUwahTU5Pb1RNqzemiFBJ9kLEWb8Mp
+video,solana,SILVIL / SOL,2026-12-27T12:26,2026-12-27T12:33,100.0,108.43,8.43,2.31,Pool uzavřen / přesunut – prodáno za poslední cenu,1,45267,28,28,25518,HU8LByv7bPnyKJgHCdU7QopcKfJG1LsRcgTi5hebREHN
+video,solana,UGR / SOL,2026-12-27T12:26,2026-12-27T12:33,100.0,48.63,-51.37,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,606108,55,14,357023231,HC85LvDT4NkfB5KEe7TbxTmc219AnpfBh8maR75DiFDb
+prisny,solana,羊羊得亿 / SOL,2026-12-27T12:32,2026-12-27T12:35,100.0,191.51,91.51,1036.97,Take-profit 2×,33,89232,4074,1866,275315,4Dinh55KmRZDBG3XHwh3kY6J9PVXrbFXTwujV5W5QGV3
+video,solana,ARTHYD / SOL,2026-12-27T12:37,2026-12-27T12:38,100.0,0.0,-100.0,0.98,Likvidita spadla z 28418 na 1 $ a cena se zřítila (rug pull),1,28418,25,25,0,36o8ku9XrSgaFkqVGvxaE7GH244jroYKGNrp1RT1ZyvZ
+prisny,solana,CATCASH / SOL,2026-12-27T07:45,2026-12-27T12:41,100.0,0.0,-100.0,0.98,Likvidita spadla z 83221 na 0 $ a cena se zřítila (rug pull),67,83221,2417,611,6352957,CStKZEK18bqae868TCh4aTPWroJ5ccpakjJ4RTgLwmVv
+prisny,solana,TENEO / SOL,2026-12-27T10:38,2026-12-27T12:41,100.0,35.79,-64.21,1.16,Trailing stop −15 % pod maximem,236,38255,5714,341,37804,AgfB2mtN2y1yc6PLnpwNUkP1zSMmzAbE1fCe9pmC5mY7
+trpelivy,solana,TENEO / SOL,2026-12-27T10:38,2026-12-27T12:41,100.0,35.79,-64.21,1.16,Trailing stop −30 % pod maximem,236,38255,5714,341,37804,AgfB2mtN2y1yc6PLnpwNUkP1zSMmzAbE1fCe9pmC5mY7
+prisny,solana,XPAY / SOL,2026-12-27T11:05,2026-12-27T12:41,100.0,0.0,-100.0,1.12,Likvidita spadla z 43580 na 0 $ a cena se zřítila (rug pull),342,43580,5783,416,45882,FmPawnjNJpUE4apaHYy7akcpitdRYKprQ4HbQCF2VQMt
+trpelivy,solana,XPAY / SOL,2026-12-27T11:05,2026-12-27T12:41,100.0,0.0,-100.0,1.12,Likvidita spadla z 43580 na 0 $ a cena se zřítila (rug pull),342,43580,5783,416,45882,FmPawnjNJpUE4apaHYy7akcpitdRYKprQ4HbQCF2VQMt
+prisny,solana,VAR / SOL,2026-12-27T12:29,2026-12-27T12:41,100.0,0.15,-99.85,1.01,Trailing stop −15 % pod maximem,150,35224,2398,352,35651,7eEM1wTip2fDW7Zw3mqdqYLULTyPVAxAu6Rk3kU3Swxs
+trpelivy,solana,VAR / SOL,2026-12-27T12:29,2026-12-27T12:41,100.0,0.15,-99.85,1.01,Trailing stop −30 % pod maximem,150,35224,2398,352,35651,7eEM1wTip2fDW7Zw3mqdqYLULTyPVAxAu6Rk3kU3Swxs
+video,solana,UGR / SOL,2026-12-27T12:37,2026-12-27T12:41,100.0,62.2,-37.8,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,604905,18,13,357119021,F6rQ6XRNxGmFKLmC6ZLFYskWJZyDqw8AxHHkvMZ28eZq
+video,solana,羊羊得亿 / SOL,2026-12-27T12:37,2026-12-27T12:41,100.0,130.63,30.63,1.53,Trailing stop −10 % pod maximem,1,17546,55,52,0,E7iQq9vFzp1GpbwMXkcPtrQ7Rc1StdYSRAsFjdbbSysk
+prisny,solana,$250 / SOL,2026-12-27T10:38,2026-12-27T12:44,100.0,191.71,91.71,2.0,Take-profit 2×,154,150194,6060,2897,179913,9WwCAGwNmUq7AGz6RJtphA4qiE7EuunVhenvWEvuGJFj
+video,solana,LAYERPAD / SOL,2026-12-27T12:43,2026-12-27T12:44,100.0,1269094.42,1268994.42,26989.93,Pool uzavřen / přesunut – prodáno za poslední cenu,2,13038,101,83,8060,3RNqeETEMJ3q8rncw7VVr4gbohcbJEze3w4GUBusNnTp
+prisny,solana,USOV / SOL,2026-12-27T10:38,2026-12-27T12:47,100.0,46.89,-53.11,1.0,Pool uzavřen / přesunut – prodáno za poslední cenu,173,125387,4213,1115,617929512,5R7CUWiELH6p1p5GQtBzUiD7Spm3zTAod8q7mwikDeoN
+trpelivy,solana,USOV / SOL,2026-12-27T10:38,2026-12-27T12:47,100.0,46.89,-53.11,1.0,Pool uzavřen / přesunut – prodáno za poslední cenu,173,125387,4213,1115,617929512,5R7CUWiELH6p1p5GQtBzUiD7Spm3zTAod8q7mwikDeoN
+video,solana,호섭 / SOL,2026-12-27T12:01,2026-12-27T12:47,100.0,89.24,-10.76,1.96,Pool uzavřen / přesunut – prodáno za poslední cenu,58,39092,4211,2124,34655,5qQzS4AXd9spjptAnHagxe7FiQnSZfCRTj5DcumtiBhR
+prisny,solana,호섭 / SOL,2026-12-27T12:01,2026-12-27T12:47,100.0,89.24,-10.76,1.96,Pool uzavřen / přesunut – prodáno za poslední cenu,58,39092,4211,2124,34655,5qQzS4AXd9spjptAnHagxe7FiQnSZfCRTj5DcumtiBhR
+video,solana,INFR / SOL,2026-12-27T12:40,2026-12-27T12:47,100.0,1132658.36,1132558.36,24088.33,Pool uzavřen / přesunut – prodáno za poslední cenu,3,11770,28,28,6736,GLFk4Da71uuQSfFqfcxsXYFNCf2nRALQZCLzHcmTB41Y
+video,solana,SOLC / SOL,2026-12-27T12:46,2026-12-27T12:48,100.0,70.8,-29.2,0.98,Trailing stop −10 % pod maximem,2,11312,38,38,35991,BuDxSY3QBqFz2D93VP5pp32tU4LNbWJ2qy7Ue4YWZv72
+trpelivy,solana,$250 / SOL,2026-12-27T10:38,2026-12-27T12:50,100.0,0.0,-100.0,2.03,Likvidita spadla z 150194 na 0 $ a cena se zřítila (rug pull),154,150194,6060,2897,179913,9WwCAGwNmUq7AGz6RJtphA4qiE7EuunVhenvWEvuGJFj
+prisny,solana,DOF / SOL,2026-12-27T11:05,2026-12-27T12:50,100.0,47.89,-52.11,1.02,Pool uzavřen / přesunut – prodáno za poslední cenu,200,103181,4317,1122,169898466,2sudMmC6ZUVCh2NdTxpCEYUVZi5hY7D8cZLMLWAMmBP2
+trpelivy,solana,DOF / SOL,2026-12-27T11:05,2026-12-27T12:50,100.0,47.89,-52.11,1.02,Pool uzavřen / přesunut – prodáno za poslední cenu,200,103181,4317,1122,169898466,2sudMmC6ZUVCh2NdTxpCEYUVZi5hY7D8cZLMLWAMmBP2
+video,solana,Hedwig / SOL,2026-12-27T12:43,2026-12-27T12:50,100.0,191.02,91.02,3.84,Take-profit 2×,3,20673,191,168,90030,EJBNnD4dJn9JLxTBzsDcXtX1PFMmGgQtxTBXJRrijHRg
+video,solana,UGR / SOL,2026-12-27T12:49,2026-12-27T12:50,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,605972,21,15,357648104,Aamvg8cLjoRpLuc1WJzUncVfW8DNht8oBmQdJeeFnDrT
+video,solana,币安不打羊 / SOL,2026-12-27T12:49,2026-12-27T12:50,100.0,85.92,-14.08,1.83,Pool uzavřen / přesunut – prodáno za poslední cenu,2,14476,62,62,81686,Cv1LEqGuB96rs78nX9v59HLdCjadvb8okc84ZhYmfZQN
+video,solana,BTC / SOL,2026-12-27T12:49,2026-12-27T12:54,100.0,189.82,89.82,2.25,Take-profit 2×,2,12243,32,31,31046,8gBngvpJLSzgDCdmWcyGLGm8pWHuxTUSrsA7ebYA26xn
+video,solana,JAIL / SOL,2026-12-27T12:26,2026-12-27T12:56,100.0,1486582.49,1486482.49,31615.26,Pool uzavřen / přesunut – prodáno za poslední cenu,1,20846,52,51,10691,AKZRvsh2XZwVQe38aKXHpMKuziAjkcMv9hQrq4s72wbk
+video,solana,JACO / SOL,2026-12-27T12:55,2026-12-27T12:59,100.0,190.04,90.04,17403.99,Take-profit 2×,1,13805,94,68,10150,4BvrayyYDbftoHBKiz3akzhAAmpFb3sMFHe3Ea1W2MK2
+video,solana,UGR / SOL,2026-12-27T12:58,2026-12-27T13:00,100.0,46.07,-53.93,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,605940,21,13,358775611,Fq5R1zetj6cFNLnSjdq9YL6VfAQS6McxVgspS2XKJyQK
+video,solana,ORGANOID / SOL,2026-12-27T13:01,2026-12-27T13:02,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,12726,35,35,6931,CknBYmLxeLb3Dyoy3jdg1m5wW8ewK8vqau5BARtZGgaz
+video,solana,UGR / SOL,2026-12-27T13:01,2026-12-27T13:03,100.0,63.63,-36.37,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,606550,64,18,359097724,J9zh5rEV1p5DQ8Nz2HhCw2j7yCaLw9xCzc5e4Jx19Sy5
+video,solana,IRA / SOL,2026-12-27T13:01,2026-12-27T13:05,100.0,123.42,23.42,1.53,Trailing stop −10 % pod maximem,2,3948,236,184,8512,3enMWaazZ7ZoBbtMEQScoBGbhS5FxhE3x8e28pfgSrzp
+video,solana,UGR / SOL,2026-12-27T13:04,2026-12-27T13:08,100.0,65.66,-34.34,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,606794,55,18,357589168,4WYt4JS1D632K2GKYMe4R6tKtSYjzKubqWFypeRicXEv
+video,solana,IRA / SOL,2026-12-27T13:07,2026-12-27T13:09,100.0,0.0,-100.0,1.57,Likvidita spadla z 10684 na 0 $ a cena se zřítila (rug pull),1,10684,19,18,7516,8qbye5r54G6LXczkfb932mSgwC3isekZ8zXPkFxJjKur
+prisny,solana,OLANO / SOL,2026-12-27T12:32,2026-12-27T13:11,100.0,56.79,-43.21,1.21,Pool uzavřen / přesunut – prodáno za poslední cenu,37,88727,6990,2012,258980,DrFQEcmtjrdDq6Lnw11YHim4y949KwEoHeCjvuqHdXo3
+video,solana,AFTERPAD / SOL,2026-12-27T13:04,2026-12-27T13:11,100.0,81.83,-18.17,0.98,Trailing stop −10 % pod maximem,76,4556,399,224,12509,GH5tZnwLkDsfgUjCfxGyQf5vCFv1gJPFQMdewWYNroTT
