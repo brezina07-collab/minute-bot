@@ -1,19 +1,19 @@
 # Cvičný sniper – nové memecoiny (BEZ PENĚZ)
 
-_Aktualizováno: 2026-12-28 16:49 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
+_Aktualizováno: 2026-12-28 17:44 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
 
 Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Jako na videu** (hned nové tokeny), **Přísný** (jen tokeny, které přežily 30 min a mají velký zájem), **Trpělivý** (přežily 2 h, prodej až při 3× nebo poklesu o 30 %). Ethereum navíc kontrola podvodu. Prodej nejpozději po 24 h.
 
 | Varianta | Síť | Uzavřených | Ziskových | Vloženo | Výsledek | Nejlepší | Rug pully |
 |---|---|---|---|---|---|---|---|
 | Jako na videu | Ethereum | 168 | 32 (19 %) | 16,800 $ | **-7,616.67 $** (-45 %) | +85 $ | 69 |
-| Jako na videu | Solana | 7196 | 2790 (39 %) | 719,600 $ | **+3,214,942,672.11 $** (+446768 %) | +2,758,576,113 $ | 853 |
+| Jako na videu | Solana | 7203 | 2791 (39 %) | 720,300 $ | **+3,214,942,209.00 $** (+446334 %) | +2,758,576,113 $ | 855 |
 | Přísný (přežil 30 min, větší zájem) | Ethereum | 24 | 8 (33 %) | 2,400 $ | **-6.21 $** (-0 %) | +85 $ | 0 |
-| Přísný (přežil 30 min, větší zájem) | Solana | 808 | 359 (44 %) | 80,800 $ | **+5,458,759,470.35 $** (+6755890 %) | +3,778,137,222 $ | 44 |
+| Přísný (přežil 30 min, větší zájem) | Solana | 809 | 359 (44 %) | 80,900 $ | **+5,458,759,370.35 $** (+6747539 %) | +3,778,137,222 $ | 45 |
 | Trpělivý (přežil 2 h, drží déle) | Ethereum | 8 | 1 (12 %) | 800 $ | **-286.25 $** (-36 %) | +2 $ | 0 |
 | Trpělivý (přežil 2 h, drží déle) | Solana | 328 | 100 (30 %) | 32,800 $ | **+11,326,571.59 $** (+34532 %) | +8,869,271 $ | 25 |
 
-Posouzeno nových tokenů: Ethereum 6237, Solana 133702.
+Posouzeno nových tokenů: Ethereum 6249, Solana 134227.
 
 ## Otevřené „pozice“ (48)
 | Varianta | Síť | Token | Od (UTC) | Nákup | Maximum |
@@ -52,24 +52,32 @@ Posouzeno nových tokenů: Ethereum 6237, Solana 133702.
 | video | Solana | GERTIE / SOL | 12-28T11:16 | 1.68e-06 $ | 1.65e-06 $ |
 | video | Solana | CAS20 / SOL | 12-28T11:18 | 2.39e-05 $ | 2.39e-05 $ |
 | video | Solana | pl81 / SOL | 12-28T11:38 | 1.08e-05 $ | 1.06e-05 $ |
-| video | Solana | USOV / SOL | 12-28T12:51 | 0.16 $ | 0.158 $ |
+| video | Solana | USOV / SOL | 12-28T12:51 | 0.16 $ | 0.16 $ |
 | video | Solana | Baby / SOL | 12-28T12:59 | 2.29e-05 $ | 2.25e-05 $ |
 | video | Solana | EMBASSY / SOL | 12-28T13:47 | 4.9e-06 $ | 4.81e-06 $ |
-| video | Solana | USFF / SOL | 12-28T14:05 | 2.47 $ | 2.46 $ |
-| prisny | Solana | USFF / SOL | 12-28T14:05 | 2.47 $ | 2.46 $ |
-| prisny | Solana | FCR / SOL | 12-28T14:05 | 4.3 $ | 4.25 $ |
+| video | Solana | USFF / SOL | 12-28T14:05 | 2.47 $ | 2.48 $ |
+| prisny | Solana | USFF / SOL | 12-28T14:05 | 2.47 $ | 2.48 $ |
+| prisny | Solana | FCR / SOL | 12-28T14:05 | 4.3 $ | 4.29 $ |
 | video | Solana | LLM / SOL | 12-28T15:01 | 9.38e-06 $ | 1.81e-05 $ |
 | video | Solana | Commjak / SOL | 12-28T15:17 | 1.69e-06 $ | 1.65e-06 $ |
-| trpelivy | Solana | USFF / SOL | 12-28T16:01 | 2.48 $ | 2.45 $ |
-| trpelivy | Solana | FCR / SOL | 12-28T16:01 | 4.31 $ | 4.24 $ |
-| prisny | Solana | USOV / SOL | 12-28T16:01 | 0.158 $ | 0.156 $ |
-| trpelivy | Solana | USOV / SOL | 12-28T16:01 | 0.158 $ | 0.156 $ |
+| trpelivy | Solana | USFF / SOL | 12-28T16:01 | 2.48 $ | 2.48 $ |
+| trpelivy | Solana | FCR / SOL | 12-28T16:01 | 4.31 $ | 4.29 $ |
+| prisny | Solana | USOV / SOL | 12-28T16:01 | 0.158 $ | 0.16 $ |
+| trpelivy | Solana | USOV / SOL | 12-28T16:01 | 0.158 $ | 0.16 $ |
 | video | Solana | SNOOVATAR / SOL | 12-28T16:40 | 3.87e-05 $ | 3.79e-05 $ |
-| video | Solana | 量子狗 / SOL | 12-28T16:44 | 1.33e-05 $ | 1.48e-05 $ |
+| video | Solana | Cuba / SOL | 12-28T17:42 | 2.44e-05 $ | 2.41e-05 $ |
 
 ## Posledních 15 uzavřených
 | Varianta | Síť | Token | Zisk | Důvod |
 |---|---|---|---|---|
+| video | Solana | WAR / SOL | -22.30 $ | Trailing stop −10 % pod maximem |
+| video | Solana | Snape / SOL | -100.00 $ | Likvidita spadla z 11692 na 4 $ a cena se zřítila (rug pull) |
+| video | Solana | Qavvi / SOL | -99.80 $ | Trailing stop −10 % pod maximem |
+| video | Solana | LOMAH / SOL | -78.54 $ | Trailing stop −10 % pod maximem |
+| video | Solana | cord / SOL | +0.76 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | NOKI / SOL | -63.23 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | 量子狗 / SOL | -100.00 $ | Likvidita spadla z 24454 na 0 $ a cena se zřítila (rug pull) |
+| prisny | Solana | NUKE / SOL | -100.00 $ | Likvidita spadla z 35748 na 2244 $ a cena se zřítila (rug pull) |
 | video | Solana | WAR / SOL | +91.00 $ | Take-profit 2× |
 | video | Solana | FOGE / SOL | -49.77 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
 | video | Solana | DIG / SOL | +90.16 $ | Take-profit 2× |
@@ -77,21 +85,13 @@ Posouzeno nových tokenů: Ethereum 6237, Solana 133702.
 | video | Solana | BOT / SOL | -77.97 $ | Trailing stop −10 % pod maximem |
 | video | Solana | ZMEME / SOL | +89.44 $ | Take-profit 2× |
 | video | Solana | Irondog / SOL | -77.15 $ | Trailing stop −10 % pod maximem |
-| video | Solana | MINECAT / SOL | +51.28 $ | Časový limit 24 h |
-| video | Solana | CUBA / SOL | -100.00 $ | Likvidita spadla z 10591 na 1159 $ a cena se zřítila (rug pull) |
-| video | Solana | INJBEET / SOL | -42.10 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | BERLIN / SOL | -36.63 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| prisny | Solana | Trumpler / SOL | +8.12 $ | Trailing stop −15 % pod maximem |
-| video | Solana | Trumpler / SOL | +13.10 $ | Trailing stop −10 % pod maximem |
-| prisny | Ethereum | UMDDC / WETH | -21.75 $ | Trailing stop −15 % pod maximem |
-| video | Solana | CUBA / SOL | -100.00 $ | Likvidita spadla z 9609 na 1186 $ a cena se zřítila (rug pull) |
 
 ## Proč filtr tokeny odmítl
 | Důvod | Počet |
 |---|---|
-| malá likvidita | 113448 |
-| neobchoduje se proti WETH/SOL | 13345 |
-| příliš starý | 2102 |
+| malá likvidita | 113878 |
+| neobchoduje se proti WETH/SOL | 13398 |
+| příliš starý | 2107 |
 | riziko high | 157 |
 | kontrola podvodu nedostupná | 91 |
 | honeypot – nejde prodat | 14 |
