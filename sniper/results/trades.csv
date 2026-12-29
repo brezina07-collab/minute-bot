@@ -9108,3 +9108,21 @@ video,solana,nothing / SOL,2026-12-29T17:33,2026-12-29T17:35,100.0,21.8,-78.2,1.
 prisny,solana,BOPZOP / SOL,2026-12-29T17:06,2026-12-29T17:43,100.0,104.41,4.41,1.29,Trailing stop −15 % pod maximem,35,20236,1034,551,35445,6oXYD2zdbyjNYkWtFhrNw9kKASjjW37sDQX8YUWswk3g
 video,solana,2027 / SOL,2026-12-29T17:42,2026-12-29T17:43,100.0,75.35,-24.65,0.98,Trailing stop −10 % pod maximem,1,3504,150,119,7463,6iFEaaEzgiuHdSYZwcXT3Lf9HybfqRhcPxzgeQqoTnNi
 video,solana,KETNIP / SOL,2026-12-29T17:48,2026-12-29T17:54,100.0,0.0,-100.0,1.58,Likvidita spadla z 7702 na 1347 $ a cena se zřítila (rug pull),1,7702,45,44,18501,miPgf6UcgJFx8jwkYZVoNwEKccbdRMvHDXvcRbHGsqs
+video,solana,UGR / SOL,2026-12-29T17:48,2026-12-29T17:58,100.0,46.09,-53.91,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,40,644690,6962,766,1937323171,4iNxXCLzKZd1UDDGdEnqGCs98b7Z47GwqNZ29hXDZit9
+prisny,solana,UGR / SOL,2026-12-29T17:48,2026-12-29T17:58,100.0,46.09,-53.91,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,40,644690,6962,766,1937323171,4iNxXCLzKZd1UDDGdEnqGCs98b7Z47GwqNZ29hXDZit9
+video,solana,Spot / SOL,2026-12-29T17:51,2026-12-29T17:59,100.0,123.4,23.4,1.32,Pool uzavřen / přesunut – prodáno za poslední cenu,1,32424,15,15,34710,FVWD2y6CHpR9txdwqPjMjnCq6paukCyBHqhEqBTwztxW
+video,solana,bluebuild / SOL,2026-12-29T17:58,2026-12-29T17:59,100.0,66.72,-33.28,0.98,Trailing stop −10 % pod maximem,1,3125,59,51,6234,ByxGJGVPnHD54LQAwg9Z8fYUDGKWAnVfRV76dHzJr4o
+video,solana,securititty / SOL,2026-12-29T18:01,2026-12-29T18:02,100.0,178.58,78.58,1.99,Pool uzavřen / přesunut – prodáno za poslední cenu,1,3085,70,68,9654,ELLa2WigUNmregRaDt8MAgdytMstbgrjmVsNy5y6FwQk
+video,solana,27M / SOL,2026-12-29T17:58,2026-12-29T18:08,100.0,0.0,-100.0,1.84,Likvidita spadla z 20368 na 0 $ a cena se zřítila (rug pull),1,20368,67,66,11283,9AaT5hJG1QgX27qQgZdkkLZNiNt8wJoHJbMb2mHPZ3p3
+video,solana,SKYNET / SOL,2026-12-29T17:56,2026-12-29T18:12,100.0,190.94,90.94,2.12,Take-profit 2×,2,25831,16,16,13915,HwqUd3cZYCsUvDmEkXiAfo98Sv5j6pcyUAXZG2wanuNZ
+video,solana,VOICE / SOL,2026-12-29T18:13,2026-12-29T18:14,100.0,60.58,-39.42,0.98,Trailing stop −10 % pod maximem,1,3901,83,67,9376,7LhhaX8TGgHRnYRgTHNoEscT3d3oYDDhsRAnNAjNmteJ
+video,eth,XYO / WETH,2026-12-29T07:48,2026-12-29T18:20,100.0,0.0,-100.0,0.98,Likvidita spadla z 10579 na 0 $ a cena se zřítila (rug pull),35,10579,36,36,13585,0x247be8785adf1d24057b4da53a47ecf01147436c
+video,eth,STRATO / WETH,2026-12-29T14:17,2026-12-29T18:20,100.0,0.0,-100.0,0.98,Likvidita spadla z 8867 na 0 $ a cena se zřítila (rug pull),30,8867,50,50,12511,0x5f45e13d2bfd1f7bd17c99646988869a29bdb036
+video,solana,SKYNET / SOL,2026-12-29T18:19,2026-12-29T18:26,100.0,0.0,-100.0,1.19,Likvidita spadla z 25750 na 0 $ a cena se zřítila (rug pull),1,25750,15,15,13807,uRQ28XEWAhHEASZb3P8LUYQsLPKVNHuLjkJ7VrCyvGz
+video,solana,AudaCity / SOL,2026-12-29T18:13,2026-12-29T18:35,100.0,190.25,90.25,2.06,Take-profit 2×,1,15702,65,63,8178,GACLvo75MQ4X7pnffaZgX9rVVMipp4YWYAAiDwHMe5aU
+video,solana,droplet / SOL,2026-12-29T18:37,2026-12-29T18:39,100.0,92.86,-7.14,1.16,Trailing stop −10 % pod maximem,1,8996,104,83,26407,DaNdytTA2qhqWppGGmS3A9pcass3JSNF3o833VCgyAq5
+video,solana,0.23 / SOL,2026-12-29T18:40,2026-12-29T18:41,100.0,27.07,-72.93,0.98,Trailing stop −10 % pod maximem,1,3255,34,34,0,GyDWhd5r3U51K3zcQ4neBoPEm29FhM2uGihHtCVfinZ7
+video,solana,DROPLET / SOL,2026-12-29T18:34,2026-12-29T18:44,100.0,55.23,-44.77,1.18,Pool uzavřen / přesunut – prodáno za poslední cenu,1,11955,40,40,0,6G3K2vLPhrDQGKTKPZyNGqPCBUv21pmQRg8xKn7BEEwa
+trpelivy,solana,2028 / SOL,2026-12-29T18:34,2026-12-29T18:44,100.0,81.13,-18.87,1.27,Trailing stop −30 % pod maximem,121,59163,16057,3883,714188,Ef4HBgtDnGue39yoLJg1CBm2TzFJcJPs615CELRtrqKE
+video,solana,joe / SOL,2026-12-29T18:43,2026-12-29T18:47,100.0,43.01,-56.99,1.48,Trailing stop −10 % pod maximem,1,3406,63,58,5804,8zay2mKr28bFoCBTKczLsxDUtCAv3cQZebSm6WYna7zw
+video,solana,USFF / SOL,2026-12-29T18:46,2026-12-29T18:47,100.0,89.68,-10.32,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,3478073,174,10,327025209,5yhnPwDomp6UqwRVqVWJVVuq3aP21dhJsWdbTYuCu6dr
