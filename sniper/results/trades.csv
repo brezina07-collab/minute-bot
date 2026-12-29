@@ -8671,3 +8671,35 @@ prisny,solana,SUCHIR / SOL,2026-12-29T03:55,2026-12-29T04:02,100.0,75.03,-24.97,
 video,solana,eCash 2.0 / SOL,2026-12-28T04:02,2026-12-29T04:03,100.0,93.97,-6.03,0.98,Časový limit 24 h,53,93742,5887,1806,1649533,2JhXE2HkUE8bMxdyb5UPHx57265xnRNuCWHcmtTDc9f8
 prisny,solana,eCash 2.0 / SOL,2026-12-28T04:02,2026-12-29T04:03,100.0,93.97,-6.03,0.98,Časový limit 24 h,53,93742,5887,1806,1649533,2JhXE2HkUE8bMxdyb5UPHx57265xnRNuCWHcmtTDc9f8
 video,solana,Terminus / SOL,2026-12-29T04:04,2026-12-29T04:05,100.0,67.92,-32.08,0.98,Trailing stop −10 % pod maximem,2,3603,226,175,6288,5qiPL3QHNSn5MTv5GgpGw1koPtmJpDDD2NxVQguZW1Mm
+video,solana,Catstro / SOL,2026-12-29T04:01,2026-12-29T04:08,100.0,78.23,-21.77,1.66,Pool uzavřen / přesunut – prodáno za poslední cenu,1,36261,33,32,18752,2i95H3HubdEtkCFw67asJaExbFxEY2M3xMynRKahoDbw
+video,solana,AGI / SOL,2026-12-29T04:04,2026-12-29T04:08,100.0,79.86,-20.14,1.0,Trailing stop −10 % pod maximem,51,19122,9591,1015,90356,BFjRM1BUtDZVBNdwx9okJ9DLkH9Krq8e2bZ7JcGARxaZ
+video,solana,ZECLI / SOL,2026-12-29T04:04,2026-12-29T04:08,100.0,80.12,-19.88,1.14,Trailing stop −10 % pod maximem,96,4378,706,324,12092,DKJpLRAM45i7HijarZ4QMvm8dn1pUScdtEsAHUBj6M5K
+video,solana,SI / SOL,2026-12-29T04:04,2026-12-29T04:10,100.0,83.97,-16.03,1.0,Trailing stop −10 % pod maximem,21,35804,4607,3864,303020,HEWDTtA4yRhNNdK3xCQarp8Yw663pHmYna821FTtTPUV
+prisny,solana,AGI / SOL,2026-12-29T04:07,2026-12-29T04:10,100.0,70.96,-29.04,0.98,Trailing stop −15 % pod maximem,54,20258,10478,1080,92453,BFjRM1BUtDZVBNdwx9okJ9DLkH9Krq8e2bZ7JcGARxaZ
+video,solana,CAS20 / SOL,2026-12-29T04:04,2026-12-29T04:13,100.0,111.24,11.24,2.37,Pool uzavřen / přesunut – prodáno za poslední cenu,2,25419,47,42,13642,3Bgidfrqvvyq5myYg6UB7CfvPd4qvZtCHooVR7Nnx6Pn
+video,solana,UGR / SOL,2026-12-29T04:12,2026-12-29T04:13,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,544473,47,10,819024019,4kDD2ZAzhzoRvmnYdAouC49zbg1ZipMBEAgdLN5y8Ttf
+video,solana,FIDEL / SOL,2026-12-29T04:12,2026-12-29T04:13,100.0,55.44,-44.56,0.98,Trailing stop −10 % pod maximem,2,12828,30,30,31917,4PWmXopoXMqYorukDhSvAeiSo6KQphKvpZZ41664oto6
+video,solana,INFR / SOL,2026-12-29T04:12,2026-12-29T04:14,100.0,0.0,-100.0,1.08,Likvidita spadla z 11579 na 0 $ a cena se zřítila (rug pull),2,11579,22,22,6619,7rnX9jXz2PcG18km6tEqX3hRbqRhNSxLg2H4P7vUGh4k
+video,solana,BOME / SOL,2026-12-29T04:15,2026-12-29T04:16,100.0,0.0,-100.0,0.98,Likvidita spadla z 12052 na 0 $ a cena se zřítila (rug pull),2,12052,51,50,7229,3uT6TCdzT6ksNAoPSEmAnAuV6hrnMECk857go4rqrGiY
+trpelivy,solana,SUCHIR / SOL,2026-12-29T03:55,2026-12-29T04:17,100.0,65.44,-34.56,0.98,Trailing stop −30 % pod maximem,234,32962,5840,870,239331,54WYfr36oVTX2b2hEmsm8TKSM77ugaeipAHLEZrEXQ89
+prisny,solana,WOJAK27 / SOL,2026-12-29T03:16,2026-12-29T04:19,100.0,108.42,8.42,1.38,Trailing stop −15 % pod maximem,50,27410,18585,3781,180254,GSG7yTW4Rew4FwP9aWkwiJ4aD6JiGLBfiu1hupS9q7vy
+video,solana,REFUGEES / SOL,2026-12-29T04:15,2026-12-29T04:19,100.0,0.0,-100.0,1.07,Likvidita spadla z 18003 na 0 $ a cena se zřítila (rug pull),2,18003,29,29,18346,6mhtx8Peib7zerJYqWthR46NFKdwLpc5uAxFTVX43cBn
+trpelivy,eth,WAR / WETH 0.01%,2026-12-29T04:08,2026-12-29T04:22,100.0,44.23,-55.77,1.03,Trailing stop −30 % pod maximem,167,33430,188,166,200419,0x28ffcdf763c872a7fa3f1de2b77cef40a52002dc
+prisny,solana,FUDEL / SOL,2026-12-29T04:12,2026-12-29T04:22,100.0,98.01,-1.99,1.23,Trailing stop −15 % pod maximem,34,24622,11923,2680,123802,tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q
+video,solana,YEAR / SOL,2026-12-29T04:21,2026-12-29T04:22,100.0,0.0,-100.0,0.98,Likvidita spadla z 4431 na 1046 $ a cena se zřítila (rug pull),2,4431,56,11,4877,CDNpJmCeHVJC4yR2iGiEBS9m63t9XYpVQivQG3ec2BBu
+video,solana,SosCuba / SOL,2026-12-29T04:21,2026-12-29T04:24,100.0,19.36,-80.64,1.36,Trailing stop −10 % pod maximem,1,10252,221,220,30641,EUJmPP5kdt8Zgvi8fvHirWGLZgLpHxGWhg8YtqVASZSB
+video,solana,FIDEL / SOL,2026-12-29T04:26,2026-12-29T04:27,100.0,65.79,-34.21,0.98,Trailing stop −10 % pod maximem,23,27306,7924,1980,148523,Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79
+video,solana,MOLLOP / SOL,2026-12-29T04:23,2026-12-29T04:30,100.0,0.44,-99.56,1.84,Trailing stop −10 % pod maximem,2,11703,33,32,7248,2oSqDZcyTV8cDL5ovaVgtxvEej1EhTx7d6omZwXe9jXE
+video,solana,AGI / SOL,2026-12-29T04:26,2026-12-29T04:31,100.0,190.07,90.07,2.17,Take-profit 2×,2,12938,20,20,7078,9qGTDUc4Ki5ck2QzsH9ciiSktb2zgoeuUY2dUbbQRffM
+video,solana,DOF / SOL,2026-12-29T04:32,2026-12-29T04:33,100.0,45.78,-54.22,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,733696,109,10,454356874,7EjpffFhgT5krnjfgVSR86aApzB4y2wUZPoTPCQ9k1ZG
+video,solana,FCR / SOL,2026-12-29T04:26,2026-12-29T04:34,100.0,46.3,-53.7,0.99,Pool uzavřen / přesunut – prodáno za poslední cenu,2,120233,110,110,89139869,BejW1CqpuhDe4qwaAXqc7aycnDhtrqDuXQaFjBsMqGbP
+prisny,solana,FIDEL / SOL,2026-12-29T04:35,2026-12-29T04:37,100.0,45.74,-54.26,0.98,Trailing stop −15 % pod maximem,32,20987,10681,2506,97452,Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79
+video,solana,PEPAD / SOL,2026-12-29T04:44,2026-12-29T04:45,100.0,0.0,-100.0,0.98,Likvidita spadla z 11577 na 0 $ a cena se zřítila (rug pull),2,11577,19,19,6255,CrELGykeqxPtGJeA2UaXFbCztLciCPGSfkDFGRhtXuU9
+prisny,solana,SI / SOL,2026-12-29T04:15,2026-12-29T04:51,100.0,93.46,-6.54,1.19,Trailing stop −15 % pod maximem,32,34482,5038,4264,281349,HEWDTtA4yRhNNdK3xCQarp8Yw663pHmYna821FTtTPUV
+video,solana,CARBON / SOL,2026-12-29T04:50,2026-12-29T04:54,100.0,77.09,-22.91,1.03,Trailing stop −10 % pod maximem,2,3012,22,22,5694,FrrQWTezMdiYVVHL4fWZisvX6JcfYLP85J7Mg2hkN3gW
+video,solana,FUDEL / SOL,2026-12-29T04:50,2026-12-29T04:54,100.0,88.81,-11.19,1.89,Pool uzavřen / přesunut – prodáno za poslední cenu,2,30298,51,51,15905,GxzuDVJxadP4VNVhmQWHhe4GPYhgCtMeFtice51AXCgF
+video,solana,CAP / SOL,2026-12-29T04:50,2026-12-29T04:54,100.0,190.06,90.06,2.23,Take-profit 2×,2,12890,44,41,7968,AcoMrwjXnstzamKTL94gTRtdqBa5KDuSgBaWJvAHDHe6
+video,solana,RST / SOL,2026-12-29T04:07,2026-12-29T04:57,100.0,85.43,-14.57,1.01,Trailing stop −10 % pod maximem,271,8518,15,14,17089,BZPofYpEGEdxyPgHCDkwkTxC31MBqZWgwcjzB5soxEAe
+video,solana,FUDEL / SOL,2026-12-29T04:56,2026-12-29T04:58,100.0,0.0,-100.0,1.37,Likvidita spadla z 11580 na 0 $ a cena se zřítila (rug pull),2,11580,252,250,6879,35DWtxcmSRjhh7a3YrXTux3ru2WZEyD4jYKjWiCvyuef
+trpelivy,solana,WOJAK27 / SOL,2026-12-29T04:26,2026-12-29T05:00,100.0,64.76,-35.24,1.03,Trailing stop −30 % pod maximem,120,31552,22776,3568,232205,GSG7yTW4Rew4FwP9aWkwiJ4aD6JiGLBfiu1hupS9q7vy
+video,solana,UGR / SOL,2026-12-28T05:00,2026-12-29T05:01,100.0,94.04,-5.96,0.98,Časový limit 24 h,1,298243,176,10,279119215,7XLf1iri6vNCQWTjdwB9rbRQv7ELkG3v3mqaqkJ1tu4X
