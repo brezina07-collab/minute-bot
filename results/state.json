@@ -7,12 +7,12 @@
  "wins": 3,
  "last": {
   "ETH/USD": {
-   "price": 1651.35,
-   "action": "WAIT \u2013 \u010cek\u00e1m na propad (te\u010f -0.10 % pod 15min maximem)"
+   "price": 1641.45,
+   "action": "WAIT \u2013 \u010cek\u00e1m na propad (te\u010f -0.29 % pod 15min maximem)"
   },
   "SOL/USD": {
-   "price": 61.3115,
-   "action": "WAIT \u2013 \u010cek\u00e1m na propad (te\u010f +0.04 % pod 15min maximem)"
+   "price": 61.0115,
+   "action": "WAIT \u2013 \u010cek\u00e1m na propad (te\u010f -0.49 % pod 15min maximem)"
   }
  }
 }
