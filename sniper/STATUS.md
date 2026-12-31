@@ -1,24 +1,23 @@
 # Cvičný sniper – nové memecoiny (BEZ PENĚZ)
 
-_Aktualizováno: 2026-12-31 17:44 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
+_Aktualizováno: 2026-12-31 18:39 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
 
 Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Jako na videu** (hned nové tokeny), **Přísný** (jen tokeny, které přežily 30 min a mají velký zájem), **Trpělivý** (přežily 2 h, prodej až při 3× nebo poklesu o 30 %). Ethereum navíc kontrola podvodu. Prodej nejpozději po 24 h.
 
 | Varianta | Síť | Uzavřených | Ziskových | Vloženo | Výsledek | Nejlepší | Rug pully |
 |---|---|---|---|---|---|---|---|
 | Jako na videu | Ethereum | 206 | 50 (24 %) | 20,600 $ | **-7,819.23 $** (-38 %) | +85 $ | 79 |
-| Jako na videu | Solana | 8680 | 3259 (38 %) | 868,000 $ | **+3,232,044,273.51 $** (+372355 %) | +2,758,576,113 $ | 1035 |
+| Jako na videu | Solana | 8703 | 3267 (38 %) | 870,300 $ | **+3,232,044,248.63 $** (+371371 %) | +2,758,576,113 $ | 1036 |
 | Přísný (přežil 30 min, větší zájem) | Ethereum | 26 | 10 (38 %) | 2,600 $ | **+14.36 $** (+1 %) | +85 $ | 0 |
 | Přísný (přežil 30 min, větší zájem) | Solana | 920 | 389 (42 %) | 92,000 $ | **+5,460,684,124.33 $** (+5935526 %) | +3,778,137,222 $ | 45 |
 | Trpělivý (přežil 2 h, drží déle) | Ethereum | 9 | 1 (11 %) | 900 $ | **-342.02 $** (-38 %) | +2 $ | 0 |
 | Trpělivý (přežil 2 h, drží déle) | Solana | 375 | 112 (30 %) | 37,500 $ | **+11,657,415.34 $** (+31086 %) | +8,869,271 $ | 26 |
 
-Posouzeno nových tokenů: Ethereum 7876, Solana 165198.
+Posouzeno nových tokenů: Ethereum 7889, Solana 165612.
 
-## Otevřené „pozice“ (36)
+## Otevřené „pozice“ (33)
 | Varianta | Síť | Token | Od (UTC) | Nákup | Maximum |
 |---|---|---|---|---|---|
-| video | Solana | Tokenism / SOL | 12-30T18:07 | 1.69e-06 $ | 1.65e-06 $ |
 | video | Solana | BAGWORK / SOL | 12-30T18:41 | 5.89e-05 $ | 7.17e-05 $ |
 | video | Solana | SGP-0001 / SOL | 12-30T19:27 | 8.39e-06 $ | 9.89e-06 $ |
 | video | Solana | MILK / SOL | 12-30T19:29 | 1.68e-06 $ | 1.65e-06 $ |
@@ -47,40 +46,38 @@ Posouzeno nových tokenů: Ethereum 7876, Solana 165198.
 | video | Solana | FLUFFYKO / SOL | 12-31T13:34 | 3.04e-05 $ | 2.98e-05 $ |
 | video | Solana | LION / SOL | 12-31T15:11 | 1.8e-06 $ | 1.77e-06 $ |
 | video | Solana | HUDDLE / SOL | 12-31T15:17 | 1.77e-06 $ | 1.74e-06 $ |
-| video | Solana | Katniss / SOL | 12-31T16:17 | 5.73e-07 $ | 1.03e-06 $ |
 | video | Solana | UGR / SOL | 12-31T17:14 | 0.234 $ | 0.231 $ |
-| video | Solana | UGR / SOL | 12-31T17:26 | 0.235 $ | 0.23 $ |
-| video | Solana | 2027 / SOL | 12-31T17:34 | 1.61e-05 $ | 2.45e-05 $ |
-| video | Solana | $LEANBOY / SOL | 12-31T17:40 | 2.55e-05 $ | 2.54e-05 $ |
-| video | Solana | Retire / SOL | 12-31T17:42 | 1.52e-05 $ | 2.01e-05 $ |
-| video | Solana | FCR / SOL | 12-31T17:42 | 0.353 $ | 0.348 $ |
+| trpelivy | Solana | $LEANBOY / SOL | 12-31T17:45 | 0.000307 $ | 0.000565 $ |
+| video | Ethereum | cbBTC / WETH | 12-31T18:07 | 3.91e-12 $ | 7.11e-12 $ |
+| video | Solana | MSFT / SOL | 12-31T18:25 | 1.69e-06 $ | 1.66e-06 $ |
+| video | Solana | suit / SOL | 12-31T18:34 | 3.14e-05 $ | 4.6e-05 $ |
 
 ## Posledních 15 uzavřených
 | Varianta | Síť | Token | Zisk | Důvod |
 |---|---|---|---|---|
-| video | Solana | SI / SOL | -91.26 $ | Trailing stop −10 % pod maximem |
-| video | Solana | STAGEROBOT / SOL | +36.77 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | Somali / SOL | -80.76 $ | Trailing stop −10 % pod maximem |
-| video | Solana | $LEANBOY / SOL | +14.46 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | NYT / SOL | -13.97 $ | Časový limit 24 h |
-| video | Solana | 365 / SOL | -81.02 $ | Trailing stop −10 % pod maximem |
-| video | Solana | UGR / SOL | -9.03 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | Bobcat / SOL | -20.49 $ | Trailing stop −10 % pod maximem |
-| video | Solana | UGR / SOL | -7.03 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | UGR / SOL | -7.40 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | OTTER / SOL | -18.52 $ | Trailing stop −10 % pod maximem |
-| video | Solana | DIRTGOD / SOL | -51.79 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
-| video | Solana | Green cat / SOL | -100.00 $ | Likvidita spadla z 15424 na 0 $ a cena se zřítila (rug pull) |
-| video | Solana | DIRTGOD / SOL | +89.97 $ | Take-profit 2× |
-| video | Solana | BTC / SOL | +83.86 $ | Take-profit 2× |
+| video | Solana | SOLCUTTY / SOL | -62.74 $ | Trailing stop −10 % pod maximem |
+| video | Solana | 1ST / SOL | +89.75 $ | Take-profit 2× |
+| video | Solana | UGR / SOL | -53.95 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | P27 / SOL | -9.43 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | 2027Cat / SOL | +90.91 $ | Take-profit 2× |
+| video | Solana | Malware / SOL | +90.99 $ | Take-profit 2× |
+| video | Solana | UGR / SOL | -65.50 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | 2027 / SOL | -100.00 $ | Trailing stop −10 % pod maximem |
+| video | Solana | SUIT / SOL | -21.55 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | SIR / SOL | -46.65 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | Tokenism / SOL | -13.82 $ | Časový limit 24 h |
+| video | Solana | PAIRBALL / SOL | +89.58 $ | Take-profit 2× |
+| video | Solana | UNHECR / SOL | -29.48 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
+| video | Solana | Katniss / SOL | +91.70 $ | Take-profit 2× |
+| video | Solana | MALWARE / SOL | -2.30 $ | Trailing stop −10 % pod maximem |
 
 ## Proč filtr tokeny odmítl
 | Důvod | Počet |
 |---|---|
-| malá likvidita | 138773 |
-| neobchoduje se proti WETH/SOL | 17978 |
-| příliš starý | 2710 |
-| riziko high | 179 |
+| malá likvidita | 139094 |
+| neobchoduje se proti WETH/SOL | 18050 |
+| příliš starý | 2723 |
+| riziko high | 181 |
 | kontrola podvodu nedostupná | 103 |
 | honeypot – nejde prodat | 16 |
 
