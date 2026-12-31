@@ -1,30 +1,30 @@
 # Cvičný sniper – nové memecoiny (BEZ PENĚZ)
 
-_Aktualizováno: 2026-12-31 00:17 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
+_Aktualizováno: 2026-12-31 01:12 UTC · sleduje nové tokeny živě, „nákupy“ jsou jen simulace po 100 $_
 
 Tři varianty pravidel běží zároveň (stejné tokeny, 100 $ na obchod): **Jako na videu** (hned nové tokeny), **Přísný** (jen tokeny, které přežily 30 min a mají velký zájem), **Trpělivý** (přežily 2 h, prodej až při 3× nebo poklesu o 30 %). Ethereum navíc kontrola podvodu. Prodej nejpozději po 24 h.
 
 | Varianta | Síť | Uzavřených | Ziskových | Vloženo | Výsledek | Nejlepší | Rug pully |
 |---|---|---|---|---|---|---|---|
 | Jako na videu | Ethereum | 200 | 46 (23 %) | 20,000 $ | **-8,134.12 $** (-41 %) | +85 $ | 79 |
-| Jako na videu | Solana | 8347 | 3152 (38 %) | 834,700 $ | **+3,228,534,643.67 $** (+386790 %) | +2,758,576,113 $ | 996 |
+| Jako na videu | Solana | 8348 | 3153 (38 %) | 834,800 $ | **+3,228,534,733.75 $** (+386743 %) | +2,758,576,113 $ | 996 |
 | Přísný (přežil 30 min, větší zájem) | Ethereum | 26 | 10 (38 %) | 2,600 $ | **+14.36 $** (+1 %) | +85 $ | 0 |
 | Přísný (přežil 30 min, větší zájem) | Solana | 910 | 385 (42 %) | 91,000 $ | **+5,460,684,196.42 $** (+6000752 %) | +3,778,137,222 $ | 45 |
 | Trpělivý (přežil 2 h, drží déle) | Ethereum | 9 | 1 (11 %) | 900 $ | **-342.02 $** (-38 %) | +2 $ | 0 |
 | Trpělivý (přežil 2 h, drží déle) | Solana | 369 | 110 (30 %) | 36,900 $ | **+11,657,556.35 $** (+31592 %) | +8,869,271 $ | 25 |
 
-Posouzeno nových tokenů: Ethereum 7405, Solana 155823.
+Posouzeno nových tokenů: Ethereum 7465, Solana 156352.
 
 ## Otevřené „pozice“ (43)
 | Varianta | Síť | Token | Od (UTC) | Nákup | Maximum |
 |---|---|---|---|---|---|
 | video | Solana | marlix / SOL | 12-30T02:01 | 1.72e-06 $ | 1.69e-06 $ |
-| trpelivy | Solana | P27 / SOL | 12-30T02:04 | 0.0183 $ | 0.0266 $ |
+| trpelivy | Solana | P27 / SOL | 12-30T02:04 | 0.0183 $ | 0.0276 $ |
 | video | Solana | SLR / SOL | 12-30T02:22 | 7.04e-05 $ | 7.57e-05 $ |
 | video | Solana | LUCID / SOL | 12-30T02:34 | 1.81e-06 $ | 1.77e-06 $ |
 | video | Solana | ETHC / SOL | 12-30T03:19 | 1.79e-06 $ | 1.76e-06 $ |
 | video | Solana | FTB / SOL | 12-30T03:46 | 3.92e-05 $ | 4.13e-05 $ |
-| trpelivy | Solana | FCR / SOL | 12-30T04:14 | 0.798 $ | 0.934 $ |
+| trpelivy | Solana | FCR / SOL | 12-30T04:14 | 0.798 $ | 0.967 $ |
 | video | Solana | PIDGE / SOL | 12-30T05:50 | 5.46e-06 $ | 5.35e-06 $ |
 | video | Solana | UGR / SOL | 12-30T06:29 | 2.56 $ | 2.51 $ |
 | prisny | Solana | UGR / SOL | 12-30T06:29 | 2.56 $ | 2.51 $ |
@@ -59,12 +59,13 @@ Posouzeno nových tokenů: Ethereum 7405, Solana 155823.
 | video | Solana | COCK / SOL | 12-30T22:41 | 9.84e-06 $ | 9.88e-06 $ |
 | video | Solana | SAMURAI / SOL | 12-30T22:43 | 5.84e-06 $ | 5.73e-06 $ |
 | video | Solana | DOOM / SOL | 12-30T22:59 | 1.72e-06 $ | 1.69e-06 $ |
-| video | Solana | Hello 2027 / SOL | 12-31T00:09 | 8.5e-06 $ | 1.26e-05 $ |
 | video | Solana | 2027 / SOL | 12-31T00:11 | 1.3e-08 $ | 1.28e-08 $ |
+| video | Solana | fomo / SOL | 12-31T00:25 | 2.89e-05 $ | 4.87e-05 $ |
 
 ## Posledních 15 uzavřených
 | Varianta | Síť | Token | Zisk | Důvod |
 |---|---|---|---|---|
+| video | Solana | Hello 2027 / SOL | +90.08 $ | Take-profit 2× |
 | video | Solana | FCR / SOL | -20.49 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
 | video | Solana | FCR / SOL | -13.77 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
 | video | Solana | Hello 2027 / SOL | +90.00 $ | Take-profit 2× |
@@ -79,13 +80,12 @@ Posouzeno nových tokenů: Ethereum 7405, Solana 155823.
 | prisny | Solana | RAT / SOL | +9.21 $ | Trailing stop −15 % pod maximem |
 | video | Solana | CRYPTOK / SOL | +204.67 $ | Pool uzavřen / přesunut – prodáno za poslední cenu |
 | video | Solana | USFF / SOL | -5.94 $ | Časový limit 24 h |
-| video | Solana | PFN / SOL | +3.67 $ | Trailing stop −10 % pod maximem |
 
 ## Proč filtr tokeny odmítl
 | Důvod | Počet |
 |---|---|
-| malá likvidita | 131309 |
-| neobchoduje se proti WETH/SOL | 16510 |
+| malá likvidita | 131773 |
+| neobchoduje se proti WETH/SOL | 16594 |
 | příliš starý | 2591 |
 | riziko high | 173 |
 | kontrola podvodu nedostupná | 100 |
