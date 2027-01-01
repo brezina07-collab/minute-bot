@@ -1,18 +1,18 @@
 {
  "pos": {},
- "day": "2026-12-31",
+ "day": "2027-01-01",
  "day_pl": 0,
  "total_pl": -1006.4500103612863,
  "trades": 9,
  "wins": 3,
  "last": {
   "ETH/USD": {
-   "price": 1594.429,
-   "action": "WAIT \u2013 \u010cek\u00e1m na propad (te\u010f -0.15 % pod 15min maximem)"
+   "price": 1599.2420000000002,
+   "action": "WAIT \u2013 \u010cek\u00e1m na propad (te\u010f -0.14 % pod 15min maximem)"
   },
   "SOL/USD": {
-   "price": 59.64935,
-   "action": "WAIT \u2013 \u010cek\u00e1m na propad (te\u010f -0.20 % pod 15min maximem)"
+   "price": 59.9165,
+   "action": "WAIT \u2013 \u010cek\u00e1m na propad (te\u010f -0.06 % pod 15min maximem)"
   }
  }
 }
