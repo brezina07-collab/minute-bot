@@ -10681,3 +10681,22 @@ video,solana,2027 / SOL,2027-01-01T10:02,2027-01-01T10:09,100.0,0.0,-100.0,1.14,
 video,solana,AGENT4 / SOL,2027-01-01T10:06,2027-01-01T10:09,100.0,57.61,-42.39,0.98,Trailing stop −10 % pod maximem,2,21053,61,55,96717,HKTyKGEhZjAT89u3LXiauSqYzhPtCL8MVbsyU1VeNGRK
 video,solana,Pawson / SOL,2027-01-01T10:10,2027-01-01T10:11,100.0,184.33,84.33,2.1,Take-profit 2×,2,4217,385,245,9655,3cXVjLDPuwG6SPKWHjxkbd5u3g96ibfsEJzfFFpPKypw
 video,solana,faucet / SOL,2026-12-31T10:13,2027-01-01T10:14,100.0,125.37,25.37,1.31,Časový limit 24 h,1,33893,21,20,36294,AyCB7puLiEGg7LMTsea9im8B5hw63dbdvwfUPjUSQmag
+video,solana,2027 / SOL,2027-01-01T10:14,2027-01-01T10:18,100.0,0.0,-100.0,1.03,Likvidita spadla z 26552 na 0 $ a cena se zřítila (rug pull),2,26552,32,32,15828,6mwcpR1MxHyJdNdK2B4phzRWVMn7bjPaYYvLjsKN4R6T
+video,solana,NBC / SOL,2027-01-01T10:10,2027-01-01T10:21,100.0,47.16,-52.84,1.0,Pool uzavřen / přesunut – prodáno za poslední cenu,2,97396,61,16,68653731,3XXdWzsCAM1D5TKhYuk5CmeH8nEfwgFNsBMuvnCWXsLx
+video,solana,Tokbell / SOL,2027-01-01T10:20,2027-01-01T10:23,100.0,0.0,-100.0,1.25,Likvidita spadla z 46890 na 0 $ a cena se zřítila (rug pull),2,46890,72,71,25746,Vc3z2PQDKQTdYCqZXMd1fm3DNZdPEDWSYbUC2pCjpDw
+prisny,solana,future / SOL,2027-01-01T09:35,2027-01-01T10:27,100.0,191.76,91.76,90.18,Take-profit 2×,62,144252,4928,1912,109744,xmwGCo1gRFiY7uJiEjUhsnmCcpyTfBzRkQ4zKbT1iVf
+video,solana,GTFS / SOL,2027-01-01T10:24,2027-01-01T10:27,100.0,0.0,-100.0,0.98,Likvidita spadla z 182320 na 0 $ a cena se zřítila (rug pull),2,182320,31,10,7941190,7Ny8em8h2oTCRReF6g1tWBYKkR7DXYUcceaA2KKS42Fn
+video,solana,STI / SOL,2027-01-01T05:21,2027-01-01T10:29,100.0,63.23,-36.77,1.26,Trailing stop −10 % pod maximem,1,23998,55,48,12644,EEeUHzCBKpEW5ziNbiiWDXdXEsbM6z1KQkyccqLrn3gc
+video,solana,Bunny / SOL,2027-01-01T10:30,2027-01-01T10:33,100.0,93.87,-6.13,1.11,Trailing stop −10 % pod maximem,1,8617,200,140,23182,9uWEA4jvYvn1VmuPpahvaS9dbdXTRR44fWdHHVP6bgcd
+video,solana,SOL / SOL,2027-01-01T10:34,2027-01-01T10:35,100.0,79.03,-20.97,0.98,Trailing stop −10 % pod maximem,2,3226,238,158,0,3Hw7kekfoF7TudBuPqcbYQ7mNA7CpWNkwooAcMxRZqVc
+video,solana,Magma / SOL,2027-01-01T10:36,2027-01-01T10:37,100.0,0.0,-100.0,0.98,Likvidita spadla z 6363 na 875 $ a cena se zřítila (rug pull),2,6363,70,10,0,EyUzKUbKoF29jLQxAnkJEUEaFuiyJhEDzo2ipCw4wiz9
+video,solana,EtherFolld / SOL,2027-01-01T10:24,2027-01-01T10:43,100.0,0.0,-100.0,1.5,Likvidita spadla z 21505 na 0 $ a cena se zřítila (rug pull),2,21505,88,86,11121,7KWKu3uHoR2zMSKjbh4h32txmnay37MYY23nz6vDmZuQ
+video,solana,FCR / SOL,2027-01-01T09:58,2027-01-01T10:45,100.0,190.61,90.61,2.02,Take-profit 2×,2,19829,101,99,180428,GiNXEfMvR1YRHGqmecb3zMhg5a3GsoMkcgvS2DZMJT1K
+video,solana,eˣ / SOL,2027-01-01T10:46,2027-01-01T10:57,100.0,57.64,-42.36,1.23,Pool uzavřen / přesunut – prodáno za poslední cenu,2,25447,181,148,13658,GkBmv4gAgDnZG15mYu7SR8En8eKSctVneqzAF4BD6FNn
+video,solana,GOAT / SOL,2026-12-31T11:02,2027-01-01T11:03,100.0,127.02,27.02,1.34,Časový limit 24 h,2,21484,95,88,92902,9KcD57fU9KjQNQmFtsr1GsZn8xDRm4pcBSNSpGzUTgE9
+video,solana,New Yea / SOL,2027-01-01T10:44,2027-01-01T11:03,100.0,5637.42,5537.42,119.89,Pool uzavřen / přesunut – prodáno za poslední cenu,2,91421,82,70,49234,4fB3ee8mPCYgSFcNjq2ssE1V8WBe4tCDuUyQ8xheVbPQ
+video,solana,FARTYBIRD / SOL,2027-01-01T10:58,2027-01-01T11:05,100.0,0.0,-100.0,1.3,Likvidita spadla z 9438 na 1280 $ a cena se zřítila (rug pull),1,9438,35,29,23988,8NQmMsyyDcXyKSA2WPwLNRZ2KzWv2STZJuLKLPp2GnP5
+video,solana,SPCX / SOL,2027-01-01T10:38,2027-01-01T11:06,100.0,190.67,90.67,2.02,Take-profit 2×,1,20874,43,43,10731,HVZFFCQRrRwNkfiAsQkYooGFPsv3M8MaQ9Z6g21VaGv9
+video,solana,GORKS / SOL,2027-01-01T11:06,2027-01-01T11:07,100.0,58.37,-41.63,0.98,Trailing stop −10 % pod maximem,2,3890,35,29,4966,DRxkDGNKjQEzkwDhhmsPQvkukm8cqGXt1Ve1347rJoP6
+video,solana,UOAF / SOL,2027-01-01T11:04,2027-01-01T11:12,100.0,85.1,-14.9,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,1217679,699,20,226800740,GvupxfNxw6ExwgG4pgVbvmGuTa63VdUhmmkUuPWbtez3
+video,solana,MEMEDROD / SOL,2027-01-01T11:10,2027-01-01T11:12,100.0,0.0,-100.0,0.98,Trailing stop −10 % pod maximem,1,12497,100,86,35145,8qLzYNs5eBQM9esU5x3SjoXdUw6cSnkaMH8RLLqE7ZAw
