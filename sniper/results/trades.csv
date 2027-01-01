@@ -10721,3 +10721,27 @@ video,solana,OPIUM / SOL,2027-01-01T11:48,2027-01-01T11:49,100.0,27.84,-72.16,0.
 video,solana,Dbuff / SOL,2027-01-01T11:51,2027-01-01T11:52,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,30379,36,36,15414,814Qac6ym7NnRFFBBezFj6gpGiKnuwXVn2pbUqwvsUNy
 prisny,solana,P27 / SOL,2027-01-01T09:01,2027-01-01T11:55,100.0,663019.98,662919.98,14100.5,Pool uzavřen / přesunut – prodáno za poslední cenu,52,103856,8218,2022,64329,577eMLGSC71QMu1nsV3rXY7QHc2X6bVEZqUx6gUqkmCX
 prisny,solana,Opium / SOL,2027-01-01T12:06,2027-01-01T12:07,100.0,63.66,-36.34,0.98,Trailing stop −15 % pod maximem,33,36510,17422,2936,257604,EYKsrsLUYrBAXgDUooxSjvvCy1t1aM24Wa3cicQ5KVe
+video,solana,TENEO / SOL,2027-01-01T11:46,2027-01-01T12:10,100.0,105.16,5.16,1.4,Trailing stop −10 % pod maximem,2,10728,30,26,5597,BxEimMM1ykYHbnvHbR8JsYSJLEPdBNVMHMGbFb45hGsZ
+video,solana,LSC / SOL,2026-12-31T12:12,2027-01-01T12:13,100.0,92.32,-7.68,0.98,Časový limit 24 h,3,5392,37,10,15820,EJpbT81UAgBDNy6q3atpJ5wiZoLK7ELeYGEdGKZwo9iS
+video,solana,Samoyed / SOL,2027-01-01T12:12,2027-01-01T12:13,100.0,68.79,-31.21,0.98,Trailing stop −10 % pod maximem,1,3248,178,136,4664,GBw9HFm2x2L3f1i6NrsVCHMdBqT5niWfch78PXZzeEhL
+video,solana,SIR / SOL,2027-01-01T11:54,2027-01-01T12:16,100.0,189.7,89.7,2.19,Take-profit 2×,1,11299,16,16,6309,vi9fP3UVQcyn3sTwKmY6RgDHbos9o8GYyuBkwJhteaT
+video,solana,UOAF / SOL,2027-01-01T12:15,2027-01-01T12:16,100.0,62.05,-37.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,1223090,120,13,222762019,FDJgosPAsGmCUYbnkwaEVnE6jU2ikuQ8BNqtxER2UgQF
+video,solana,goldmember / SOL,2027-01-01T12:15,2027-01-01T12:16,100.0,66.94,-33.06,0.98,Trailing stop −10 % pod maximem,1,3503,33,13,3579,DT8EANk3fAoeU92dVgEzwP2S2f97GUYsdJx7kiJuN9nQ
+video,solana,AINN / SOL,2027-01-01T09:58,2027-01-01T12:19,100.0,191.75,91.75,2.02,Take-profit 2×,2,116082,132,36,79139,9NPG53Xu47fmHtXx1niMpWHp4EFzVR6cpksvZ5JAfHuC
+video,solana,SSP / SOL,2027-01-01T12:18,2027-01-01T12:20,100.0,100.3,0.3,1.23,Trailing stop −10 % pod maximem,1,3052,78,57,5148,9nedWHZdhwoBsZXLtqUpzniPqgQMZdWrvAUTEmDT3W9w
+video,solana,TATER / SOL,2027-01-01T12:18,2027-01-01T12:22,100.0,143.91,43.91,1.94,Trailing stop −10 % pod maximem,1,3318,24,21,5752,Gei1yvs5BKJb561SyyJcH3g8h4KHKw1vFVHj5U65qo4J
+video,solana,YAWN / SOL,2027-01-01T12:21,2027-01-01T12:22,100.0,39.43,-60.57,0.98,Trailing stop −10 % pod maximem,1,3512,72,62,6023,Aic4xw6CgvZNwTLj3YRReVjy41KnUuxuPfyB6ZAZL72w
+video,solana,UOAF / SOL,2027-01-01T12:21,2027-01-01T12:22,100.0,84.6,-15.4,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,1225190,351,20,222547317,AQKCdrBHGeUYmbcfTdS9HzQasVyqyynU7aeSgtygvuHf
+video,solana,UOAF / SOL,2027-01-01T11:10,2027-01-01T12:23,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,1221059,813,20,225733390,G3DGibHpLVHN5CdhH4Cv297dF81nqD44At87yt6vNPw5
+video,solana,ANUL / SOL,2027-01-01T12:21,2027-01-01T12:23,100.0,189.92,89.92,2.1,Take-profit 2×,2,13124,174,157,42477,96NJ6nUMg7ofAe2u1qvH6rkFd9qp3kXmJSgEv9EKgh9x
+video,solana,UOAF / SOL,2027-01-01T12:24,2027-01-01T12:25,100.0,66.24,-33.76,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,1222099,208,22,223723164,8EzCxV9HfgJHHjQnbQNq4BVvMkEGPs1g1xkMnjfELrF5
+video,solana,UOAF / SOL,2027-01-01T12:30,2027-01-01T12:31,100.0,88.7,-11.3,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,1223919,351,19,221940672,9g2DKn3wa6zSSyMFyHh9EyEA2dHWLChGLxAAwbeuKYM9
+video,solana,Brainrot / SOL,2027-01-01T12:33,2027-01-01T12:34,100.0,33.73,-66.27,0.98,Trailing stop −10 % pod maximem,1,3105,145,108,5225,2cKJ1ToXckJNG7aNE7HDHNJT7a3GEAkV1AbzQ8vbwSHv
+video,solana,FART / SOL,2027-01-01T12:36,2027-01-01T12:49,100.0,0.0,-100.0,1.45,Trailing stop −10 % pod maximem,1,24111,40,40,0,2RfbKd3kg8FXyh5S1oXDMQSvawAf8vuMTfqW4mR7Stva
+video,solana,DIABLO / SOL,2027-01-01T12:36,2027-01-01T12:49,100.0,104.52,4.52,2.22,Pool uzavřen / přesunut – prodáno za poslední cenu,1,25018,71,63,0,CqDmRUCDd4VrsZSAxBt3AsyZzCKHq4bu63GTLYzohGB7
+video,solana,CHATDET / SOL,2027-01-01T12:39,2027-01-01T12:50,100.0,56.69,-43.31,1.22,Pool uzavřen / přesunut – prodáno za poslední cenu,1,28019,74,71,0,F31FeTzNB2vP7BcV5bMGRSq7qhRc3SAr3CgVeuEE4fR5
+video,solana,UOAF / SOL,2027-01-01T12:51,2027-01-01T12:52,100.0,89.6,-10.4,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,1220742,205,20,220439319,BYNxR1XFum6bgXLZx3UjX6Hq8yuGNYJ6cbCVLCRFeVvc
+video,solana,Billy / SOL,2027-01-01T12:51,2027-01-01T12:52,100.0,35.79,-64.21,0.98,Trailing stop −10 % pod maximem,1,3025,101,82,5114,Avw5y4QLVpez9tuZsB2A39eQC3YE25YzTegSQPdajcHw
+video,solana,BABYLON / SOL,2027-01-01T12:54,2027-01-01T13:01,100.0,44.99,-55.01,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,13612,99,76,8930,2QkPkMfWsDpGmpNxbmZptvCcLnWqLYhmDTTmhFc1KnbW
+video,solana,UOAF / SOL,2027-01-01T13:00,2027-01-01T13:01,100.0,74.94,-25.06,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,1224505,31,20,221981735,E2nNPRjLpk3WGmLxDbtQju3xZkyALX5jxqwNT79YrpDf
+video,solana,Mogwarts / SOL,2027-01-01T12:39,2027-01-01T13:02,100.0,102.99,2.99,1.35,Trailing stop −10 % pod maximem,1,10453,16,15,0,7vTE5omnWn2tAAmHczvJacbwu21TFXrcV2d8zbG2hzbx
