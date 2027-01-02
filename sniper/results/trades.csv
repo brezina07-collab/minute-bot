@@ -11062,3 +11062,39 @@ video,solana,ASTROLAB / SOL,2027-01-02T02:34,2027-01-02T02:36,100.0,0.0,-100.0,0
 video,solana,LAUNCH2027 / SOL,2027-01-02T02:37,2027-01-02T02:38,100.0,0.0,-100.0,0.98,Likvidita spadla z 25088 na 0 $ a cena se zřítila (rug pull),1,25088,19,19,0,5zCyvRVPuG3LkfCJu5fwDZGqWqkHTHxDVoRF5WgVHskS
 video,solana,DAQIAN / SOL,2027-01-02T02:43,2027-01-02T02:48,100.0,123.6,23.6,1.45,Trailing stop −10 % pod maximem,1,12286,26,25,6800,GsVusY3njvaqUKTsnb6GEqXSYxdPxXhXk6ix9nJ887Kv
 video,solana,P27 / SOL,2027-01-02T02:46,2027-01-02T02:50,100.0,46.37,-53.63,0.99,Pool uzavřen / přesunut – prodáno za poslední cenu,1,232372,53,16,424192448,F133StoMRLhMYXAdhZPiFNpQBkosTJbwpwpdcd7D1RgY
+video,solana,FCR / SOL,2027-01-02T02:46,2027-01-02T02:53,100.0,46.17,-53.83,0.99,Pool uzavřen / přesunut – prodáno za poslední cenu,1,148437,19,14,370811506,APnHzZxhsBMzAfeMZEhZfAufzrNHRAdaWAzJw6anPf3f
+video,solana,UOAF / SOL,2027-01-02T02:46,2027-01-02T02:54,100.0,46.17,-53.83,0.99,Pool uzavřen / přesunut – prodáno za poslední cenu,1,157796,16,10,264870149,2gyKxMLpnt5XH8bshz1qbHc3V4Cd7UNxfwfjccC3QSHy
+video,solana,RAMHAM / SOL,2027-01-02T02:49,2027-01-02T02:54,100.0,61.66,-38.34,1.31,Pool uzavřen / přesunut – prodáno za poslední cenu,2,43847,32,32,23741857,BfXKVuGJLJQqBT8wMuV3ovR24955onxcQcscheJawMPY
+video,solana,SOLC / SOL,2027-01-02T02:46,2027-01-02T02:57,100.0,0.0,-100.0,1.16,Likvidita spadla z 22758 na 0 $ a cena se zřítila (rug pull),1,22758,17,17,12174,EAo89TLBvd7qMuxSQGQ7taKa2tK4AMp9mrH1aF4vjN59
+video,solana,blub / SOL,2027-01-02T02:56,2027-01-02T02:57,100.0,39.05,-60.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,11979,18,17,1,DHeA16GgW6YteisbXPcBBTmj4zLibj63tTYGcyUMJMBJ
+video,solana,KOTH / SOL,2027-01-02T02:56,2027-01-02T02:57,100.0,31.82,-68.18,0.98,Trailing stop −10 % pod maximem,2,3032,83,64,5000,2LMzJN7zPq7wLpKxHSmwYdNqh984hjgL55woXU8u3F9b
+video,solana,FART / SOL,2027-01-02T02:16,2027-01-02T03:00,100.0,190.98,90.98,2.05,Take-profit 2×,2,27658,17,17,38417,FzGGYFfcHjYSAp4DTBimrZjzhctRjBeQsthqEfB2Cbke
+video,solana,ISLANDERS / SOL,2027-01-02T02:59,2027-01-02T03:00,100.0,66.76,-33.24,0.98,Trailing stop −10 % pod maximem,2,3324,93,84,6384,6wZH6A3GqyVRUm5eW39TmGyNtTk8ic9xXjzFMqNV6y6p
+video,solana,LLAMA / SOL,2027-01-02T02:59,2027-01-02T03:00,100.0,0.0,-100.0,0.98,Likvidita spadla z 6003 na 11 $ a cena se zřítila (rug pull),2,6003,25,11,15719,GAn6hR3SLzQBW6sJ1rYsTxCyML2qyeYNfHdKz92kcgY
+video,solana,$IAT / SOL,2027-01-01T03:01,2027-01-02T03:03,100.0,93.61,-6.39,0.99,Časový limit 24 h,2,11208,79,13,18669,5B27MaxgrrUQLpHSC1fByfvCZ2LYw1aETjSWioyv6Htd
+video,solana,OFFICIAL / SOL,2027-01-02T03:02,2027-01-02T03:03,100.0,53.66,-46.34,1.14,Pool uzavřen / přesunut – prodáno za poslední cenu,1,12287,18,18,59533,Gm1uHQttyfFmd5GdPPLzWwSmhtKu3EkCTMGpnEZw1RTv
+video,solana,WI / SOL,2027-01-02T03:02,2027-01-02T03:03,100.0,84.09,-15.91,0.98,Trailing stop −10 % pod maximem,58,20623,13426,1056,104256,G7PFeTauRCjJQbtBYCPExWAeLpqDEHN3J1XovJiiFgiV
+prisny,solana,WI / SOL,2027-01-02T03:02,2027-01-02T03:04,100.0,79.53,-20.47,0.98,Trailing stop −15 % pod maximem,58,20623,13426,1056,104256,G7PFeTauRCjJQbtBYCPExWAeLpqDEHN3J1XovJiiFgiV
+video,solana,LAUNCH2027 / SOL,2027-01-02T02:52,2027-01-02T03:06,100.0,0.0,-100.0,1.38,Likvidita spadla z 24926 na 0 $ a cena se zřítila (rug pull),2,24926,15,15,14490,3WY1S1TwRyxtFHBdKeDCW1m1HPD8LibrNDa2Tgv5a1fz
+video,solana,POTATO / SOL,2027-01-02T03:02,2027-01-02T03:06,100.0,67.51,-32.49,1.44,Pool uzavřen / přesunut – prodáno za poslední cenu,1,12398,28,28,6511,B2uGmLGeKcmYArDba3enfK8Sjdc22VHbkhaQPWCT6DEG
+video,solana,LiveWar / SOL,2027-01-02T03:02,2027-01-02T03:06,100.0,102.59,2.59,1.6,Trailing stop −10 % pod maximem,1,18055,82,79,71198,4cbFZgHL2yuXjGraTzsu5T4L8L5GBo4djDQBFu1LHMKE
+video,solana,WW3 / SOL,2027-01-02T03:08,2027-01-02T03:09,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,2,12586,57,54,35506,8yYEdC68rJpxmjS6HYPkz4Gj3eu9q3eUZtPhidGjncrx
+video,solana,SYMBIOSIS / SOL,2027-01-02T03:05,2027-01-02T03:10,100.0,184.0,84.0,2.08,Take-profit 2×,37,3928,1031,475,8806,GvBp67GoQXsiwQsc4Ldr254hMQWS2vhk3Dna8vBV7RqW
+prisny,solana,LiveWar / SOL,2027-01-02T03:02,2027-01-02T03:12,100.0,98.2,-1.8,1.25,Trailing stop −15 % pod maximem,106,37354,10433,2082,318946,8LPkFAguPRxsu4JnnzN7HZsJmEFHBgug9DJe9sN4tUF9
+video,solana,PURADA / SOL,2027-01-02T03:11,2027-01-02T03:12,100.0,26.23,-73.77,0.98,Trailing stop −10 % pod maximem,2,4879,29,27,19985,3EshnAeK1nAcjzRW95rSk9naMZcjZEaP1nuHwJh4uJbT
+video,solana,WAR / SOL,2027-01-02T03:05,2027-01-02T03:13,100.0,99.38,-0.62,1.28,Trailing stop −10 % pod maximem,144,3723,392,73,5256,uzBh3YkhXvdz4QLKGrhzg4k9GacrPRSUwMMvzhB6aFh
+video,solana,VEXTH / SOL,2027-01-01T03:13,2027-01-02T03:15,100.0,92.37,-7.63,0.98,Časový limit 24 h,2,5680,57,12,15725,74M6zqqsqMdVdkTNmu2qQDVpNJxTW9JDUWP5ub6gbvLB
+video,solana,EGoaT$ / SOL,2027-01-01T03:19,2027-01-02T03:21,100.0,93.47,-6.53,0.98,Časový limit 24 h,2,15982,66,12,46481,G6JyrTVyuzgqtVCYUWqRrLnv7W3x4nyeegujP9R8RhSj
+video,solana,Jefbrk / SOL,2027-01-02T03:14,2027-01-02T03:21,100.0,73.96,-26.04,1.57,Pool uzavřen / přesunut – prodáno za poslední cenu,2,27650,24,24,14871,7mtVxMztPDVCnzNeeAsMci1MTeanxBBKXNqm2kujw1gf
+video,solana,LiveWar / SOL,2027-01-02T03:20,2027-01-02T03:21,100.0,0.0,-100.0,0.98,Likvidita spadla z 17244 na 0 $ a cena se zřítila (rug pull),1,17244,53,50,70089,GHDBLe5E3genyBCLU3bsWHWBsJVXy7uEWziEtBKnHREq
+video,solana,JBDUCK / SOL,2027-01-02T03:23,2027-01-02T03:24,100.0,46.05,-53.95,0.98,Pool uzavřen / přesunut – prodáno za poslední cenu,1,26426,19,19,14482,HsoqJqxfAggpDwLQsieFw9SMb11xeFyGMPin3Wn5b4XL
+video,solana,NOCTURNE / SOL,2027-01-02T03:29,2027-01-02T03:34,100.0,190.77,90.77,2.85,Take-profit 2×,2,18029,29,29,55777,DYoocQNCdUZFkBMdy9qWZafkQSMXQChGzm5UCPhLphMT
+video,solana,WW3 / SOL,2027-01-02T03:35,2027-01-02T03:36,100.0,62.28,-37.72,0.98,Trailing stop −10 % pod maximem,33,24741,14626,1861,142081,5ypwWtmrrrTLSsfwwJR5dr5MGPVrPJSFqHUrCM4foiSm
+prisny,solana,WW3 / SOL,2027-01-02T03:35,2027-01-02T03:36,100.0,62.28,-37.72,0.98,Trailing stop −15 % pod maximem,33,24741,14626,1861,142081,5ypwWtmrrrTLSsfwwJR5dr5MGPVrPJSFqHUrCM4foiSm
+video,solana,FAUCAT / SOL,2027-01-02T03:35,2027-01-02T03:37,100.0,77.73,-22.27,0.98,Trailing stop −10 % pod maximem,2,4753,367,228,19109,9tyqzwghfmtwWp5iYVoevPdyMovv2G1giLTntrKskFzQ
+video,solana,WORM / SOL,2027-01-02T03:32,2027-01-02T03:39,100.0,74.77,-25.23,1.59,Pool uzavřen / přesunut – prodáno za poslední cenu,2,12578,86,75,42218,GVQ2vGfUzXregzdPGbeM9ZQbAAdmw9VoJxivrnwSmCv
+video,solana,DRAFTED / SOL,2027-01-02T03:38,2027-01-02T03:39,100.0,53.11,-46.89,0.98,Trailing stop −10 % pod maximem,2,3551,123,99,0,PTM8gfyh55rna4HySS8q9dC5KCMLpKNiuBSQj9g9Rzk
+video,solana,LAUNCH2027 / SOL,2027-01-01T03:39,2027-01-02T03:40,100.0,93.26,-6.74,0.98,Časový limit 24 h,2,12019,80,75,38,8FmWryxuyjvtaftM18s8pGxAoPPDTNvGQf79QedNLMnz
+video,solana,LEBOMB / SOL,2027-01-02T03:41,2027-01-02T03:42,100.0,0.0,-100.0,0.98,Likvidita spadla z 13017 na 0 $ a cena se zřítila (rug pull),2,13017,40,38,0,B5FYgd1yUwxwAMLUqFTUtaahWwmuZ74AadXCdnDMhEY3
+video,solana,Mapbev / SOL,2027-01-02T03:35,2027-01-02T03:43,100.0,0.0,-100.0,1.34,Likvidita spadla z 27891 na 0 $ a cena se zřítila (rug pull),2,27891,28,28,17361,3BYyrQFFhuAKeNCp9zjHLdMyzEr7KGB9nBwze6JdMWX3
+video,solana,LEBOMB / SOL,2027-01-02T03:41,2027-01-02T03:43,100.0,190.41,90.41,2.07,Take-profit 2×,2,16274,80,77,0,5mCUURPMZdwXgPoqUbUTdgZYFwMuABPD9SQVCX1htuG2
